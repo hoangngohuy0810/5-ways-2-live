@@ -2,19 +2,37 @@
 
 [Trang đầu](../../README.md) · [Quyền quyết định](cong-danh.md) · [Kịch bản](chuong-1.md)
 
-## Sơ đồ đọc nhanh
+<a id="ho-so"></a>
+## Ai là ai trong ngày nhận việc?
 
-Phòng Xác minh và Phòng Kiểm tra ngang cấp trong Sở Dân vụ. Ban điều phối Bến Sậy lấy người từ cả hai phòng. Người phụ trách ban nắm quyền trình danh sách nhân sự. Giám đốc Sở ký quyết định trong câu chuyện.
+Tuổi và thâm niên dưới đây tính vào **ngày đầu lượt 1**. Với cán bộ trong cơ quan, thâm niên tính từ lúc bắt đầu công tác trong khu vực công. Thời gian giữ chức hoặc làm một nhiệm vụ cụ thể được ghi riêng.
 
-| Người | Vị trí ban đầu | Mong muốn và nỗi sợ | Dấu hiệu khi đặt lòng tin |
+| Nhân vật | Tuổi | Chức vụ hoặc vai trò | Thâm niên |
 |---|---|---|---|
-| **Bạn** | Chuyên viên Phòng Xác minh | Tự chọn hai điều đáng theo đuổi | Cách xếp lịch và xử lý khi không có ai chứng kiến |
-| **Minh Khang** | Chuyên viên mới cùng bậc, cháu ông Thạch | Muốn có chức trước kỳ họp mặt gia đình. Sợ bị hỏi chi tiết về sản phẩm mang tên mình | Rủ bạn đứng chung khi có chuyện, có xu hướng để bạn giải quyết phần khó |
-| **Ông Lộc** | Trưởng phòng Xác minh, chủ trì ban lúc mở màn | Muốn báo cáo đẹp trước khi bàn giao. Sợ một đơn thư phá hỏng kỳ cuối | Cho bạn dự giao ban và giao việc trực tiếp |
-| **Bà Mai** | Trưởng phòng Kiểm tra, người sẽ tiếp quản ban | Muốn chứng minh nhóm cũ quản lý lỏng lẻo. Sợ lỗi từ hồ sơ cũ chuyển thành trách nhiệm mới | Hỏi ý bạn trước khi lập biên bản, đưa tên bạn vào nhóm rà soát |
-| **Chị Vân** | Chuyên viên kỳ cựu giữ sổ gốc, đứng ngoài hai nhóm | Muốn bảo vệ người làm thật, cũng sợ một lỗi của mình làm chậm cả tổ | Sẵn sàng làm chứng bằng sổ trực và xác nhận phần việc |
-| **Ông Thạch** | Thành viên có ảnh hưởng ở hội đồng cấp trên, cậu ruột Khang | Muốn một người nhà ở vị trí có tiếng nói | Không trực tiếp chấm điểm. Một cuộc điện thoại của ông đủ làm thay đổi cuộc họp |
-| **Bà Sáu** | Đại diện các hộ dãy C ở Bến Sậy | Muốn giấy tờ được sửa một lần để không phải mất thêm ngày bán hàng | Nhớ người nào đã giữ lời. Mang giấy hẹn trở lại khi có sai lệch |
+| **Bạn** | 24 | Chuyên viên Phòng Xác minh | Ngày đầu nhận việc |
+| **Minh Khang** | 25 | Chuyên viên cùng phòng, cháu ruột ông Thạch | Vào làm cùng ngày với bạn |
+| **Chị Vân** | 36 | Chuyên viên Phòng Xác minh, giữ sổ gốc | 13 năm công tác, 9 năm giữ sổ |
+| **Ông Lộc** | 49 | Trưởng phòng Xác minh, chủ trì Ban điều phối Bến Sậy | 26 năm công tác, 5 năm làm trưởng phòng |
+| **Bà Mai** | 43 | Trưởng phòng Kiểm tra | 20 năm công tác, 3 năm làm trưởng phòng |
+| **Ông Thạch** | 52 | Ủy viên hội đồng cấp trên, cậu ruột Khang | 29 năm công tác, 4 năm trong hội đồng |
+| **Bà Sáu** | 55 | Tiểu thương, đại diện các hộ dãy C ở Bến Sậy | 27 năm buôn bán ở chợ Bến Sậy |
+| **Mẹ bạn** | 53 | Thợ may tại nhà, thường phải đi xa tái khám | 30 năm làm nghề |
+| **Chị gái bạn** | 29 | Chủ sạp hàng, thay bạn đưa mẹ đi khám khi cần | 7 năm đứng bán ở chợ |
+
+Vân đã giữ sổ từ trước khi Lộc làm trưởng phòng. Hỏi một địa chỉ cũ thì cả phòng tìm Vân. Muốn đổi người đứng tên trong bảng phân công, bạn phải gặp Lộc.
+
+Phòng Xác minh và Phòng Kiểm tra ngang cấp trong Sở Dân vụ. Ban điều phối Bến Sậy lấy người từ cả hai phòng. Người chủ trì ban trình danh sách nhân sự để Giám đốc Sở ký quyết định.
+
+## Động cơ và quan hệ
+
+| Người | Điều họ muốn hoặc lo ngại | Dấu hiệu trong câu chuyện |
+|---|---|---|
+| **Minh Khang** | Muốn có chức trước kỳ họp mặt gia đình. Sợ bị hỏi chi tiết về sản phẩm mang tên mình | Rủ bạn đứng chung khi có chuyện, thường để bạn giải quyết phần khó |
+| **Ông Lộc** | Muốn báo cáo đẹp trước khi bàn giao. Sợ một đơn thư phá hỏng kỳ cuối | Cho bạn dự giao ban và giao việc trực tiếp |
+| **Bà Mai** | Muốn chứng minh nhóm cũ quản lý lỏng lẻo. Sợ lỗi từ hồ sơ cũ chuyển thành trách nhiệm mới | Hỏi ý bạn trước khi lập biên bản, đưa tên bạn vào nhóm rà soát |
+| **Chị Vân** | Muốn bảo vệ người làm thật, cũng sợ một lỗi của mình làm chậm cả tổ | Sẵn sàng làm chứng bằng sổ trực và xác nhận phần việc |
+| **Ông Thạch** | Muốn một người nhà ở vị trí có tiếng nói | Không trực tiếp chấm điểm. Một cuộc điện thoại của ông đủ làm thay đổi cuộc họp |
+| **Bà Sáu** | Muốn giấy tờ được sửa một lần để không phải mất thêm ngày bán hàng | Nhớ người nào đã giữ lời. Mang giấy hẹn trở lại khi có sai lệch |
 
 Bốn quan hệ được ghi số là **Lộc, Mai, Vân, Khang**, theo đúng thứ tự trên phiếu. Ông Thạch, bà Sáu và gia đình người chơi được ghi bằng sự kiện. Cách ghi này giữ phiếu gọn khi câu chuyện có thêm người.
 
@@ -55,3 +73,21 @@ Khang có thể thuyết trình trôi chảy và nhớ tên từng người ng�
 ## Những việc theo người chơi sang kỳ sau
 
 Mỗi lần viết một lời hứa, ghi người nghe, lượt đối chiếu và việc sẽ xảy ra nếu thất hứa. Trong chương 1, lời hứa ở 4A được thử tại 7B. Hai dấu vết 2B và 5A chỉ có tác dụng tranh suất khi dùng ở 8B. Khoản chi 7C giữ nguyên trong sổ kể cả khi thua hoặc nghỉ. Thứ không có hạn xử lý trong chương này được ghi vào hồ sơ bàn giao ở cuối [kịch bản](chuong-1.md).
+
+<a id="nguoi-tiep-quan"></a>
+## Người tiếp quản ban qua sáu chương
+
+**Dành cho người viết kịch bản.** Mỗi dòng ghi tuổi, chức vụ và tổng thâm niên công vụ vào **đầu lượt nhận bàn giao**. Chỉ công bố tên người kế nhiệm ở lượt liền trước theo [lịch luân chuyển](su-nghiep.md).
+
+| Người tiếp quản | Lượt | Tuổi | Chức vụ khi nhận bàn giao | Thâm niên |
+|---|---|---|---|---|
+| Bà Mai | 8 | 48 | Trưởng phòng Kiểm tra | 25 năm |
+| Ông Duy | 16 | 46 | Trưởng phòng Kế hoạch | 22 năm |
+| Bà An | 24 | 44 | Trưởng phòng Kiểm tra | 21 năm |
+| Bà Hà | 32 | 47 | Trưởng phòng Điều phối, vừa chuyển về Sở | 24 năm |
+| Ông Lâm | 40 | 51 | Phó giám đốc Sở phụ trách nghiệp vụ | 28 năm |
+| Bà Quỳnh | 48 | 42 | Trưởng phòng Tổng hợp | 19 năm |
+
+Tính tuổi theo [số tháng đã qua](../core/cuoc-doi.md). Chỉ cộng thâm niên trong thời gian còn làm việc. Đổi chức thì bắt đầu đếm thời gian giữ chức mới, giữ nguyên tổng thâm niên. Những con số này giúp đọc bối cảnh và không cộng điểm xét chức.
+
+Ví dụ, Mai nhận bàn giao sau 60 tháng. Khi ấy bà đã làm trưởng phòng 8 năm nhưng mới bắt đầu chủ trì ban. Đến cuối lượt 8, bạn và Khang đều có 6 năm công tác, riêng Khang đã có 4 năm phụ trách tổ.

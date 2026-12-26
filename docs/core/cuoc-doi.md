@@ -4,7 +4,7 @@
 
 ## Trước khi nhận việc
 
-Bạn 24 tuổi, vừa có công việc toàn thời gian đầu tiên, đã qua tuyển dụng và bắt đầu ở vị trí chuyên viên. Đang thuê trọ gần cơ quan. Tiền dành dụm có thể trang trải hơn hai tháng nếu mất lương. Mẹ thường phải đi xa để tái khám. Chị gái có thể đưa mẹ đi, nhưng mỗi lần như vậy chị mất một ngày bán hàng.
+Bạn 24 tuổi, vừa có công việc toàn thời gian đầu tiên, đã qua tuyển dụng và bắt đầu ở vị trí chuyên viên. Đang thuê trọ gần cơ quan. Tiền dành dụm có thể trang trải hơn hai tháng nếu mất lương. Mẹ bạn 53 tuổi, làm nghề may tại nhà. Mỗi lần mẹ cần đi xa tái khám, chị gái bạn, 29 tuổi, có thể đưa mẹ đi nhưng phải đóng sạp cả ngày.
 
 Chọn **hai ưu tiên khác nhau**, khoanh điều quan trọng hơn và viết một câu về giới hạn của mình. Ví dụ “Tôi có thể chờ thêm một kỳ xét, miễn là tối về không phải làm hộ người khác”. Hai lựa chọn này chỉ dùng khi nhìn lại, không cộng điểm hay đổi độ khó.
 

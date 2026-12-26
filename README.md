@@ -10,7 +10,7 @@
 
 **Chương 1 · Chiếc bàn kê thêm** đặt người chơi vào Phòng Xác minh của một cơ quan hư cấu. Bạn có thể cứu một hồ sơ, lấy lại tên trên báo cáo, đổi chỗ dựa trước kỳ luân chuyển hoặc quyết định rằng cái ghế ấy không đáng để theo đuổi.
 
-[Đọc kịch bản 8 lượt](docs/government/chuong-1.md) · [Lấy phiếu chơi tay](docs/government/phieu.md) · [Xem các ván đã tính](docs/government/kiem-thu.md)
+[Hồ sơ nhân vật](docs/government/nhan-vat.md#ho-so) · [Đọc kịch bản 8 lượt](docs/government/chuong-1.md) · [Lấy phiếu chơi tay](docs/government/phieu.md) · [Xem các ván đã tính](docs/government/kiem-thu.md)
 
 ## Thử một ván
 
@@ -27,7 +27,7 @@
 | [Một cuộc đời](docs/core/cuoc-doi.md) | Chọn ưu tiên, tính tuổi, giữ hồ sơ, nghỉ việc và tự nhìn lại |
 | [Một ngày ở Phòng Xác minh](docs/government/moi-truong.md) | Hiểu luồng hồ sơ, quyền hạn, phúc lợi, trách nhiệm và ranh giới hư cấu |
 | [Chỉ số và lịch làm việc](docs/government/chi-so.md) | Tra công thức, giá trị đầu, chi phí, giới hạn và nhịp một lượt |
-| [Con người và hai phe](docs/government/nhan-vat.md) | Theo dõi tín nhiệm, bảo trợ, mâu thuẫn và phản ứng của đồng nghiệp |
+| [Con người và hai phe](docs/government/nhan-vat.md) | Tra tuổi, chức vụ, thâm niên, quan hệ và động cơ của từng nhân vật |
 | [Chiếc ghế và kỳ luân chuyển](docs/government/cong-danh.md) | Xem quyền quyết định, lịch đổi người, điều kiện dự xét và cách phân thắng bại |
 | [Khung 48 lượt](docs/government/su-nghiep.md) | Đọc sáu chương, các cơ hội và nhánh dành cho người chưa lên chức |
 | [Chiếc bàn kê thêm](docs/government/chuong-1.md) | Duyệt từng cảnh, lời thoại, lựa chọn, hệ quả ngay và hệ quả đến muộn |

@@ -17,7 +17,7 @@ Một lượt kể về một ngày quan trọng trong một giai đoạn. Sau t
 
 Đây là chuỗi cơ hội thuận lợi nhất trên giấy. **Không tự thăng chức theo chương.** Từ chương 2, mỗi dịp mở vị trí cao có thể để lại công việc ở bậc dưới do người khác chuyển lên. Ghi rõ ghế trống nào liên quan đến nhân vật và chỉ xét nấc kế tiếp nếu đủ tiêu chuẩn. Khi hết suất, cho nhân vật xử lý ảnh hưởng của người mới lên cách làm việc của mình.
 
-Các nhân vật Duy, An, Hà, Lâm và Quỳnh có quan điểm riêng. Điểm tín nhiệm cá nhân mới khởi đầu ở 0 khi họ xuất hiện, trừ khi đã có lịch sử gặp gỡ. Chuyển giá trị của người cũ sang sổ cựu đồng nghiệp. Không xóa lời hứa và chữ ký khi một phe mất quyền.
+Xem [tuổi, chức vụ và thâm niên của từng người khi nhận bàn giao](nhan-vat.md#nguoi-tiep-quan). Điểm tín nhiệm cá nhân mới khởi đầu ở 0 khi họ xuất hiện, trừ khi đã có lịch sử gặp gỡ. Chuyển giá trị của người cũ sang sổ cựu đồng nghiệp. Không xóa lời hứa và chữ ký khi một phe mất quyền.
 
 Lượt 1–8 có luật vận hành. Từ lượt 9, mỗi hàng dưới đây là đề cương tình huống và hệ quả cần viết tiếp. Chưa dùng các hàng đề cương như thẻ sự kiện có điểm.
 
@@ -91,7 +91,7 @@ Lượt 1–8 có luật vận hành. Từ lượt 9, mỗi hàng dưới đây 
 
 | Lượt | Sự kiện | Quyết định và điều để lại |
 |---|---|---|
-| 33 | Người từng gọi điện | Ông Thạch đã nghỉ. Khang mất một phần chỗ dựa, nhờ bạn xác nhận hồ sơ hai người cùng làm năm đầu |
+| 33 | Người từng gọi điện | Ông Thạch đã nghỉ hưu từ lâu. Người cuối cùng từng làm cùng ông vừa rời hội đồng. Khang mất thêm một chỗ dựa, nhờ bạn xác nhận hồ sơ hai người cùng làm năm đầu |
 | 34 | Kho lưu trữ ngập nước | Chọn ưu tiên phục hồi hồ sơ quyền lợi của dân hay tài liệu đang bảo vệ thành tích đơn vị |
 | 35 | Rút một chữ ký | Đồng nghiệp cũ muốn đổi nội dung bản giải trình. Xem lại những ý kiến đã từng đứng tên |
 | 36 | Chuyển đi xa | Vị trí cao hơn ở nơi khác đi kèm mẹ già cần chăm sóc. Chuyển đơn vị vẫn thuộc đường nhà nước |

@@ -1,6 +1,6 @@
 # Chương 1 · Chiếc bàn kê thêm
 
-[Trang đầu](../../README.md) · [Phiếu chơi tay](phieu.md) · [Luật chỉ số](chi-so.md) · [Luật xét chức](cong-danh.md) · [Ván mẫu](kiem-thu.md)
+[Trang đầu](../../README.md) · [Hồ sơ nhân vật](nhan-vat.md#ho-so) · [Phiếu chơi tay](phieu.md) · [Luật chỉ số](chi-so.md) · [Luật xét chức](cong-danh.md) · [Ván mẫu](kiem-thu.md)
 
 **Bản đọc duyệt.** Nếu diễn thử, che hai cột bên phải cho đến khi người chơi trả lời. Đọc phần đầu lượt trước khi xếp hai ô lịch. Sau lịch, đọc cảnh và chọn đúng một dòng. Mỗi lượt kết bằng quyết toán và một dòng nhật ký. Mọi thay đổi tính theo điểm, riêng T tính bằng triệu đồng.
 
@@ -13,13 +13,13 @@
 
 *Tháng 1–6 · Còn 7 lượt đến bàn giao · Cuối lượt +6 T*
 
-**Đầu lượt.** Bạn đến nhận việc. Phòng có bảy bàn, tám người. Bác bảo vệ vừa khiêng từ kho lên một cái bàn chân ngắn. Vân gấp tờ lịch cũ chèn chân bàn cho bạn rồi đưa cuốn sổ có đánh dấu từng dãy nhà ở Bến Sậy.
+**Đầu lượt.** Bạn 24 tuổi, đến nhận việc ở Phòng Xác minh. Phòng có bảy bàn, tám người. Bác bảo vệ vừa khiêng từ kho lên một cái bàn chân ngắn. Chị Vân, 36 tuổi, gấp tờ lịch cũ chèn chân bàn cho bạn. Chị làm ở đây đã 13 năm. Chị đặt lên bàn bạn cuốn sổ mình giữ suốt 9 năm, từng dãy nhà ở Bến Sậy được đánh dấu bằng một màu mực.
 
 > **Vân** — Khi máy bảo trùng, em tìm trang giấy này trước. Chị đã khoanh căn 16C.
 >
 > **Lộc** — Để Khang ngồi máy cạnh anh. Cậu Thạch vừa gọi, nhờ phòng mình dìu dắt cháu.
 
-Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ trì. Cả bạn lẫn Khang đều là chuyên viên mới, cùng lương. Nghiệp vụ của Khang là 28 ở sổ tác giả. Xếp hai ô lịch.
+Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ trì. Minh Khang hơn bạn một tuổi. Hai người cùng nhận việc sáng nay, cùng chức danh chuyên viên và cùng mức lương. Nghiệp vụ của Khang là 28 ở sổ tác giả. Xếp hai ô lịch.
 
 **Cảnh chính.** Khang chưa mở được bản dữ liệu, nhưng trong bảng phân công vừa in, cậu đứng tên chủ trì lô đầu. Bạn là người phối hợp. Cuối giờ, ba người mời bạn học cách làm việc, ở ba nơi khác nhau.
 
@@ -88,7 +88,7 @@ Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ t
 >
 > **Vân** — Họp chọn cách triển khai, em ạ.
 
-Khang có N 32 và G 18. Bạn có ít nhất 40 N. Bảng thông báo ghi mức thông thường là 48 N và 25 G. Một bức ảnh buổi gặp mặt do gia đình Khang đài thọ còn trên màn chiếu, ông Thạch ngồi cạnh người ký. Việc giao tổ cho Khang xảy ra ở mọi ván còn tiếp tục. Từ lượt 5 cậu nhận 11 triệu mỗi tháng và được phân việc cho nhóm. Bạn vẫn nhận 9 triệu.
+Cuối năm công tác thứ hai, bạn 26 tuổi, Khang 27. Trong phòng, chị Vân đã làm 15 năm và vẫn là chuyên viên. Khang có N 32 và G 18. Bạn có ít nhất 40 N. Bảng thông báo ghi mức thông thường là 48 N và 25 G. Một bức ảnh buổi gặp mặt do gia đình Khang đài thọ còn trên màn chiếu, ông Thạch ngồi cạnh người ký. Việc giao tổ cho Khang xảy ra ở mọi ván còn tiếp tục. Từ lượt 5 cậu nhận 11 triệu mỗi tháng và được phân việc cho nhóm. Bạn vẫn nhận 9 triệu.
 
 **Phần quyết định của bạn.** Sau cuộc họp, Lộc muốn bạn ở lại giúp Khang đến hết kỳ. Mai cần người biết cách đọc sổ cũ. Vân nhắc vẫn còn cả một tổ đối chiếu cần người làm.
 
@@ -184,7 +184,9 @@ Nếu có 4A và chọn 7C hoặc 7D, ghi bạn đã hoàn tất phần báo cá
 
 *Tháng 61–72 · Bàn giao hôm nay · Cuối lượt +12 T ở lương cũ*
 
-**Đầu lượt.** Mai ký nhận ban. Lộc ngồi hàng ghế khách mời. Đổi trọng số chủ trì trước khi tính bất cứ hồ sơ nào. Đóng L và M. Xếp hai ô còn lại rồi khoanh N, G và bốn mức tín nhiệm hiện có. Khang có N 36, G 34 và đặc cách dự xét dù thiếu N.
+**Đầu lượt.** Bà Mai, 48 tuổi, ký nhận bàn giao sau 25 năm công tác. Ông Lộc vẫn là trưởng phòng của bạn, nhưng hôm nay ông ngồi hàng ghế khách mời. Đổi trọng số chủ trì trước khi tính bất cứ hồ sơ nào. Đóng L và M. Xếp hai ô còn lại rồi khoanh N, G và bốn mức tín nhiệm hiện có. Khang có N 36, G 34 và đặc cách dự xét dù thiếu N.
+
+**Cuối lượt.** Thư ký đọc hồ sơ của bạn và Khang. Cùng ngày nhận việc, cùng sáu năm công tác. Đến mục kinh nghiệm quản lý, chị đọc “Minh Khang, bốn năm phụ trách tổ”. Dòng của bạn để trống.
 
 > **Mai** — Hôm nay có một chùm chìa khóa, hai người có tên. Mời anh chị bổ sung cho hồ sơ của mình.
 >
