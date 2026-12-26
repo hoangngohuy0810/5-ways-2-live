@@ -1,0 +1,92 @@
+# Phiếu thử · Chiếc bàn kê thêm
+
+[Kịch bản](chuong-1.md) · [Cách tính](chi-so.md) · [Ưu tiên và nghỉ việc](../core/cuoc-doi.md) · [Đối chiếu ván đã tính](kiem-thu.md)
+
+Sao chép phiếu cho mỗi ván. Để thử như người chơi, che phần hậu trường. Các mã chữ trên lịch chỉ có nghĩa khi đi kèm ô thời gian. Ví dụ **HX · 1A** nghĩa là học rồi xử lý hồ sơ, sau đó chọn câu trả lời A của lượt 1.
+
+## Mặt người chơi
+
+**Tên** ........................................　**Ưu tiên 1** .................................　**Ưu tiên 2** .................................
+
+Khoanh hai điều trong sáu điều sau. Ổn định · Thu nhập · Quyền lực · Sự công nhận · Chính trực · Cân bằng cuộc sống
+
+**Điều tôi không muốn đánh đổi** ............................................................................................................................
+
+**Mở ván.** 24 tuổi, chuyên viên, 9 triệu mỗi tháng, chi phí sống 8 triệu. Lịch đổi người hiện từ đầu. Được chọn **Nghỉ việc** trước mỗi lượt và sau lượt 8. Mốc còn lại 0 là lúc chủ trì vừa đổi.
+
+| Lượt | Còn | Lịch | Chọn | Tiền T | Sức S | Năng lực N | Ghi nhận G | Tháng đã làm | Ai chịu hậu quả? |
+|---|---|---|---|---|---|---|---|---|---|
+| Gốc | 7 | — | — | 18 | 72 | 40 | 10 | 0 | |
+| [1](chuong-1.md#luot-1) | 7 | | | | | | | 6 | |
+| [2](chuong-1.md#luot-2) | 6 | | | | | | | 12 | |
+| [3](chuong-1.md#luot-3) | 5 | | | | | | | 18 | |
+| [4](chuong-1.md#luot-4) | 4 | | | | | | | 24 | |
+| [5](chuong-1.md#luot-5) | 3 | | | | | | | 36 | |
+| [6](chuong-1.md#luot-6) | 2 | | | | | | | 48 | |
+| [7](chuong-1.md#luot-7) | 1 | | | | | | | 60 | |
+| [8](chuong-1.md#luot-8) | 0 | | | | | | | 72 | |
+
+**Trình tự.** Xem tin đến hạn → hai ô lịch khác nhau → chọn một cách ứng xử → đọc phản hồi → cộng tiền ròng cuối kỳ → ghi số cuối lượt. Bốn lượt đầu cộng 6 T mỗi lượt. Bốn lượt sau cộng 12 T mỗi lượt. Ghi số tháng ở dòng cuối đã chơi nếu nghỉ sớm.
+
+| Ô | Tác động | Ô | Tác động |
+|---|---|---|---|
+| H · Học | T−3, S−3, N+4 | X · Xử lý | S−5, G+4 hoặc G+5 nếu N đã từ 55 |
+| L · Theo Lộc | S−2, gặp Lộc | M · Theo Mai | S−2, gặp Mai |
+| D · Gia đình | T−2, S+4, ghi một kỳ D | R · Nghỉ | S+9 |
+
+Nếu S dưới 30 sau tin đầu lượt, ô trái phải là R. Cấm ghép L và M. Lượt 8 đóng cả L và M. T không âm, S/N/G trong 0–100. Kiểm tra giới hạn sau từng ô hoặc dòng. Nếu phân vân, RX luôn dùng được.
+
+**Ví dụ một lượt.** Lượt 1 chọn HX rồi 1A. Sau H có 15/69/44/10. Sau X có 15/64/44/14. Học với Vân đưa N lên 46 và quan hệ Vân lên 1. Cộng 6 T rồi điền 21/64/46/14 vào phiếu.
+
+## Mặt tác giả
+
+L hoặc M tăng 1 tín nhiệm của người tương ứng. Chặn từng quan hệ từ −3 đến +3. Ở lượt 8, dòng “Chốt” được điền **sau xếp lịch nhưng trước tác động của phát biểu**. Các dòng khác ghi trạng thái cuối kỳ.
+
+| Lượt | Lộc | Mai | Vân | Khang | Điều cần đợi hoặc đã giải quyết |
+|---|---|---|---|---|---|
+| Gốc | 0 | 0 | 0 | 0 | |
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+| 6 | | | | | |
+| 7 | | | | | |
+| Chốt 8 | | | | | |
+| Cuối 8 | | | | | |
+
+### Nhắc việc
+
+- [ ] **Đầu 2.** 1A giúp S+2.
+- [ ] **Cuối 4.** Khang được giao tổ dù dưới ngưỡng. Ghi nếu có lời hứa 4A.
+- [ ] **Đầu 5.** 2A trừ 4 G, 2B cộng 2 G, 2C trừ 3 S. Giữ giấy 2B và 5A riêng.
+- [ ] **Đầu 6.** Nếu 3B thì G−4, Mai−1.
+- [ ] **Đầu 7.** 6C làm S−4 và G−3, có thêm 3B thì dừng xét. 6D làm Lộc−1. Nếu 5B và Khang từ 2 thì S+2. Công bố Mai.
+- [ ] **Trong 7.** 4A gặp 7B trừ Lộc tổng cộng 2. 7C cần đủ 48 T ngay sau lịch, đánh dấu khoản chi cần giải trình.
+- [ ] **Đầu 8.** Đổi chủ trì, khóa L và M, xếp lịch và chụp hồ sơ. Đếm chứng cứ. Sau phán quyết áp dụng hậu quả một lần.
+
+### Biên bản xét giao tổ
+
+| Nội dung | Điền tại bàn |
+|---|---|
+| Sau ô lịch thứ hai | N = …　G = …　Lộc = …　Mai = …　Vân = …　Khang = … |
+| Cách phát biểu | 8A / 8B / 8C |
+| Thứ tự xét | 8C rút trước. Sau đó kiểm tra 3B cùng 6C. Cuối cùng cần N ≥ 48 và G ≥ 25 |
+| Thành phần điểm | N … + G … + Mai … + Lộc … + Vân … + Khang … + tiền … = … |
+| Điểm đối thủ | 8A lấy 10. Với 8B, có 0 / 1 / 2 chứng cứ thì lấy 10 / 9 / 6 |
+| Phán quyết | Chỉ thắng khi điểm cao hơn. Người giữ chìa khóa là … |
+| Giá phải trả sau xét | 8B trừ 5 S, 2 Khang, 1 Lộc. 8C cộng 4 S, 1 Vân |
+
+Tra [bảng trọng số](cong-danh.md). Chia N cho 20 và G cho 15, lấy phần nguyên và tối đa 3 mỗi phần. Mai âm / 0 / 1 / từ 2 cho −2 / 0 / 2 / 4. Lộc từ 2 cho +1, Vân từ 2 cho +2. Lộc, Vân và Khang từ −2 trở xuống trừ mỗi người 1. Phần còn lại 0. Thêm 4 khi có 7C.
+
+## Chốt ván hoặc tạm dừng
+
+- **Trạng thái**　Đang công tác / Đã nghỉ · chờ chọn đường. Lượt cuối đã nhận lương …　Lượt tiếp theo nếu còn ở cơ quan …
+- **Cuộc đời**　Tuổi …　Kinh nghiệm … tháng　T …　S …　S thấp nhất cuối kỳ …　Kỳ dành cho gia đình …　Dự phòng trọn … tháng
+- **Cơ quan**　Chức vụ và thời gian đã giữ …　N …　G …　Lương kỳ tới nếu còn làm …　Người đang chủ trì …
+- **Lịch sử**　Đính kèm hai bảng trên. Kỹ năng đã thể hiện …　Biên bản giữ được …　Lời hứa / trách nhiệm / khoản chi chưa giải quyết …
+- **Ưu tiên thứ nhất**　Tôi từng muốn …　Ở lượt … tôi đã …　Kết quả …
+- **Ưu tiên thứ hai**　Tôi từng muốn …　Ở lượt … tôi đã …　Kết quả …
+- **Nếu thử lại**　Tôi sẽ đổi duy nhất … vì …　Tôi muốn tiếp tục / rời cơ quan / cần thêm trải nghiệm vì …
+
+Khi nghỉ, giữ phiếu cuối cùng và dừng thời gian. Không điền các lượt chưa chơi. Khi thử lại để so sánh, sao chép phiếu tới ngay trước quyết định muốn đổi, kiểm tra lại điều kiện từng lượt sau đó.

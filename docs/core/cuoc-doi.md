@@ -1,0 +1,60 @@
+# Một cuộc đời · Từ ngày nhận việc đến lúc rời đi
+
+[Trang đầu](../../README.md) · [Phiếu ghi ván](../government/phieu.md) · [Sáu chương](../government/su-nghiep.md)
+
+## Trước khi nhận việc
+
+Bạn 24 tuổi, vừa có công việc toàn thời gian đầu tiên, đã qua tuyển dụng và bắt đầu ở vị trí chuyên viên. Đang thuê trọ gần cơ quan. Tiền dành dụm có thể trang trải hơn hai tháng nếu mất lương. Mẹ thường phải đi xa để tái khám. Chị gái có thể đưa mẹ đi, nhưng mỗi lần như vậy chị mất một ngày bán hàng.
+
+Chọn **hai ưu tiên khác nhau**, khoanh điều quan trọng hơn và viết một câu về giới hạn của mình. Ví dụ “Tôi có thể chờ thêm một kỳ xét, miễn là tối về không phải làm hộ người khác”. Hai lựa chọn này chỉ dùng khi nhìn lại, không cộng điểm hay đổi độ khó.
+
+| Ưu tiên | Bằng chứng cần giữ | Câu hỏi khi dừng |
+|---|---|---|
+| Ổn định | Số tháng có lương, tiền dự phòng, nguy cơ bị đình xét | Mức an tâm ấy có bù được những việc mình không kiểm soát nổi? |
+| Thu nhập | Lương cá nhân, tiền cuối kỳ, khoản chi để tiếp cận quyền lực | Sau những khoản phải bỏ ra, mình còn bao nhiêu tháng tự do lựa chọn? |
+| Quyền lực | Ai thực sự được giao việc cho người khác, lời hứa đã nhận | Mình muốn quyền quyết định hay muốn được người khác nhìn nhận? |
+| Sự công nhận | Sản phẩm đã làm, người có tên trên biên bản, thành tích | Đã có lần nào mình chủ động nhường hoặc đòi lại công sức? |
+| Chính trực | Hồ sơ ưu tiên, cách sửa lỗi, nghĩa vụ còn nợ | Mình giữ giới hạn nào ngay cả khi không ai kiểm tra? |
+| Cân bằng cuộc sống | Sức khỏe thấp nhất, lịch gia đình và những lần phải ở lại | Ai trong nhà đã trả giá thay mình? |
+
+## Đồng hồ
+
+Sáu chương, mỗi chương tám lượt và sáu năm trong thế giới game. Trong từng chương, bốn lượt đầu dài sáu tháng mỗi lượt, bốn lượt sau dài mười hai tháng mỗi lượt. Một cảnh là ngày đáng nhớ nhất trong quãng ấy. Hai ô lịch là hai việc được ưu tiên suốt kỳ bên cạnh công việc thường ngày.
+
+| Vị trí trong chương | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Số tháng của lượt | 6 | 6 | 6 | 6 | 12 | 12 | 12 | 12 |
+| Số tháng cộng dồn trong chương | 6 | 12 | 18 | 24 | 36 | 48 | 60 | 72 |
+| Tuổi cuối lượt ở chương 1 | 24½ | 25 | 25½ | 26 | 27 | 28 | 29 | 30 |
+
+Tính tuổi từ tổng tháng đã sống. Cộng tháng làm việc vào kinh nghiệm chung và thâm niên tại cơ quan. Ghi riêng thời gian ở mỗi chức vụ. Nghỉ hưu ở tuổi 60 sau lượt 48 nếu vẫn ở cơ quan. Đây là lịch rút gọn của truyện, kể cả tuổi nghỉ hưu và lịch luân chuyển.
+
+## Thứ gì đi cùng nhân vật?
+
+| Hồ sơ cuộc đời | Phụ lục riêng của cơ quan |
+|---|---|
+| Tuổi theo tháng, tổng kinh nghiệm, thời gian từng công việc | Chức vụ trong phòng, thâm niên, mức lương, đánh giá thành tích |
+| Tiền mặt sau quyết toán, sức khỏe | Điểm nghiệp vụ công, nhận xét và sản phẩm đã làm |
+| Hai ưu tiên, giới hạn ban đầu, số kỳ dành cho gia đình | Quan hệ, ai từng giao việc, ai đang giữ quyền đề cử |
+| Nhật ký quyết định, kỹ năng có ví dụ, nghĩa vụ chưa giải quyết | Biên bản, lời hứa, việc đang xác minh, hệ quả chờ đến hạn |
+
+Ghi kỹ năng bằng một việc thực tế, ví dụ “đối chiếu hai sổ địa chỉ và tìm ra dòng trùng”. Khi mở đường khác, tác giả của đường đó quyết định công việc nào sử dụng được kinh nghiệm này. Không mang nguyên điểm thành tích công chức sang nghề khác.
+
+## Nút nghỉ việc
+
+Có mục **Nghỉ việc** giữa hai lượt, kể cả trước lượt 1 và sau lượt 8. Nếu đang xử lý một cảnh, hoàn tất lựa chọn và quyết toán lượt đó trước. Ở lượt 48 dùng kết nghỉ hưu. Bản thử chưa mô phỏng thời gian giải quyết thủ tục thôi việc.
+
+1. Hiện số dư, số tháng dự phòng trọn vẹn bằng phần nguyên của tiền chia 8, việc cần bàn giao và phần thu nhập sắp mất. Cho phép quay lại mà không tốn lượt.
+2. Khi xác nhận, ghi mốc cuối đã quyết toán. Chốt hồ sơ đang có, chuyển chức vụ sang mục lịch sử, ngừng lương từ lượt kế và đặt trạng thái **Đã nghỉ · chờ chọn đường**.
+3. Khóa thời gian ở mốc đó. Giữ các khoản đã chi, trách nhiệm và hậu quả đang chờ. Không tự xử lý một kỳ xét chức sau khi người chơi đã rời cơ quan.
+4. Trả tổng kết tạm. Bốn đường chưa mở chỉ hiện tên. Riêng làm chủ sẽ kiểm tra cả vốn và kinh nghiệm khi được thiết kế. Chưa đặt mức tối thiểu ở bản này.
+
+Ví dụ, rời đi sau lượt 4 sẽ giữ 24 tháng kinh nghiệm. Không nhận lương lượt 5, không mặc định có lời mời kinh doanh, không xóa dấu vết của một hồ sơ đã ký. Dừng sau lượt 8 để chờ phần tiếp cũng có thể giữ trạng thái **Đang công tác**. Hai trạng thái dùng cùng một mẫu lưu nhưng khác quyền hưởng lương.
+
+## Tự nhìn lại
+
+Kết chương là một lần kiểm tra giữa đường. Khi nghỉ việc hoặc nghỉ hưu, dùng toàn bộ nhật ký. Viết một đoạn ngắn cho mỗi ưu tiên, trích ít nhất một việc đã làm và một hệ quả có thật trong ván. Nếu người chơi nghỉ trước khi có đủ dữ liệu, ghi “Chưa có dịp kiểm chứng”.
+
+> Tôi chọn thu nhập và sự công nhận. Mình đã có tên trên quyết định, nhưng số tiền bỏ ra bằng bốn năm chênh lệch giữa lương và chi phí sống. Nếu phải làm lại, mình có dám chờ một kỳ khác?
+
+Đặt thêm câu hỏi “Mình thích công việc này đến đâu nếu người ký quyết định thay đổi?”. Cho phép sửa câu trả lời cho tương lai và giữ lại hai ưu tiên gốc để đối chiếu. Không chấm phần trăm phù hợp nghề, không kết luận tính cách từ một cảnh.
