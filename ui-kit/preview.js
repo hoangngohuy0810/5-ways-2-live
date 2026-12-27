@@ -53,9 +53,9 @@ function closeDialog(){
   if(cover.open)cover.close();
   picker.value=state.page
 }
-const modals=['cast','notes','schedule','resign','pause','settings','summary','finance','rotation'];
+const modals=['cast','notes','schedule','resign','pause','settings','summary','finance','rotation','power'];
 const pages=['home','paths','intro','story','outcome'];
-const state={tab:'demo',page:'home',career:0,choice:0,slots:['H','X'],log:[],large:false,calm:false,width:'auto',filter:'all',level:1};
+const state={tab:'demo',page:'home',career:0,choice:0,slots:['H','X'],log:[],large:false,calm:false,width:'auto',filter:'all'};
 const path=()=>careers[state.career];
 const isGov=()=>state.career===0;
 const episode=()=>isGov()?chapter[state.log.length]:path();
@@ -84,11 +84,15 @@ function person(id){
   if(id==='loc'&&booked()===8){role='Phó giám đốc';bio='Anh vừa được bổ nhiệm từ vị trí trưởng phòng. Chị Hạnh nhận phòng thay anh.'}
   if(id==='mai'&&turn()===8)bio='Chị vừa nhận quyền chủ trì Ban điều phối. Anh Lộc vẫn ở Sở.';
   if(id==='loc' && booked()>=7 && booked()<8)bio='Anh chuẩn bị bàn giao Ban điều phối cho chị Mai và vẫn phụ trách Phòng Xác minh.';
+  if(id==='tam'&&booked()>=5)role='Đã điều chuyển khỏi Sở';
+  if(id==='hai'&&booked()===8)role='Đã bàn giao chức giám đốc';
+  if(id==='thu'&&booked()>=5)role=booked()===8?'Giám đốc Sở':'Phó giám đốc Sở';
+  if(id==='hanh'&&booked()===8)role='Trưởng phòng Xác minh';
   const duration=experience*12+time;
-  return {name,age:fmt(age+time/12),role,bio,tenure:duration?years(duration)+(isGov()&&id!=='sau'?' công tác':' trong nghề'):'Vừa tốt nghiệp'};
+  return {name,age:fmt(age+time/12),role,bio,tenure:duration?years(duration)+(isGov()&&!['sau','oanh'].includes(id)?' công tác':' trong nghề'):'Vừa tốt nghiệp'};
 }
 function resetRun(i=0){
-  state.career=i;state.log=[];state.choice=0;state.slots=['H','X'];
+  trial=null;continuation=null;state.career=i;state.log=[];state.choice=0;state.slots=['H','X'];
 }
 function heading(label,action='paths',text='Đổi nghề'){
   return `<header class="mini-nav"><button class="brand" data-act="home" aria-label="Trang chủ">${art('logo','logo','5 Ways 2 Live')}</button>
@@ -112,7 +116,7 @@ function paths(){
       <span class="route-info"><strong>${c.name}</strong><span class="route-role">${c.role}</span>
        <span class="point">${art('check')}${c.plus}</span><span class="point">${art('clock')}${c.minus}</span></span>
       <span class="btn ${c.color}">Khám phá ${art('next')}</span></button>`).join('')}</div>
-    <p class="start-note">Làm nhà nước có 8 lượt. Mỗi nghề còn lại có một tình huống mở đầu để thử.</p>
+    <p class="start-note">Làm nhà nước có 8 lượt mở đầu và phần chơi tiếp theo chức vụ. Mỗi nghề còn lại có một tình huống mở đầu để thử.</p>
   </div>`;
 }
 function scenePhoto(speech=true){
@@ -147,7 +151,7 @@ function intro(){
         ${news.map(s=>`<p class="dispatch">${s}</p>`).join('')}
         ${isGov()?`<button class="balance" data-act="finance">${art('money')}<span><b>${current().t} triệu</b> · gồm ${current().reserve} triệu dự phòng</span>${art('next')}</button>`:''}
         <div class="card-actions">${isGov()?btn('Xếp lịch','schedule','jade','calendar'):btn('Nhận việc','story','jade','next')}</div>
-        ${isGov()?'<div class="text-nav"><button data-act="rotation">Lịch nhân sự</button><button data-act="notes">Sổ tay</button><button data-act="resign">Nghỉ việc</button></div>':''}
+        ${isGov()?'<div class="text-nav"><button data-act="rotation">Lịch nhân sự</button><button data-act="notes">Sổ tay</button><button data-act="power">Thử chức vụ</button><button data-act="resign">Nghỉ việc</button></div>':''}
       </section>
     </div></div>`;
 }
@@ -180,6 +184,7 @@ function outcome(){
     ${art(v?(v.result==='won'?'cup':'folder'):c[3]||path().people[state.choice],'portrait')}
     <h1>${title}</h1><p class="blurb">${story}</p>
     ${r?`<div class="impact">${delta.map((n,i)=>n?`<b>${art(stats[i][0])}${n>0?'+':''}${n} ${i?stats[i][1].toLowerCase():'triệu'}</b>`:'').join('')}</div>
+    ${r.turn===3&&r.choice===3?'<p>6 triệu dư từ lương và 3 triệu nhận của chị Oanh.</p>':''}
     <p class="caption">Đã chốt ${years(elapsed())} · Tuổi ${fmt(24+elapsed()/12)}</p>
     ${r.draw?`<p>Đã dùng ${r.draw} triệu vốn dự phòng.</p>`:''}`:'<span class="stamp">Hết cảnh mở đầu</span>'}</div>
     <div class="card-actions">${btn('Thử lại','story')+more}</div>
@@ -189,7 +194,7 @@ function outcome(){
 function draw(){
   picker.value=state.page;
   for(const opt of picker.options){
-    opt.hidden=!isGov()&&['schedule','notes','resign','summary','finance','rotation'].includes(opt.value);
+    opt.hidden=!isGov()&&['schedule','notes','resign','summary','finance','rotation','power'].includes(opt.value);
   }
   preview.className='desk stage view-'+state.page;
   if(state.page==='home')preview.innerHTML=home();
@@ -247,7 +252,13 @@ function slotList(){
   $('[data-act="apply"]',cover).disabled=tempSlots.length!==2;
 }
 function showCast(){
-  showDialog('Người bạn gặp',`<p>${path().place} · ${isGov()?'Lượt '+turn():'Ngày đầu'}</p><div class="cast-grid">${path().people.map(id=>{
+  const people=[...path().people];
+  if(isGov()){
+    if(turn()>=3)people.push('oanh');
+    if(turn()>=4)people.push('hanh','hai','tam');
+    if(turn()>=5)people.push('thu');
+  }
+  showDialog('Người bạn gặp',`<p>${path().place} · ${isGov()?'Lượt '+turn():'Ngày đầu'}</p><div class="cast-grid">${people.map(id=>{
     const p=person(id);return `<button data-act="person-${id}">${art(id,'portrait')}<strong>${p.name}</strong><small>${p.age} tuổi · ${p.role}</small></button>`
   }).join('')}</div>`,'wide','cast');
 }
@@ -277,33 +288,30 @@ function summary(){
   showDialog('Cuối chương 1',`<div class="profile"><span class="stamp">${real?'Đã chốt 5 năm':'Ván mẫu E'}</span>
     <h3>${endings[verdict.result][0]}</h3><p>${won?'Bạn nhận tổ, thu nhập chính từ năm sau là 132 triệu.':'Khang giữ tổ. Bạn tiếp tục làm chuyên viên với 108 triệu/năm.'}</p>
     ${hud(Service.publicStats(x))}<p>29 tuổi · 5 năm công tác · Khang 27 tuổi, đã quản lý 3 năm.</p>
-    ${real?`<p>Bạn đã dành ${x.d} kỳ cho gia đình. Còn đủ trang trải ${Math.floor(x.t/8)} tháng.${state.log[6].choice===2?' Khoản chi 36 triệu vẫn cần giải trình.':''}</p>`:''}
-    ${(real?btn('Lịch nhân sự','rotation','gold'):'')+btn('Chọn nghề','paths','jade')}</div>`,'wide','summary');
+    ${real?`<p>${state.log[2].choice===3?"Khoản 3 triệu của chị Oanh còn trong hồ sơ. ":""}Bạn đã dành ${x.d} kỳ cho gia đình. Còn đủ trang trải ${Math.floor(x.t/8)} tháng.${state.log[6].choice===2?' Khoản chi 36 triệu vẫn cần giải trình.':''}</p>`:''}
+    ${real?btn('Chơi tiếp · Sau cánh cửa','power-continue','jade'):btn('Thử chức vụ','power','jade')}
+    <div>${(real?btn('Lịch nhân sự','rotation','gold'):'')+btn('Chọn nghề','paths')}</div></div>`,'wide','summary');
 }
 function finance(){
   const x=displayed(),b=Service.budget(x,0);
+  const {received,spent}=Service.exposure(sceneDone()?[...state.log,record()]:state.log);
   showDialog('Thu nhập và vốn',`<div class="report"><div class="balance-head">${art('money')}<span><b>${x.t} triệu đồng</b><br>${b.cash} triệu tiết kiệm · ${x.reserve} triệu dự phòng</span></div>
-    <p>Chi từ tiết kiệm trước. Sinh hoạt hết 96 triệu/năm. Lương giám đốc gấp 11 lần chuyên viên.</p>
-    <label class="setting">Thu ngoài lương<select id="level">${[0,.5,1].map(v=>`<option value="${v}" ${state.level===v?'selected':''}>${v*100}%</option>`).join('')}</select></label>
-    <div id="model" aria-live="polite"></div>
-    <p>Tổng thu tính theo năm, vốn tính bằng triệu đồng. Tích lũy từ số 0 và hoàn vốn từ phần thu tăng thêm đều tính bằng năm. Đổi tỷ lệ ở đây chỉ để thử.</p>
-    ${btn('Đã hiểu','close','jade')}</div>`,'wide','finance');
-  model();
-}
-function model(){
-  const v=state.level;
-  $('#model').innerHTML=`<div class="earnings"><b>Bậc hiện tại</b><b>Tổng thu</b><b>Vốn</b><b>Tích lũy</b><b>Hoàn vốn</b>
-   ${Service.ranks.map((rank,i)=>{
-    const plan=i<4?Service.promotion(i,v):null;
-    return `<span>${rank}</span><span>${fmt(Service.pay[i]+Service.extra[i]*v)}</span>${['cost','save','recover'].map(field=>`<span>${plan?fmt(plan[field]):'—'}</span>`).join('')}`
-   }).join('')}</div>`;
+    <p>Lương cố định theo bậc. Chi sinh hoạt 96 triệu/năm. Tiền ngoài luồng chỉ phát sinh khi nhận một đề nghị và có thể bị thu hồi.</p>
+    <p><strong>Chương 1 · Nhận ngoài luồng ${received} triệu · Chi xin ưu ái ${spent} triệu.</strong></p>
+    <div class="earnings"><b>Chức vụ</b><b>Lương năm</b><b>Chi</b><b>Tích lũy</b><b>Hoàn vốn</b>
+      ${Service.ranks.map((rank,i)=>{
+        const plan=i<4?Service.promotion(i):null;
+        return `<span>${rank}</span><span>${fmt(Service.pay[i])}</span>${['cost','save','recover'].map(field=>`<span>${plan?fmt(plan[field]):'—'}</span>`).join('')}`
+      }).join('')}</div>
+    <p>Tiền tính bằng triệu đồng. Hai cột cuối tính theo năm, chỉ dựa vào lương. Tích lũy tính từ 0, hoàn vốn tính từ phần tăng lương nếu trúng. Có thể dự xét mà không chi.</p>
+    ${btn('Thử chức vụ','power','jade')}</div>`,'wide','finance');
 }
 function spend(){
   const b=Service.budget(planned(),Service.investment(0));
   if(b.short)return;
   showDialog('Trước khi chi',`<div class="report">${line('money','Chi 36 triệu để được ưu ái')}
     <p>Dùng ${36-b.fromReserve} triệu từ tiền khả dụng và ${b.fromReserve} triệu vốn dự phòng. Trước khi nhận lương, bạn còn ${b.remaining} triệu, đủ sống ${b.runway} tháng trọn vẹn.</p>
-    <p>Nếu nhận chức, bạn cần khoảng ${fmt(Service.promotion(0,state.level).recover)} năm để thu hồi với mức thu thêm ${state.level*100}%. Nếu mất suất, bạn vẫn phải giải trình khoản đã chi.</p></div>
+    <p>Nếu nhận chức, bạn cần khoảng ${fmt(Service.promotion(0).recover)} năm để thu hồi bằng phần tăng lương. Nếu mất suất, bạn vẫn phải giải trình khoản đã chi.</p></div>
     <div class="popup-actions">${btn('Cân nhắc lại','close')+btn('Vẫn chi','outcome','red')}</div>`);
 }
 function rotation(){
@@ -320,7 +328,7 @@ function rotation(){
 }
 function help(){
   showDialog('Cách chơi',`<div class="report"><p>Chọn một trong năm con đường. Đọc nhiệm vụ và chạm vào chân dung để biết mình sẽ làm việc với ai.</p>
-    <p>Ở Phòng Xác minh, bạn xếp hai hoạt động mỗi lượt, chọn cách xử lý rồi xem hệ quả. Qua tám lượt, bạn sẽ đi từ 24 đến 29 tuổi.</p>
+    <p>Ở Phòng Xác minh, bạn xếp hai hoạt động mỗi lượt, chọn cách xử lý rồi xem hệ quả. Qua tám lượt, bạn sẽ đi từ 24 đến 29 tuổi. Tại tổng kết, chọn Chơi tiếp để đối mặt với những lời đề nghị gắn với chức vụ.</p>
     <p>Nhấn A–D để chọn, Esc để tạm dừng. Thử bốn nghề còn lại bằng một tình huống mở đầu cho mỗi nghề.</p>
     <p>Ván chơi chỉ giữ trong trang đang mở. Về trang chủ hoặc đổi nghề sẽ bắt đầu lại.</p>${btn('Chọn nghề','paths','jade')}</div>`);
 }
@@ -435,9 +443,10 @@ function resign(){
 }
 function act(id){
   if(pages.includes(id))return toPage(id);
-  if(modals.includes(id))return ({cast:showCast,schedule,notes,resign,summary,pause,settings,finance,rotation})[id]();
+  if(modals.includes(id))return ({cast:showCast,schedule,notes,resign,summary,pause,settings,finance,rotation,power:powerMenu})[id]();
   const [action,...tail]=id.split('-'),value=tail.join('-');
   switch(action){
+    case 'power':powerAct(value);break;
     case 'route':choosePath(+value);break;
     case 'help':help();break;
     case 'close':closeDialog();break;
@@ -460,7 +469,7 @@ function act(id){
       state.slots=[...tempSlots];state.choice=0;toPage('story');notify('Đã xếp lịch · Chỉ số đã cập nhật');break;
     case 'leave':{
       const rows=sceneDone()?[...state.log,record()]:state.log;
-      const description=`${years(elapsed())} công tác · ${current().t} triệu đồng${rows[6]?.choice===2?' · Cần giải trình 36 triệu':''}`;
+      const description=`${years(elapsed())} công tác · ${current().t} triệu đồng${rows[2]?.choice===3?' · Đã nhận 3 triệu của chị Oanh':''}${rows[6]?.choice===2?' · Cần giải trình 36 triệu':''}`;
       toPage('paths');
       showDialog('Đã nghỉ việc',`<div class="profile">${art('mail','portrait')}<p>${description}</p>${btn('Chọn nghề','close','jade')}</div>`);break;
     }
@@ -507,9 +516,6 @@ document.addEventListener('keydown',e=>{
     const k='abcd'.indexOf(e.key.toLowerCase());
     $('#demo [data-act="opt-'+k+'"]')?.click();
   }
-});
-cover.addEventListener('change',e=>{
-  if(e.target.id==='level'){state.level=Number(e.target.value);model()}
 });
 const params = new URLSearchParams(location.search);
 const page=params.get('screen');

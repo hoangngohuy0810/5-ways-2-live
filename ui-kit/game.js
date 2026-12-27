@@ -14,26 +14,25 @@ const Service = (() => {
   const publicStats = x => [x.t,x.s,x.n,x.g];
   const ranks=['Chuyên viên','Tổ trưởng','Trưởng phòng','Phó giám đốc','Giám đốc'];
   // All amounts here are millions of VND per year. Only the story clock uses months.
-  const pay=[108,132,216,480,1188];
-  const extra=[0,4,12,36,108];
+  const pay=[108,132,216,276,360];
   const living=96;
-  const savingYears=[3,2.5,2,1];
-  const savings=(rank,level=1)=>pay[rank]+extra[rank]*level-living;
-  const investment=rank=>savings(rank)*savingYears[rank];
-  function promotion(rank,level=1,yearsLeft=5){
-    if(!Number.isInteger(rank)||rank<0||rank>=ranks.length-1||!Number.isFinite(level)||level<0||level>1||!Number.isFinite(yearsLeft)||yearsLeft<=0)
-      throw new RangeError('Kịch bản thu nhập không hợp lệ');
-    const raise=pay[rank+1]-pay[rank];
-    const increase=savings(rank+1,level)-savings(rank,level);
-    // Even a late offer leaves a positive margin at guaranteed salary alone.
-    const cost=Math.min(investment(rank),Math.floor(.9*raise*yearsLeft));
-    return {income:pay[rank]+extra[rank]*level,increase,cost,save:cost/savings(rank,level),
-      recover:cost/increase,profit:increase*yearsLeft-cost};
+  const savings=rank=>pay[rank]-living;
+  // A one-time request for preferential treatment, never deducted on appointment.
+  const investment=rank=>[36,100,264,420][rank];
+  function promotion(rank){
+    if(!Number.isInteger(rank)||rank<0||rank>=ranks.length-1)
+      throw new RangeError('Bậc không hợp lệ');
+    const increase=pay[rank+1]-pay[rank], cost=investment(rank);
+    return {cost,target:[3,2.5,2,1][rank],save:cost/savings(rank),recover:cost/increase};
+  }
+  const priority=3;
+  function exposure(history){
+    return {received:history[2]?.choice===3?priority:0,spent:history[6]?.choice===2?investment(0):0};
   }
   const changes = [
     [{n:2,v:1},{g:3,l:1,k:1},{s:-2,g:1,m:1}],
     [{s:-9,n:3,g:1,k:1},{s:-4,g:3,v:1,k:-1},{s:2,g:-2,l:-1,v:-1}],
-    [{g:2,l:-1,m:1},{g:5,l:2,k:1},{s:-7,n:2,g:2,v:1}],
+    [{g:2,l:-1,m:1},{g:5,l:2,k:1},{s:-7,n:2,g:2,v:1},{t:priority,g:2,l:1,v:-1}],
     [{s:-3,g:5,l:2,m:-1},{s:-4,n:3,m:2,l:-1},{g:2,v:1,k:-1}],
     [{g:4,k:-2,l:-1},{s:-4,k:2,l:1},{g:2,v:1,k:-1}],
     [{g:3,m:1,v:-2},{s:-6,n:2,v:1},{g:3,v:1,k:1},{g:2,m:2,v:-3,k:-1}],
@@ -66,10 +65,11 @@ const Service = (() => {
       event(delta,line);
     }
     if(turn===6 && prior(3)===1)event({g:-4,m:-1},'Ngày hẹn số 41 lệch sổ. Chị Mai yêu cầu giải trình. Thành tích −4.');
+    if(turn===6 && prior(3)===3)event({s:-3,g:-6,m:-2},'Người số 41 nộp đơn. Chị Oanh xác nhận đã đưa bạn 3 triệu. Sức khỏe −3, thành tích −6. Chị Mai mất lòng tin.');
     if(turn===7){
       if(prior(6)===2){
         event({s:-4,g:-3},'Hộ bị bỏ sót đã đến quầy. Sức khỏe −4, thành tích −3.');
-        if(prior(3)===1)news.push('Cả hai vụ đang được xác minh. Hội đồng tạm dừng xét hồ sơ của bạn.');
+        if([1,3].includes(prior(3)))news.push('Cả hai vụ đang được xác minh. Hội đồng tạm dừng xét hồ sơ của bạn.');
       }
       if(prior(6)===3)event({l:-1},'Anh Lộc trả lại bản nháp, bút phê “không thống nhất”.');
       if(prior(5)===1 && sheet.k>=2)event({s:2},'Khang báo vị trí mới của kho. Bạn khỏi chuyển hồ sơ hai lần. Sức khỏe +2.');
@@ -96,7 +96,7 @@ const Service = (() => {
   }
   function review(pre,history,choice){
     const proof=Number(history[1].choice===1)+Number(history[4].choice===0);
-    const blocked=history[2].choice===1 && history[5].choice===2;
+    const blocked=[1,3].includes(history[2].choice) && history[5].choice===2;
     const parts=[Math.min(3,Math.floor(pre.n/20)),Math.min(3,Math.floor(pre.g/15)),
       pre.m<0?-2:Math.min(4,2*pre.m),Number(pre.l>=2)-Number(pre.l<=-2),
       2*Number(pre.v>=2)-Number(pre.v<=-2),-Number(pre.k<=-2),history[6].choice===2?4:0];
@@ -149,6 +149,6 @@ const Service = (() => {
       {name:verdict?.result==='won'?'Bạn':'Minh Khang',from:0}]);
     return {log,leaders:leaders.map(d=>({...d,due:deadline(d.rank,d.start)}))};
   }
-  return {months,elapsed,initial,publicStats,opening,canPick,plan,settle,ranks,staffing,deadline,cascade,budget,pay,extra,promotion,savings,investment};
+  return {months,elapsed,initial,publicStats,opening,canPick,plan,settle,ranks,staffing,deadline,cascade,budget,pay,add,living,exposure,priority,promotion,savings,investment};
 })();
 if(typeof module!=='undefined')module.exports=Service;

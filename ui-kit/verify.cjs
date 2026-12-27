@@ -28,24 +28,19 @@ for(const route of careers){
 }
 for(const [i,scene] of chapter.entries()){
   assert(scene.job && scene.intro && scene.question && cast[scene.speaker]);
-  assert.equal(scene.options.length,[5,6].includes(i)?4:3);
+  assert.equal(scene.options.length,[2,5,6].includes(i)?4:3);
   for(const choice of scene.options)assert(ids.has(choice[3]));
 }
 assert.equal(Service.elapsed(8),60);
 assert.equal(Service.elapsed(4),24);
-assert.equal(Service.pay.at(-1)/Service.pay[0],11);
-const ratios=Service.pay.slice(1).map((n,i)=>n/Service.pay[i]);
-assert(ratios.every((x,i)=>i===0||x>ratios[i-1]));
-assert.deepEqual([0,1,2,3].map(i=>Service.promotion(i).save),[3,2.5,2,1]);
-for(let n=0;n<=100;n++){
-  let previous=Infinity;
-  for(let i=0;i<4;i++){
-    const p=Service.promotion(i,n/100);
-    assert(p.recover<previous);
-    previous=p.recover;
-    for(const y of [.5,1,2,5])assert(Service.promotion(i,n/100,y).profit>0);
-  }
+assert.deepEqual(Service.pay,[108,132,216,276,360]);
+assert.deepEqual([0,1,2,3].map(i=>Service.promotion(i).target),[3,2.5,2,1]);
+for(let rank=0;rank<4;rank++){
+  const {cost,save,recover}=Service.promotion(rank);
+  assert.equal(save,cost/(Service.pay[rank]-96));
+  assert.equal(recover,cost/(Service.pay[rank+1]-Service.pay[rank]));
 }
+assert.throws(()=>Service.promotion(4));
 for(let i=0;i<3;i++)assert.equal(Service.deadline(i,0),null);
 assert.equal(Service.staffing(29).log.length,0);
 assert.deepEqual(Service.staffing(30).log[0].chain.map(c=>c.name),['Chị Thu']);
@@ -91,7 +86,7 @@ const spending=Service.settle(reserve,['R','X'],2);
 assert.equal(spending.draw,12);
 assert.equal(spending.after.reserve,0);
 assert.equal(spending.after.t,12);
-for(const [count,expected] of [[1,[1002,2814,552,2760,648,3888]],[2,[1598,4661,869,0,648,3888]]]){
+for(const [count,expected] of [[1,[1049,3707,596,3720,1296,5184]],[2,[1682,6463,927,0,1296,5184]]]){
   const totals={won:0,lost:0,tie:0,short:0,blocked:0,withdraw:0};
   function walk(log){
     if(log.length===8){totals[log[7].verdict.result]++;return}
@@ -103,4 +98,91 @@ for(const [count,expected] of [[1,[1002,2814,552,2760,648,3888]],[2,[1598,4661,8
   walk([]);
   assert.deepEqual(Object.values(totals),expected);
 }
-console.log('OK · '+ids.size+' assets · 5 careers · 40 checkpoints · 23,328 decision sequences · promotions, reserves and payback');
+const Power=require('./power.js');
+function campaign(choices){
+  const log=[];
+  for(const [i,keys] of samples[2][0].split(' ').entries())
+    log.push(Service.settle(log,[...keys],'ABCD'.indexOf(choices[i])));
+  return log;
+}
+const play=(s,...keys)=>keys.reduce(Power.choose,s);
+const sampleC=campaign('BABABDCA');
+const team=Power.start(null,sampleC);
+assert.equal(team.rank,1);
+assert.equal(team.sheet.t,45);
+assert.equal(team.spent,36);
+assert.match(Power.offer(team).echo,/từng chi/);
+assert.equal(Power.offer(team).amount,36);
+const paid=play(team,'accept');
+assert.equal(paid.sheet.t,45+36+36);
+assert.equal(paid.years,1);
+assert.equal(paid.risk,3);
+assert.equal(play(paid,'contest').stopped,true);
+assert.equal(play(paid,'report').sheet.t,45+36*5);
+assert.equal(play(paid,'report').risk,0);
+assert.equal(play(paid,'call').unsettled,36);
+assert.equal(team.sheet.t,45);
+const caseD=campaign('BADABDCA');
+assert.equal(caseD[2].after.t,caseD[2].before.t+9);
+assert.equal(Service.opening(caseD.slice(0,5)).sheet.g,caseD[4].after.g-6);
+assert.equal(campaign('BADABCDA').at(-1).verdict.result,'blocked');
+const lost=Power.start(null,caseD);
+assert.equal(lost.rank,0);
+assert.equal(lost.opening,48);
+assert.equal(lost.spent,36);
+assert.equal(lost.received,3);
+assert.equal(play(lost,'fair','report').sheet.t,48+60-3);
+assert.throws(()=>Power.start(5));
+assert.throws(()=>Power.start(null,caseD.slice(1)));
+assert.throws(()=>Power.choose(team,'apply'));
+assert.throws(()=>Power.choose(paid,'accept'));
+
+// The same position permits different annual totals and a later clawback.
+const director=Power.start(4);
+const two=play(director,'accept','accept','fair');
+assert.equal(two.annual+Service.pay[4],1230);
+assert.equal(play(two,'contest').returned,870);
+assert.equal(play(two,'contest').sheet.t,90+5*(360-96));
+assert.equal(play(director,'fair','fair','fair').annual,0);
+const deputy=play(Power.start(3),'fair','fair','verify','apply','next','fair');
+assert.equal(Power.offer(deputy).amount,0);
+assert.throws(()=>Power.choose(deputy,'accept'));
+const supported=play(Power.start(1),'fair','verify','apply','next');
+assert.equal(supported.sheet.s-play(supported,'fair').sheet.s,2);
+const political=play(Power.start(1),'favor','contest','pay','next');
+assert.equal(Power.offer(political).amount,100);
+assert.match(Power.offer(political).echo,/Nam/);
+assert.equal(play(political,'accept').risk-political.risk,3);
+
+let endings=0;
+function walkTerm(s){
+  // Past chapter transactions are included once in the opening balance.
+  assert.equal(s.sheet.t,s.opening+s.wages-s.years*Service.living+
+    (s.received-s.inherited.received)-(s.spent-s.inherited.spent)-s.returned);
+  assert.equal(s.received-s.returned,s.unsettled);
+  assert(s.sheet.t>=0 && s.sheet.reserve<=s.sheet.t);
+  if(s.phase==='promoted'||s.phase==='end'){
+    assert.equal(s.years,5);
+    assert.equal(s.wages,5*Service.pay[s.rank]);
+    endings++;
+    return;
+  }
+  if(s.phase==='offer'){
+    const {who,affected}=Power.offer(s);
+    for(const id of [who,affected])assert(Power.contacts(s.rank).includes(id));
+  }
+  for(const [choice] of Power.choices(s))walkTerm(Power.choose(s,choice));
+}
+for(let i=0;i<5;i++){
+  const contacts=Power.contacts(i);
+  if(i)assert(contacts.length>Power.contacts(i-1).length);
+  for(const id of contacts)assert(ids.has(id)&&cast[id]);
+  walkTerm(Power.start(i));
+}
+walkTerm(team);walkTerm(lost);
+let fairCareer=Power.start(0);
+while(fairCareer.phase!=='end')fairCareer=Power.choose(fairCareer,Power.choices(fairCareer)[0][0]);
+assert.equal(fairCareer.rank,4);
+assert.equal(fairCareer.years,25);
+assert.equal(fairCareer.spent+fairCareer.received,0);
+console.log('OK · '+ids.size+' assets · 5 careers · 40 checkpoints · 31,104 chapter sequences · '+endings+' term paths · full clean career');

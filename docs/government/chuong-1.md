@@ -59,7 +59,7 @@ Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ t
 
 **Đầu lượt.** Đợt hỗ trợ tiếp theo mở danh sách. Nếu 2C, chị Sáu đến từ sớm lấy số cho hàng xóm và mang theo cơm nắm. Nếu 2A hoặc 2B, chị chỉ cho người mới quầy nào cần đến. Xếp lịch.
 
-**Cảnh chính.** Đã hết suất kiểm tra trong ngày. Lộc đặt một bìa hồ sơ lên bàn. Người đứng tên là một hộ đủ điều kiện, hồ sơ đến sau những người đang chờ.
+**Cảnh chính.** Đã hết suất kiểm tra trong ngày. Lộc đặt một bìa hồ sơ lên bàn. Chị Oanh đủ điều kiện nhưng đến sau. Chị đặt 3 triệu dưới bìa hồ sơ, nhờ bạn cho về kịp chuyến xe hàng.
 
 > **Lộc** — Chỗ người quen của cậu Thạch. Xê dịch một ngày thôi, có mất phần của ai đâu.
 >
@@ -70,6 +70,7 @@ Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ t
 | 3A | Giữ số thứ tự, tự giải thích với Lộc | G+2, Lộc−1, Mai+1 | Số 41 được gọi. Khi họp, Lộc nhắc khéo về “tinh thần linh hoạt” |
 | 3B | Đổi thứ tự theo lời Lộc | G+5, Lộc+2, Khang+1 | Số 41 mất thêm buổi chợ và giữ giấy hẹn. **Lệch ngày** sẽ bị phát hiện ở lượt 6 |
 | 3C | Xin mở thêm ca đối chiếu cho cả hai | S−7, N+2, G+2, Vân+1 | Cả hai được kiểm tra. Bạn lỡ bữa cơm ở nhà. Vân ở lại khóa tủ cùng bạn |
+| 3D | Nhận tiền của chị Oanh và gọi chị trước | T+3, G+2, Lộc+1, Vân−1 | Số 41 xin bản sao giấy hẹn. Chị Vân thấy bạn cất tiền. Đến lượt 6 có đơn phản ánh |
 
 **Khép cảnh.** Khang báo đã chuẩn bị xong bài trình bày thành tích. Cậu hỏi bạn chữ viết tắt tên chương trình nghĩa là gì.
 
@@ -128,7 +129,7 @@ Cuối năm công tác thứ hai, bạn 26 tuổi, Khang 24. Trong phòng, chị
 
 *Tháng 31–36 · Còn 2 lượt · Cuối lượt +6 T*
 
-**Đầu lượt.** Mở sổ chuẩn bị bàn giao. Nếu đã chọn 3B, giấy hẹn của người số 41 không khớp sổ lượt gọi. **G−4, Mai−1**. Mai yêu cầu giải trình, chưa kết luận sai phạm. Nếu 3A hoặc 3C, sổ khớp ngày. Xếp lịch.
+**Đầu lượt.** Mở sổ chuẩn bị bàn giao. Nếu đã chọn 3B, giấy hẹn của người số 41 không khớp sổ lượt gọi. **G−4, Mai−1**. Mai yêu cầu giải trình, chưa kết luận sai phạm. Nếu 3D, chị Oanh xác nhận đã đưa tiền sau khi người số 41 nộp đơn. **S−3, G−6, Mai−2**. Chưa thu hồi 3 triệu. Nếu 3A hoặc 3C, sổ khớp ngày. Xếp lịch.
 
 **Cảnh chính.** Ở một đợt khác, Vân đã ký xác nhận nhầm trang sổ. Hai hộ cùng tên bị gộp, một hộ chưa có trong danh sách đợt tới. Vân là người đã tìm cho bạn trang 16C ngày đầu. Chị cầm kính trên tay nhưng không đeo.
 
@@ -143,7 +144,7 @@ Cuối năm công tác thứ hai, bạn 26 tuổi, Khang 24. Trong phòng, chị
 | 6C | Gác việc sang kỳ sau để giữ bản báo cáo “không có lỗi” | G+3, Vân+1, Khang+1 | Tạm được khen. Một hộ chưa nhận được kết quả. Mở **kiểm tra lại** ở lượt 7 |
 | 6D | Đưa sai sót vào buổi họp của Mai để làm yếu nhóm Lộc | G+2, Mai+2, Vân−3, Khang−1 | Mai yêu cầu sửa và đưa tên Vân lên màn chiếu. Tại lượt 7 Lộc biết ai đã đưa chuyện ra |
 
-**Khép cảnh.** Nếu đã chọn 3B và giờ chọn 6A, 6B hoặc 6D, giấy hẹn số 41 vẫn còn trong nhật ký. Việc đã giải trình không làm mất khoản G trừ trước đó. Nếu cùng lúc có 3B và 6C, hai sự việc sẽ được xem chung.
+**Khép cảnh.** Nếu đã chọn 3B hoặc 3D và giờ chọn 6A, 6B hoặc 6D, giấy hẹn số 41 vẫn còn trong nhật ký. Việc đã giải trình không làm mất khoản G trừ trước đó. Nếu có (3B hoặc 3D) và 6C, hai sự việc sẽ được xem chung.
 
 <a id="luot-7"></a>
 ## 7 · Tấm biển úp trên bàn
@@ -155,7 +156,7 @@ Cuối năm công tác thứ hai, bạn 26 tuổi, Khang 24. Trong phòng, chị
 | Điều kiện | Tin và tác động một lần |
 |---|---|
 | Đã chọn 6C | Hộ bị thiếu mang giấy tới quầy. Nhóm phải mở lại sổ và sửa trước bàn giao. S−4, G−3 |
-| Đã chọn cả 3B và 6C | Hai việc cùng nằm trong hồ sơ chờ xác minh. Đặt **dừng xét lượt 8**, không xóa bằng tiền hoặc quan hệ |
+| Đã chọn (3B hoặc 3D) và 6C | Hai việc cùng nằm trong hồ sơ chờ xác minh. Đặt **dừng xét lượt 8**, không xóa bằng tiền hoặc quan hệ |
 | Đã chọn 6D | Lộc trả lại bản nháp có bút phê “không thống nhất”. Lộc−1 |
 | Đã chọn 5B và Khang hiện từ +2 | Cậu báo trước một buổi về nơi chuyển tài liệu. Bạn khỏi chuyển hai lần, S+2 |
 | Mọi ván | Niêm yết người nhận bàn giao là Mai. Chỉ có một suất phụ trách sau khi nhập tổ. Hôm nay là kỳ cuối còn ô L và M |
@@ -212,7 +213,7 @@ Chọn **một** cảnh theo thứ tự dưới đây, sau đó đọc các đo�
 | Trường hợp | Câu chuyện sau cuộc họp | Trạng thái đầu chương sau |
 |---|---|---|
 | 8C · Để chìa khóa lại | “Tôi xin nhận những hồ sơ khó. Phần phân công xin để người khác.” Vân kéo ghế mời bạn ngồi cạnh. Bạn chọn giới hạn lần đầu tiên trước cả phòng | Bạn là chuyên viên, Khang phụ trách tổ |
-| 3B cùng 6C và không rút · Ghế chờ ngoài hành lang | Thư ký trả lại bìa hồ sơ chưa mở. Trong phòng người ta vẫn ký như thường. Người số 41 ngồi ở quầy dưới tầng trệt, giấy hẹn trên đầu gối | Bạn là chuyên viên chờ xác minh, Khang phụ trách tổ |
+| (3B hoặc 3D) cùng 6C và không rút · Ghế chờ ngoài hành lang | Thư ký trả lại bìa hồ sơ chưa mở. Trong phòng người ta vẫn ký như thường. Người số 41 ngồi ở quầy dưới tầng trệt, giấy hẹn trên đầu gối | Bạn là chuyên viên chờ xác minh, Khang phụ trách tổ |
 | Thiếu N hoặc G · Chưa đủ tên trên giấy | Thư ký khoanh con số còn thiếu. Nếu G thiếu mà N đã đủ, Vân chỉ chồng hồ sơ do bạn sửa rồi lặng lẽ gấp tờ đánh giá | Bạn là chuyên viên, Khang phụ trách tổ |
 | Điểm bạn cao hơn · Nhận chìa khóa | Khang đẩy chùm chìa khóa sang cho bạn. Chưa hết buổi, cậu đã xin vắng cuộc phân ca ngày mai. Người phải ký nếu tổ sai bây giờ là bạn | Bạn phụ trách tổ, lương 11 từ lượt 9. Khang về chuyên viên |
 | Bằng điểm · Ưu tiên người có kinh nghiệm | Mai nói “Hai hồ sơ ngang nhau. Ta chọn người đã từng được giao tổ”. Bạn nhớ buổi họp mà không ai được hỏi có muốn giao tổ cho Khang hay không | Bạn là chuyên viên, Khang tiếp tục phụ trách |
@@ -231,7 +232,7 @@ Sau cảnh kết, đọc một chi tiết khớp với ván. Xét từ trên xu�
 | Đã rút tên | Lần này Vân hỏi trước khi đặt lô việc tiếp theo lên bàn bạn. “Phần này em còn nhận được không?” |
 | Trường hợp còn lại | Ngoài quầy, chị Sáu gọi đúng tên bạn. Chị vẫn nhớ người đã trả lời điện thoại ngày đầu |
 
-**Đoạn bổ sung.** Nếu 7C, đọc số dư sau khi quyết toán và câu “Có người nhắn rằng khoản chi ấy rồi sẽ có lúc phải giải thích”. Nếu 8B có đủ hai giấy tờ, tên cả nhóm được bổ sung vào biên bản dù ai thắng. Nếu không có kỳ D nào, chị gái nhắn “Tám lần vừa rồi chị đưa mẹ đi được, lần tới em thu xếp nhé”. Nếu có D, ghi số lần chị bạn giữ được ngày bán hàng.
+**Đoạn bổ sung.** Nếu 3D, ghi vào sổ 3 triệu đã nhận, còn chờ đối chiếu. Nếu 7C, đọc số dư sau khi quyết toán và câu “Có người nhắn rằng khoản chi ấy rồi sẽ có lúc phải giải thích”. Nếu 8B có đủ hai giấy tờ, tên cả nhóm được bổ sung vào biên bản dù ai thắng. Nếu không có kỳ D nào, chị gái nhắn “Tám lần vừa rồi chị đưa mẹ đi được, lần tới em thu xếp nhé”. Nếu có D, ghi số lần chị bạn giữ được ngày bán hàng.
 
 Chốt tiền bằng lương cũ, tuổi 29, tổng công tác 60 tháng. Đọc lại hai ưu tiên theo [hướng dẫn tự nhìn lại](../core/cuoc-doi.md). Kết thúc bản thử tại đây. Có thể giữ trạng thái đang làm việc, ghi nghỉ việc hoặc làm lại ván trên phiếu mới.
 
@@ -240,7 +241,7 @@ Chốt tiền bằng lương cũ, tuổi 29, tổng công tác 60 tháng. Đọc
 | Dấu vết | Khi nào trở lại | Điều đã cam kết trong khung truyện |
 |---|---|---|
 | 7C | Lượt 9 và 14 | Lời nhờ vả đi theo người đã nhận ưu ái. Kỳ rà soát kiểm tra lại nguồn chi, kể cả khi mất suất |
-| 3B và 6C | Lượt 9 | Người chơi được giải trình, giữ nguyên hồ sơ chờ cho tới khi có kết luận. Rút tên không xóa vụ việc |
+| (3B hoặc 3D) và 6C | Lượt 9 | Người chơi được giải trình, giữ nguyên hồ sơ chờ cho tới khi có kết luận. Rút tên không xóa vụ việc |
 | 2B, 5A và cách dùng ở 8B | Lượt 10 | Đồng nghiệp nhớ bạn đã bảo vệ tên họ hay đã giữ giấy trong ngăn bàn |
 | Quan hệ với Khang và người giữ ghế | Lượt 11 | Đổi người ký lệnh phân công. Lỗi do Khang gây ra không biến mất khi đổi ghế |
 | 4A cùng 7B | Lượt 13 | Lộc nhớ buổi họp bạn bỏ lỡ nếu cần anh xác nhận việc cũ |

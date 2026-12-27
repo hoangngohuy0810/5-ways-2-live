@@ -2,6 +2,8 @@
 
 [Trang đầu](../../README.md) · [Lịch thời gian](../core/cuoc-doi.md) · [Chức vụ và thu nhập](cong-danh.md) · [Kịch bản đủ tám lượt](chuong-1.md)
 
+[Sau cánh cửa](cong-danh.md#sau-canh-cua) là bản chơi rút gọn theo chức vụ, tách riêng khỏi đề cương lượt 9–58 dưới đây. Cả hai cùng kế thừa khoản nhận 3D, khoản chi 7C và kết quả giao tổ.
+
 ## Lịch treo bên máy chấm công
 
 Mỗi chương dài 5 năm với 8 lượt. Lịch bên dưới theo dõi Ban điều phối. Người chủ trì ban có ảnh hưởng đến kỳ xét. Các nhân sự ở cấp giám đốc có [lịch điều chuyển riêng](cong-danh.md). Khi người trong đơn vị được bổ nhiệm, xét tiếp chỗ vừa trống ở bậc dưới.
@@ -53,7 +55,7 @@ Trong game, kỳ xét bình thường đầu tiên đến sau 5 năm. Khoảng 5
 
 | Lượt | Sự kiện | Quyết định và điều để lại |
 |---|---|---|
-| 9 | Cuộc gọi sau buổi họp | Nếu có 7C, người hứa giúp gọi nhờ một việc riêng kể cả khi bạn thua. Nếu 3B và 6C, xử lý giải trình trước mọi lời mời. Nếu có cả hai, cuộc gọi tới sau phiên giải trình. Các ván còn lại nhận cuộc gọi đầu tiên của tổ mới |
+| 9 | Cuộc gọi sau buổi họp | Nếu có 7C, người hứa giúp gọi nhờ một việc riêng kể cả khi bạn thua. Nếu (3B hoặc 3D) và 6C, xử lý giải trình trước mọi lời mời. Nếu có cả hai, cuộc gọi tới sau phiên giải trình. Các ván còn lại nhận cuộc gọi đầu tiên của tổ mới |
 | 10 | Tên ở trang cuối | Người từng làm cùng xin xác nhận công sức. Cách dùng giấy tờ tại 8B ảnh hưởng việc họ có đứng ra làm chứng lại |
 | 11 | Ca trực khó xếp | Khang tiếp tục vắng mặt. Người thắng ở lượt 8 phải ký lịch. Người thua có thể đề nghị công khai số buổi trực |
 | 12 | Học xa nhà | Suất bồi dưỡng trùng đợt mẹ cần chăm sóc. Những kỳ D trước đây tác động đến việc chị gái có sẵn lòng thay ca |

@@ -42,9 +42,9 @@ L và M trùng lịch, không chọn cùng nhau. Ở lượt 8 cả hai nhóm đ
 
 ## Tiền về cuối kỳ
 
-Số dư mới bằng **tiền sau lịch và biến cố + số năm của lượt × (thu nhập năm khi mở lượt − 96)**. Chi phí sống cố định 8 triệu mỗi tháng gồm 3 tiền trọ, 3 ăn uống đi lại và 2 sinh hoạt, hỗ trợ gia đình. Đây là số minh họa của một nhân vật. Lương game là số có thể sử dụng sau các khoản trích, phúc lợi không quy thành khoản thưởng tiền lần hai.
+Số dư mới bằng **tiền sau lịch và biến cố + số năm của lượt × (lương năm khi mở lượt − 96)**. Chi phí sống cố định 8 triệu mỗi tháng gồm 3 tiền trọ, 3 ăn uống đi lại và 2 sinh hoạt, hỗ trợ gia đình. Đây là số minh họa của một nhân vật. Lương game là số có thể sử dụng sau các khoản trích, phúc lợi không quy thành khoản thưởng tiền lần hai.
 
-Trong chương đầu, người chơi nhận 108 triệu mỗi năm, dư 6 triệu ở lượt 1–6, dư 12 triệu ở lượt 7–8. Một ván không chi gì kết chương có 90 triệu. Dòng tiền riêng như chi học, lo việc nhà hoặc chi cho quan hệ làm thay đổi số ấy. Lương tăng chỉ khi có quyết định hiệu lực.
+Trong chương đầu, người chơi nhận 108 triệu mỗi năm, dư 6 triệu ở lượt 1–6, dư 12 triệu ở lượt 7–8. Một ván không chi gì và không nhận tiền của người dân kết chương có 90 triệu. Nếu nhận 3 triệu ở 3D, ghi riêng trong biến cố một lần. Đơn phản ánh ở lượt 6 chưa làm mất khoản này. Dòng tiền riêng như chi học, lo việc nhà hoặc chi cho quan hệ làm thay đổi số ấy. Lương tăng chỉ khi có quyết định hiệu lực.
 
 **Vốn đầu kỳ.** T đã gồm 18 triệu tiền tiết kiệm và 12 triệu dự phòng. Hiển thị dự phòng như một phần của T. Chi từ phần chưa dự phòng trước. Mỗi lần chi, dự phòng mới bằng số nhỏ hơn giữa dự phòng cũ và T còn lại. Lương làm tăng T, không tự bù lại dự phòng. Nếu còn 33 triệu với 12 triệu dự phòng thì không thể chi 36 triệu. Nếu còn 39 triệu, cần lấy 9 triệu dự phòng để chi 36, còn 3 triệu trước khi nhận lương. Không cho phép chi âm.
 

@@ -49,7 +49,7 @@ Quan hệ ghi theo thứ tự **Lộc / Mai / Vân / Khang**, ngay sau lịch l�
 
 - **A.** Sáu mươi tháng nhận lương đều và chuyên môn cao nhất nhóm thử. Hai lượt cuối phải nghỉ bắt buộc vì đã kiệt sức. Người từng được bạn làm thay giành phần thắng nhờ kinh nghiệm mà chính việc làm thay đó giúp tạo ra.
 - **B.** Bạn nhận tổ, giữ được lời hứa với Lộc và vẫn thu xếp làm việc với Mai trước khi chị nắm quyền. Sức cuối ván còn 32. Ở lượt 3 người số 41 phải bỏ thêm một buổi chợ.
-- **C.** Có quyền phân việc sớm, mất lòng nhân chứng và còn năm tháng dự phòng trọn vẹn. Thu nhập tăng 28 triệu/năm khi tận dụng đủ thu ngoài lương. Thu hồi 36 triệu sau khoảng 1,29 năm giữ chức.
+- **C.** Có quyền phân việc sớm, mất lòng nhân chứng và còn năm tháng dự phòng trọn vẹn. Lương tăng 24 triệu/năm. Thu hồi 36 triệu sau 1,5 năm giữ chức nếu chỉ tính phần tăng lương.
 - **D.** Bạn đưa mẹ đi bảy kỳ và còn tám tháng dự phòng. Giữ thứ tự ở quầy lượt 3 nhưng quyết định trả lại việc ở lượt 2 từng khiến chị Sáu đi thêm một chuyến. Câu hỏi cần hỏi là bạn có chấp nhận cách tự bảo vệ đó hay không.
 - **E.** Bạn không phải chi tiền hay chọn một phe để giành ghế. Cái giá là quan hệ rất xấu với người sắp ở trong tổ của bạn và một biên bản khiến Lộc mất mặt. Hôm sau bạn vẫn phải làm việc với cả hai.
 
@@ -85,14 +85,26 @@ Trừ chi tiết ghi dưới đây, giữ nguyên lịch và lựa chọn của 
 
 ## Kiểm tra toàn bộ câu trả lời với hai lịch cố định
 
-Dùng phép tính độc lập đối chiếu với bộ kiểm tra trong repo để duyệt lần lượt A–C ở các lượt 1–5, A–D ở 6–7 và A–C ở 8. Mỗi lịch có **3⁵ × 4² × 3 = 11.664** chuỗi. Hai lịch đều có R đầu mỗi lượt nên không vi phạm quy tắc sức khỏe. Tất cả đủ tiền để chọn 7C lúc cần. Không tính trường hợp nghỉ giữa chừng.
+Dùng phép tính độc lập đối chiếu với bộ kiểm tra trong repo để duyệt lần lượt A–C ở các lượt 1, 2, 4, 5, 8 và A–D ở lượt 3, 6, 7. Mỗi lịch có **3⁵ × 4³ = 15.552** chuỗi. Hai lịch đều có R đầu mỗi lượt nên không vi phạm quy tắc sức khỏe. Tất cả đủ tiền để chọn 7C lúc cần. Không tính trường hợp nghỉ giữa chừng.
 
 | Hai ô mỗi lượt, từ 1 đến 8 | Nhận tổ | Thua điểm | Hòa | Thiếu chuẩn | Dừng xét | Tự rút | Tổng |
 |---|---|---|---|---|---|---|---|
-| RH RX RX RX RX RX RX RX | 1.002 | 2.814 | 552 | 2.760 | 648 | 3.888 | 11.664 |
-| RH RH RX RX RX RX RX RX | 1.598 | 4.661 | 869 | 0 | 648 | 3.888 | 11.664 |
+| RH RX RX RX RX RX RX RX | 1.049 | 3.707 | 596 | 3.720 | 1.296 | 5.184 | 15.552 |
+| RH RH RX RX RX RX RX RX | 1.682 | 6.463 | 927 | 0 | 1.296 | 5.184 | 15.552 |
 
 Hai lần học ở lịch thứ hai đưa N từ 40 lên ít nhất 48. Sáu lần xử lý đủ giữ G qua ngưỡng. Chỉ đổi một ô ở lượt 2 nên có thể kiểm tra được vì sao số trường hợp thiếu chuẩn biến mất. Mọi chuỗi tiếp tục qua lượt 4 đều gặp cùng sự kiện giao tổ cho Khang. Số liệu này không đại diện cho xác suất thắng của người thật hoặc mọi lịch khả dĩ.
+
+## Đối chiếu tiền và người sau khi nhận chức
+
+Bộ kiểm tra duyệt 279 nhánh kết thúc chặng từ năm bậc thử và hai kết quả chương đầu. Tại mỗi bước, số dư phải bằng số mở sổ cộng lương đã chốt, trừ sinh hoạt và khoản chi, cộng tiền nhận mới, trừ nộp lại. Các giao dịch chương 1 nằm sẵn trong số mở sổ.
+
+| Cách thử | Điều cần thấy |
+|---|---|
+| Ván C, nhận 36 triệu của Nam | Bắt đầu bằng 45 triệu. Năm đầu làm tổ trưởng dư 36 triệu từ lương và nhận thêm 36 triệu, số dư là 117 triệu. Có 3 rủi ro gồm 1 từ 7C và 2 từ Nam |
+| Để đoàn xác minh trường hợp trên | Thu hồi 36 triệu, dừng xét. Cuối 5 năm còn 225 triệu. Nếu chủ động khai thì cũng còn 225 triệu nhưng có thể tiếp tục xét |
+| Ván C đổi 3B thành 3D | Trượt, còn 48 triệu. 3 triệu của chị Oanh chỉ ghi một lần. Từ chối khoản mới và khai báo, sau 5 năm còn 105 triệu |
+| Chọn giám đốc, nhận hai khoản đầu và từ chối khoản thứ ba | Thu nhập năm đầu là 1.230 triệu. Để đoàn xác minh thì thu hồi 870 triệu. Còn 1.410 triệu sau 5 năm, gồm 90 triệu ban đầu |
+| Thử chuyên viên, luôn xét đúng hồ sơ, đối chất rồi trình công khai | Sau 25 năm ở năm bậc, có thể kết thúc ở giám đốc mà không chi xin ưu ái hoặc nhận tiền |
 
 ## Việc cần quan sát khi có người chơi thật
 

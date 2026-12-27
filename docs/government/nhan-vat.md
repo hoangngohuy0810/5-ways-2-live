@@ -16,6 +16,7 @@ Tuổi và thâm niên dưới đây tính vào **ngày đầu lượt 1**. Vớ
 | **Chị Mai** | 43 | Trưởng phòng Kiểm tra | 20 năm công tác, 3 năm làm trưởng phòng |
 | **Anh Thạch** | 52 | Ủy viên hội đồng cấp trên, cậu ruột Khang | 29 năm công tác, 4 năm trong hội đồng |
 | **Chị Sáu** | 55 | Tiểu thương, đại diện các hộ dãy C ở Bến Sậy | 27 năm buôn bán ở chợ Bến Sậy |
+| **Chị Oanh** | 39 | Tiểu thương bán trái cây, quen anh Thạch | 15 năm bán hàng |
 | **Anh Hải** | 53 | Giám đốc Sở, mới nhận chức | 30 năm công tác |
 | **Anh Tâm** | 50 | Phó giám đốc, đã giữ chức 2,5 năm | 27 năm công tác |
 | **Chị Thu** | 46 | Đang ở đơn vị khác, về làm phó giám đốc sau 2,5 năm | 23 năm công tác |
@@ -26,6 +27,20 @@ Tuổi và thâm niên dưới đây tính vào **ngày đầu lượt 1**. Vớ
 Vân đã giữ sổ từ trước khi Lộc làm trưởng phòng. Hỏi một địa chỉ cũ thì cả phòng tìm Vân. Muốn đổi người đứng tên trong bảng phân công, bạn phải gặp Lộc.
 
 Phòng Xác minh và Phòng Kiểm tra ngang cấp trong Sở Dân vụ. Ban điều phối Bến Sậy lấy người từ cả hai phòng. Người chủ trì ban trình danh sách nhân sự để Giám đốc Sở ký quyết định.
+
+## Những người tìm đến bạn khi có quyền quyết định
+
+[Sau cánh cửa](cong-danh.md#sau-canh-cua) ghi hồ sơ theo mốc gặp của từng vai. Khi bậc mới mở, những người cũ vẫn còn trong sổ. Tuổi của chị Oanh tiếp tục chạy theo thời gian của ván. Khi gặp lại ở bậc giám đốc, anh Đức đã qua một chặng 5 năm và đang làm phó giám đốc ở đơn vị khác.
+
+| Người | Tuổi ở lần gặp chuẩn | Công việc và thâm niên | Việc họ có thể làm |
+|---|---|---|---|
+| Chị Ngọc | 45 | Trưởng đoàn thanh tra, 21 năm | Đối chiếu lời khai, đề nghị thu hồi hoặc dừng xét chức |
+| Nam | 25 | Chuyên viên nhập liệu, 2 năm | Xin đứng đầu tổ mới. Ba phiếu tồn của Nam có thể liên lụy đến bạn |
+| Chị Phương | 31 | Chuyên viên thực địa, 8 năm | Giữ bản sao hoặc đi cùng bạn xác minh ba phiếu |
+| Anh Dũng | 40 | Tổ trưởng Hậu kiểm, 15 năm | Muốn làm trưởng phòng và cần chữ ký của bạn |
+| Chị Vy | 37 | Kế toán dự án, 14 năm | Giữ chứng từ, chuyển lời nhà thầu, có thể từ chối ký nghiệm thu |
+| Anh Đức | 45 | Trưởng phòng Kế hoạch, 22 năm | Cần bạn giới thiệu làm phó giám đốc, lần sau có thể xin phiếu để lên giám đốc |
+| Anh Tuấn | 43 | Chủ nhà thầu xây dựng, 17 năm | Muốn bạn cho thanh toán trước khi dãy C có nước |
 
 ## Động cơ và quan hệ
 

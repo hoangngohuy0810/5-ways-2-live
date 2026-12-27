@@ -1,6 +1,6 @@
 # 5 Ways 2 Live
 
-**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.2 · Tiếng Việt**
+**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.3 · Tiếng Việt**
 
 > “Anh kê thêm cái bàn nhé. Cháu anh Thạch về phòng mình từ hôm nay.”
 >
@@ -14,7 +14,11 @@
 
 ## Chơi trên trình duyệt
 
-Tải repo về và mở `ui-kit/index.html`. [Hướng dẫn UI kit](ui-kit/README.md) trình bày cách dùng 65 hình, đổi kích thước và mở từng màn. Vào **Bắt đầu → Làm nhà nước** để chơi tám lượt. Mỗi nghề khác có một tình huống riêng.
+Tải repo về và mở `ui-kit/index.html`. [Hướng dẫn UI kit](ui-kit/README.md) trình bày cách dùng 77 hình, đổi kích thước và mở từng màn. Vào **Bắt đầu → Làm nhà nước** để chơi tám lượt. Mỗi nghề khác có một tình huống riêng.
+
+**[Sau cánh cửa](docs/government/cong-danh.md#sau-canh-cua)** mở từ **Tổng kết → Chơi tiếp**. Nếu bạn từng chi 36 triệu để tranh suất tổ trưởng, Nam có thể đặt đúng số tiền đó lên bàn bạn. Còn chị Phương, người đi từng hộ, đang đứng ngoài cửa chờ kết quả. Quyết định của bạn ảnh hưởng đến tiền, nhân chứng và cơ hội ở đợt xét sau.
+
+Muốn thử ngay, chọn **Thử chức vụ** tại màn mở đầu của nghề nhà nước. Năm bậc có các lời đề nghị riêng. Mở sổ tiền để đối chiếu lương, khoản nhận, khoản chi và tiền bị thu hồi.
 
 ## Thử một ván trên giấy
 

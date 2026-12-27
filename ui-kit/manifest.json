@@ -595,6 +595,102 @@
       "file": "assets/scene/keys.webp",
       "width": 762,
       "height": 506
+    },
+    {
+      "id": "oanh",
+      "label": "Chị Oanh",
+      "group": "portrait",
+      "file": "assets/portrait/oanh.webp",
+      "width": 362,
+      "height": 358
+    },
+    {
+      "id": "nam",
+      "label": "Nam",
+      "group": "portrait",
+      "file": "assets/portrait/nam.webp",
+      "width": 362,
+      "height": 358
+    },
+    {
+      "id": "phuong",
+      "label": "Chị Phương",
+      "group": "portrait",
+      "file": "assets/portrait/phuong.webp",
+      "width": 362,
+      "height": 358
+    },
+    {
+      "id": "dung",
+      "label": "Anh Dũng",
+      "group": "portrait",
+      "file": "assets/portrait/dung.webp",
+      "width": 362,
+      "height": 358
+    },
+    {
+      "id": "tuan",
+      "label": "Anh Tuấn",
+      "group": "portrait",
+      "file": "assets/portrait/tuan.webp",
+      "width": 362,
+      "height": 363
+    },
+    {
+      "id": "vy",
+      "label": "Chị Vy",
+      "group": "portrait",
+      "file": "assets/portrait/vy.webp",
+      "width": 362,
+      "height": 363
+    },
+    {
+      "id": "duc",
+      "label": "Anh Đức",
+      "group": "portrait",
+      "file": "assets/portrait/duc.webp",
+      "width": 362,
+      "height": 363
+    },
+    {
+      "id": "ngoc",
+      "label": "Chị Ngọc",
+      "group": "portrait",
+      "file": "assets/portrait/ngoc.webp",
+      "width": 362,
+      "height": 363
+    },
+    {
+      "id": "hanh",
+      "label": "Chị Hạnh",
+      "group": "portrait",
+      "file": "assets/portrait/hanh.webp",
+      "width": 362,
+      "height": 365
+    },
+    {
+      "id": "hai",
+      "label": "Anh Hải",
+      "group": "portrait",
+      "file": "assets/portrait/hai.webp",
+      "width": 362,
+      "height": 365
+    },
+    {
+      "id": "thu",
+      "label": "Chị Thu",
+      "group": "portrait",
+      "file": "assets/portrait/thu.webp",
+      "width": 362,
+      "height": 365
+    },
+    {
+      "id": "tam",
+      "label": "Anh Tâm",
+      "group": "portrait",
+      "file": "assets/portrait/tam.webp",
+      "width": 362,
+      "height": 365
     }
   ]
 }

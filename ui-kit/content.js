@@ -1,5 +1,5 @@
 'use strict';
-// All character ages and service lengths are at the start of the route.
+// Chapter ages are at entry. Later contacts are recorded at their first meeting.
 const cast = {
   khang:['Minh Khang',22,'Chuyên viên',0,'Vừa tốt nghiệp, nhận việc cùng ngày với bạn. Khang là cháu ruột anh Thạch. Cậu nhớ tên cả phòng nhưng chưa biết tra sổ.'],
   van:['Chị Vân',36,'Chuyên viên',13,'Chị đã giữ sổ gốc suốt 9 năm khi bạn đến. Hỏi một địa chỉ cũ thì cả phòng tìm chị.'],
@@ -7,6 +7,18 @@ const cast = {
   mai:['Chị Mai',43,'Trưởng phòng Kiểm tra',20,'Chị đã làm trưởng phòng 3 năm khi bạn đến. Nghe ai kể chuyện, chị thường muốn xem cả biên bản.'],
   thach:['Anh Thạch',52,'Ủy viên hội đồng cấp trên',29,'Cậu ruột của Khang, đã ở trong hội đồng 4 năm khi bạn đến. Anh nhờ phòng dìu dắt cháu.'],
   sau:['Chị Sáu',55,'Tiểu thương',27,'Chị đại diện các hộ dãy C ở Bến Sậy. Mỗi lần phải quay lại quầy là thêm một buổi chị phải nghỉ bán.'],
+  oanh:['Chị Oanh',39,'Tiểu thương bán trái cây',15,'Sạp mới thuê chưa kịp mở đã phải di dời. Chị muốn được gọi trước để kịp đón xe hàng.'],
+  hanh:['Chị Hạnh',39,'Tổ trưởng Đối chiếu',16,'Chị nắm số người thực sự đi từng hộ. Khi hai tổ sáp nhập, chị phải đề cử người giữ sổ.'],
+  hai:['Anh Hải',53,'Giám đốc Sở',30,'Anh vừa nhận chức khi bạn đến. Ngày anh bàn giao có thể mở ra một chuỗi bổ nhiệm.'],
+  thu:['Chị Thu',46,'Lãnh đạo đơn vị khác',23,'Chị từng phụ trách đối soát ở huyện. Chị muốn xem phiếu hẹn gốc trước khi ký.'],
+  tam:['Anh Tâm',50,'Phó giám đốc Sở',27,'Anh đã giữ chức 2,5 năm khi bạn vào Sở. Anh muốn chốt sổ trước kỳ điều chuyển.'],
+  nam:['Nam',25,'Chuyên viên nhập liệu',2,'Nam xin một suất phụ trách tổ mới. Cậu muốn có tên trong tờ trình dù chưa đi thực địa.'],
+  phuong:['Chị Phương',31,'Chuyên viên thực địa',8,'Chị đi từng nhà kiểm tra địa chỉ. Sổ tay của chị có cả những hộ chưa được gọi tên.'],
+  dung:['Anh Dũng',40,'Tổ trưởng Hậu kiểm',15,'Anh giữ danh sách phân công đoàn kiểm tra và đang chờ một ghế trưởng phòng.'],
+  tuan:['Anh Tuấn',43,'Chủ nhà thầu xây dựng',17,'Công ty của anh chịu phạt theo tiến độ. Còn một khu tái định cư chưa sửa xong.'],
+  vy:['Chị Vy',37,'Kế toán dự án',14,'Chị chịu trách nhiệm đối chiếu hồ sơ nghiệm thu với số tiền đã thanh toán.'],
+  duc:['Anh Đức',45,'Trưởng phòng Kế hoạch',22,'Anh trông chờ lá phiếu giới thiệu của bạn tại cuộc họp nhân sự tới.'],
+  ngoc:['Chị Ngọc',45,'Trưởng đoàn thanh tra',21,'Chị kiểm tra cả người ký quyết định lẫn người đã phải nhường lượt.'],
   linh:['Chị Linh',33,'Trưởng nhóm kinh doanh',9,'Chị hướng dẫn thử việc và quyết định có đề xuất ký hợp đồng với bạn hay không.'],
   huy:['Anh Huy',28,'Nhân viên kinh doanh',4,'Anh giữ danh sách khách hàng cũ và biết tài khoản nào sắp hết hợp đồng.'],
   hong:['Chị Hồng',48,'Chủ quầy',21,'Chị muốn sang lại ca sáng. Chị biết lượng khách từng ngày và giữ chìa khóa quầy.'],
@@ -72,16 +84,17 @@ const chapter = [
       ['Ghi lại người làm','Nhờ chị Vân ký phiếu chia việc','Chị Sáu ra bến sát giờ. Chị Vân giữ bản sao có chữ ký của bạn.','van'],
       ['Trả về cho Khang','Hẹn chị Sáu quay lại','Khang phải tự sửa dưới sự giám sát của chị Vân. Chị Sáu mất thêm một buổi bán hàng.','khang']]},
   {
-    title:'Chỉ xin sớm một ngày',people:['loc','thach','sau'],
-    intro:'Đợt hỗ trợ mới vừa mở. Chị bán cá cầm số 41 đã đóng sạp hai buổi. Một bìa hồ sơ vừa được đặt lên bàn bạn.',
+    title:'Chỉ xin sớm một ngày',people:['loc','oanh','thach','sau'],
+    intro:'Đợt hỗ trợ mới vừa mở. Chị bán cá cầm số 41 đã đóng sạp hai buổi. Chị Oanh, người quen của anh Thạch, mang hồ sơ đến muộn.',
     job:'Sắp thứ tự gọi theo giấy hẹn và kiểm tra xem còn chỗ cho một hồ sơ phát sinh không.',
     speaker:'loc',quote:'Chỗ người quen của anh Thạch. Cũng đủ điều kiện cả. Chỉ đổi một ngày thôi.',
-    scene:'Hồ sơ đến sau. Nếu đưa lên bây giờ thì người số 41 phải về. Nếu làm thêm, bạn lỡ bữa cơm nhà.',
+    scene:'Chị Oanh đặt 3 triệu dưới bìa hồ sơ. “Cho chị về kịp chuyến xe hàng.” Nếu chị được gọi ngay, người số 41 phải về tay trắng.',
     question:'Bạn sắp lại hàng chờ thế nào?',
     options:[
       ['Giữ đúng lượt','Tự giải thích với anh Lộc','Người số 41 nhận kết quả. Anh Lộc nhắc chuyện “thiếu linh hoạt” ở buổi giao ban.','loc'],
       ['Ưu tiên người quen','Chuyển số 41 sang ngày mai','Người số 41 gấp tờ giấy hẹn cho vào túi. Ngày trên giấy đã khác ngày trong sổ.','thach'],
-      ['Xin mở thêm ca','Giải quyết cả hai tối nay','Cả hai hộ đều được gọi. Chị Vân ở lại với bạn, bữa cơm ở nhà đã nguội.','van']]},
+      ['Xin mở thêm ca','Giải quyết cả hai tối nay','Cả hai hộ đều được gọi. Chị Vân ở lại với bạn, bữa cơm ở nhà đã nguội.','van'],
+      ['Nhận 3 triệu của chị Oanh','Số 41 mất lượt, sổ còn ngày hẹn','Chị Oanh kịp chuyến xe. Người số 41 xin bản sao phiếu hẹn trước khi về. Chị Vân nhìn thấy bạn cất tiền.','oanh']]},
   {
     title:'Quyết định đã ký',people:['loc','khang','van','mai'],
     intro:'Cuối năm thứ hai, phòng họp xét người phụ trách Tổ Nhập liệu. Bảng tiêu chuẩn ghi 48 năng lực và 25 thành tích.',
