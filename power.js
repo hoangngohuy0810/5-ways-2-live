@@ -17,7 +17,7 @@ const Power = (() => {
     },
     team:{
       review:'Tổ chức sát hạch công khai',prefer:'Đề cử riêng Nam',
-      who:'nam',affected:'phuong',amount:investment(0),title:'Một suất phụ trách tổ',
+      who:'nam',affected:'phuong',amount:service.offerValue(0),title:'Một suất phụ trách tổ',
       story:'Sở mở thêm một tổ lưu động. Nam muốn bạn đề cử cậu thay chị Phương, người đã đến từng hộ suốt mùa mưa.',
       accept:'Nam nhận tổ. Chị Phương bị gạch tên, xin bản sao biên bản và dừng làm thay phần rà sổ của Nam.',
       fair:'Chị Phương đứng đầu buổi sát hạch. Nam ngừng san sẻ ca trực, bạn phải trực bù.',
@@ -25,7 +25,7 @@ const Power = (() => {
     },
     division:{
       review:'Đi xác minh ba địa chỉ',prefer:'Ký xác nhận cho anh Dũng',
-      who:'dung',affected:'vy',amount:investment(1),title:'Bản nhận xét cuối cùng',
+      who:'dung',affected:'vy',amount:service.offerValue(1),title:'Bản nhận xét cuối cùng',
       story:'Phòng Hậu kiểm đang trống ghế trưởng phòng. Anh Dũng nhờ bạn xác nhận đoàn đã đi đủ các hộ. Chị Vy đếm được ba phiếu công tác chưa có chữ ký.',
       accept:'Anh Dũng được bổ nhiệm. Chị Vy phải giải trình ba phiếu thay đoàn và giữ bản sao.',
       fair:'Bạn đi lại ba địa chỉ cùng chị Vy. Đợt bổ nhiệm bị hoãn, anh Dũng rút người hỗ trợ phòng bạn.',
@@ -41,7 +41,7 @@ const Power = (() => {
     },
     deputy:{
       review:'Đọc hết nhận xét của các tổ',prefer:'Chỉ giới thiệu anh Đức',
-      who:'duc',affected:'dung',amount:investment(2),title:'Phiếu giới thiệu',
+      who:'duc',affected:'dung',amount:service.offerValue(2),title:'Phiếu giới thiệu',
       story:'Một đơn vị bạn cần phó giám đốc. Anh Đức muốn bạn đề cử riêng anh và bỏ qua vòng lấy ý kiến của các tổ. Anh Dũng đang giữ tập nhận xét.',
       accept:'Anh Đức nhận chức ở đơn vị bạn. Anh Dũng gửi cả tập nhận xét chưa mở cho đoàn kiểm tra.',
       fair:'Bạn đọc hết nhận xét trong hai đêm. Hội đồng mở lại danh sách, anh Đức không còn là ứng viên duy nhất.',
@@ -57,7 +57,7 @@ const Power = (() => {
     },
     director:{
       review:'Nghe cả hai đề án',prefer:'Hứa bỏ phiếu cho anh Đức',
-      who:'duc',affected:'ngoc',amount:investment(3),title:'Lá phiếu của giám đốc',
+      who:'duc',affected:'ngoc',amount:service.offerValue(3),title:'Lá phiếu của giám đốc',
       story:'Anh Đức đang là phó giám đốc ở đơn vị bạn. Một ghế giám đốc sắp trống. Anh muốn bạn ủng hộ trong hội đồng liên ngành trước khi nghe ứng viên còn lại.',
       accept:'Ý kiến của bạn quyết định kết quả. Người mất suất yêu cầu chị Ngọc xem lại biên bản.',
       fair:'Bạn dành hai ngày nghe cả hai đề án. Anh Đức mất lợi thế và rút lời hứa hỗ trợ nhân sự.',
@@ -65,7 +65,7 @@ const Power = (() => {
     },
     contract:{
       review:'Chờ sửa xong đường nước',prefer:'Ký nghiệm thu sớm',
-      who:'tuan',affected:'vy',amount:450,title:'Khu nhà chưa có nước',
+      who:'tuan',affected:'vy',amount:900,title:'Khu nhà chưa có nước',
       story:'Anh Tuấn mời bạn ký nghiệm thu để kịp giải ngân cuối năm. Ở dãy C, vòi nước vẫn khô. Chị Vy chưa dám ký xác nhận.',
       accept:'Nhà thầu được thanh toán. Các hộ phải mua nước từng can. Chị Vy từ chối ký và lưu biên bản hiện trường.',
       fair:'Bạn yêu cầu sửa đường nước rồi mới ký. Cư dân phải chờ thêm, bạn mất hai cuối tuần.',
@@ -88,7 +88,7 @@ const Power = (() => {
       rank=Number(prior.verdict.result==='won');
     }
     if(!Number.isInteger(rank)||!agenda[rank])throw new RangeError('Sai chức vụ');
-    const sheet=prior?{...prior.after}:{...service.initial(),t:90,n:56,g:36+rank*2};
+    const sheet=prior?{...prior.after}:{...service.initial(),t:90,n:56+rank*6,g:36+rank*9};
     if(!prior)sheet.net={...sheet.net,talk:11,read:7,ties:{van:3,mai:2,loc:2,phuong:2}};
     const inherited=service.exposure(history||[]);
     const {received,spent}=inherited;
@@ -121,9 +121,10 @@ const Power = (() => {
     return {...data,echo};
   }
   // Sample a single dinner per term in the condensed mode.
+  const sampleTurn=rank=>[2,11,27,35,41][rank];
   function invite(s){
     if(s.dinner||s.phase!=='offer'||s.index)return null;
-    return service.office.event([2,11,27,35,41][s.rank],s.rank,s.sheet.net);
+    return service.office.event(sampleTurn(s.rank),s.rank,s.sheet.net);
   }
   function dine(s,id){
     const invitation=invite(s);
@@ -135,7 +136,8 @@ const Power = (() => {
   function assessment(s,paid=false){
     const ballot=service.office.score(s.sheet,{paid,backing:s.backing,penalty:s.risk*2});
     const needed=[43,49,54,58][s.rank];
-    return {...ballot,needed,blocked:s.stopped||s.sheet.s<20||s.risk>=6};
+    const support=service.network(s.rank,s.sheet,s.backing,s.verified||0);
+    return {...ballot,needed,support,blocked:s.stopped||service.missing(s.sheet,s.rank).length>0||s.risk>=6};
   }
   const missingRecords=s=>Number(item(s)==='division' && ['accept','favor'].includes(s.decisions.team));
   const fairCost=s=>item(s)==='division' && s.decisions.team==='fair'?2:6;
@@ -163,12 +165,12 @@ const Power = (() => {
       return list;
     }
     if(s.phase==='vacancy'){
-      const cost=investment(s.rank);
-      const {score,needed,blocked}=assessment(s);
+      const {score,needed,blocked,support}=assessment(s);
+      const {cost}=support;
       const list=[['stay','Giữ công việc hiện tại','+8 sức · nhường cơ hội lần này']];
       if(!blocked){
-        list.unshift(['apply','Trình hồ sơ công khai','−4 sức · cần '+needed+' điểm, đang có '+score]);
-        if(s.sheet.t>=cost)list.push(['pay','Chi '+cost+' triệu để được ưu ái','Tổng '+assessment(s,true).score+' điểm · +1 rủi ro · mất tiền kể cả khi trượt']);
+        if(!support.gap)list.unshift(['apply','Trình hồ sơ công khai','−4 sức · '+(score>needed+4?'Có người ủng hộ':score<needed-4?'Còn ít phiếu':'Phiếu sít sao')]);
+        if(cost&&s.sheet.t>=cost)list.push(['pay','Chi '+cost+' triệu để được ưu ái','+1 rủi ro · mất tiền kể cả khi trượt']);
       }
       return list;
     }
@@ -184,6 +186,8 @@ const Power = (() => {
     let message='',actor,other,amount=0;
     const change=delta=>{x.sheet=add(x.sheet,delta)};
     const closeYears=count=>{
+      const t=sampleTurn(s.rank);
+      x.sheet=service.office.routine(x.sheet,t,s.rank,count*12,add).sheet;
       x.years+=count;
       x.wages+=count*pay[s.rank];
       change({t:count*service.savings(s.rank)});
@@ -250,12 +254,13 @@ const Power = (() => {
       x.paid=0;x.oldCase=false;
       closeYears(4);
       // Regular downtime in the four compressed years.
-      change({s:12});
+      change({s:12,n:5,g:4});
+      if(action==='verify')x.verified=(x.verified||0)+3;
       x.phase=x.rank===4?'end':'vacancy';
     }else{
       const {score,needed}=assessment(s,action==='pay');
       if(action==='pay'){
-        x.paid=investment(s.rank);
+        x.paid=assessment(s).support.cost;
         amount=-x.paid;
         change({t:amount});
         x.spent+=x.paid;x.risk++;

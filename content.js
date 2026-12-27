@@ -30,7 +30,7 @@ const cast = {
 };
 const careers = [
   {id:'office',name:'Làm nhà nước',place:'Sở Dân vụ · Nam Vân',role:'Chuyên viên Phòng Xác minh',
-    plus:'Lương đều, công việc ổn định',minus:'Người làm có thể mất công',color:'jade',people:['van','khang','loc','mai','thach','sau']},
+    plus:'Lương đều, công việc ổn định',minus:'Người làm có thể mất công',color:'jade',people:['van','khang','loc','mai','thach']},
   {id:'company',name:'Làm công ty',place:'Công ty phần mềm Sao Khuê',role:'Nhân viên kinh doanh thử việc',
     plus:'Có đội ngũ và thưởng doanh số',minus:'Áp lực đạt chỉ tiêu',color:'gold',people:['linh','huy'],
     title:'Ba hợp đồng đầu tiên',intro:'9 giờ sáng. Bạn có hai tháng thử việc để ký ba hợp đồng phần mềm. Chị Linh giao một danh sách khách cũ. Anh Huy giữ lịch chăm sóc của từng người.',
@@ -77,18 +77,18 @@ const chapter = [
     intro:'Quầy trả lại tệp số 16C. Hai cách viết địa chỉ đã biến một người thành hai hộ. Chị Sáu đóng sạp cả ngày để đến đây.',
     job:'Xác minh hộ trùng, ghi người sửa và trả lời trước chuyến xe cuối lúc 16 giờ.',
     speaker:'sau',quote:'Các em cứ nói thật để chị còn biết có mua vé chiều nay không.',
-    scene:'Khang chưa tra sổ đã tắt máy. Nhóm chat vừa hiện ảnh cậu ở giải bóng của đơn vị. Chị Vân phải trực quầy.',
-    question:'Ai sẽ chịu trách nhiệm sửa tệp?',
+    scene:'Tệp 16C ghi hai địa chỉ cho cùng một hộ. Chị Sáu phải ra bến trước 16 giờ. Khang đã đi đá bóng, chị Vân đang trực quầy.',
+    question:'Bạn xử lý hộ trùng thế nào?',
     options:[
-      ['Tự sửa, giữ tên chủ trì','Kịp xe cho chị Sáu','Chị Sáu kịp xe. Khang nhắn một biểu tượng ngón tay cái. Báo cáo vẫn lấy tên người chủ trì.','sau'],
-      ['Ghi lại người làm','Nhờ chị Vân ký phiếu chia việc','Chị Sáu ra bến sát giờ. Chị Vân giữ bản sao có chữ ký của bạn.','van'],
+      ['Tự sửa, để Khang đứng tên','Kịp xe cho chị Sáu','Chị Sáu kịp xe. Khang nhắn một biểu tượng ngón tay cái. Báo cáo vẫn lấy tên người chủ trì.','sau'],
+      ['Sửa và ghi tên mình','Nhờ chị Vân ký phiếu chia việc','Chị Sáu ra bến sát giờ. Chị Vân giữ bản sao có chữ ký của bạn.','van'],
       ['Trả về cho Khang','Hẹn chị Sáu quay lại','Khang phải tự sửa dưới sự giám sát của chị Vân. Chị Sáu mất thêm một buổi bán hàng.','khang']]},
   {
     title:'Chỉ xin sớm một ngày',people:['loc','oanh','thach','sau'],
     intro:'Đợt hỗ trợ mới vừa mở. Chị bán cá cầm số 41 đã đóng sạp hai buổi. Chị Oanh, người quen của anh Thạch, mang hồ sơ đến muộn.',
     job:'Sắp thứ tự gọi theo giấy hẹn và kiểm tra xem còn chỗ cho một hồ sơ phát sinh không.',
     speaker:'loc',quote:'Chỗ người quen của anh Thạch. Cũng đủ điều kiện cả. Chỉ đổi một ngày thôi.',
-    scene:'Chị Oanh đặt tập hồ sơ trước mặt bạn. “Cho chị về kịp chuyến xe hàng.” Nếu chị được gọi ngay, người số 41 phải về tay trắng.',
+    scene:'Chị Oanh đến muộn, đặt hồ sơ lên quầy. “Cho chị về kịp chuyến xe hàng.” Nếu gọi chị ngay, người số 41 sẽ mất lượt.',
     question:'Bạn sắp lại hàng chờ thế nào?',
     options:[
       ['Giữ đúng lượt','Tự giải thích với anh Lộc','Người số 41 nhận kết quả. Anh Lộc nhắc chuyện “thiếu linh hoạt” ở buổi giao ban.','loc'],
@@ -100,7 +100,7 @@ const chapter = [
     intro:'Cuối năm thứ hai, phòng họp xét người phụ trách Tổ Nhập liệu. Hồ sơ đề cử còn trống. Tấm biển tên Khang đã in xong.',
     job:'Đối chiếu kết quả của bạn với danh sách đề cử và chọn nhóm làm việc cho kỳ sau.',
     speaker:'van',quote:'Hôm nay họp chọn cách triển khai, em ạ. Quyết định có chữ ký từ thứ Sáu rồi.',
-    scene:'Khang mới 24 tuổi, năng lực 32, thành tích 18. Anh Lộc đọc quyết định giao tổ cho Khang. Cậu sẽ nhận 132 triệu/năm, bạn vẫn nhận 108 triệu.',
+    scene:'Khang mới 24 tuổi, năng lực 32, thành tích 18. Anh Lộc đọc quyết định giao tổ cho Khang. Cậu sẽ nhận 168 triệu/năm, bạn vẫn nhận 132 triệu.',
     question:'Bạn nhận phần việc nào sau cuộc họp?',
     options:[
       ['Chốt báo cáo theo mẫu cũ','Đứng ra trình bày cùng anh Lộc','Anh Lộc giao bạn trình bày. Mẫu báo cáo vẫn chỉ có một dòng cho người chủ trì.','loc'],
@@ -111,7 +111,7 @@ const chapter = [
     intro:'Khang vừa lên làm tổ trưởng. Buổi tổng kết bắt đầu với bản trình bày về cách lọc địa chỉ trùng của cả nhóm.',
     job:'Kiểm tra báo cáo và xác nhận đóng góp của từng người trước khi nộp lên Sở.',
     speaker:'khang',quote:'Tôi đã chủ động xây dựng phương án lọc địa chỉ trùng.',
-    scene:'Lịch sử sửa trên máy vẫn còn tên bạn và chị Vân. Người dẫn chương trình hỏi cả phòng có ai muốn bổ sung.',
+    scene:'Khang đứng trình bày báo cáo của tổ. Lịch sử sửa vẫn còn tên bạn và chị Vân. Người dẫn chương trình hỏi cả phòng có ai muốn bổ sung.',
     question:'Bạn muốn ghi nhận công việc thế nào?',
     options:[
       ['Đọc tên từng người','Đính kèm lịch sử sửa','Khang đính chính ngay trên sân khấu. Bạn giữ bản lịch sử sửa để đối chiếu về sau.','khang'],
@@ -122,7 +122,7 @@ const chapter = [
     intro:'Đợt đối soát mới đã bắt đầu. Chị Vân ký nhầm trang sổ, khiến hai hộ cùng tên bị gộp lại.',
     job:'Tìm lại hộ bị thiếu và quyết định cách sửa trước khi khóa danh sách.',
     speaker:'van',quote:'Chị nhờ em xem có kịp sửa không. Chị đã ký mất rồi.',
-    scene:'Chị Mai đang cần một ví dụ về lỗi của nhóm cũ. Người ký nhầm chính là người từng chỉ bạn trang 16C.',
+    scene:'Chị Vân ký nhầm trang sổ, gộp hai hộ cùng tên thành một. Chị Mai đang cần một ví dụ về lỗi của nhóm cũ.',
     question:'Bạn xử lý sai sót ra sao?',
     options:[
       ['Báo lỗi ngay','Gửi đúng đầu mối','Hộ bị thiếu được bổ sung. Chị Vân phải giải trình trước tổ.','mai'],
@@ -134,7 +134,7 @@ const chapter = [
     intro:'Chị Mai sẽ nhận quyền chủ trì ban từ anh Lộc vào đầu lượt sau. Hai tổ sắp nhập lại và chỉ còn một suất phụ trách.',
     job:'Kiểm kê hồ sơ, chọn buổi chốt báo cáo và chuẩn bị bằng chứng công việc.',
     speaker:'loc',quote:'Bàn làm việc vẫn ở tầng này. Anh có chuyển đi đâu xa đâu.',
-    scene:'Hai buổi họp trùng giờ. Một người quen còn gợi ý chi 36 triệu để được ưu ái. Không ai bảo đảm bạn sẽ được chọn.',
+    scene:'Chị Mai sắp nhận ban từ anh Lộc. Hai tổ sáp nhập, chỉ còn một suất phụ trách. Một người quen gợi ý chi 36 triệu để được ưu ái.',
     question:'Bạn dành buổi cuối cùng cho việc gì?',
     options:[
       ['Chốt cùng anh Lộc','Hoàn tất báo cáo cũ','Tên bạn được nhắc trong biên bản cuối nhiệm kỳ.','loc'],
@@ -144,7 +144,7 @@ const chapter = [
   {
     title:'Ai giữ chìa khóa?',people:['mai','loc','khang','van'],
     intro:'Chị Mai đã nhận sổ bàn giao. Cuối năm thứ năm, giám đốc đến hạn điều chuyển. Nếu Sở bổ nhiệm người trong đơn vị, các ghế dưới sẽ lần lượt mở ra.',
-    job:'Hoàn tất hồ sơ dự xét. Cần 20 sức và không bị đình xét. Chuyên môn chiếm tối đa 30 điểm, các yếu tố khác 70 điểm.',
+    job:'Hoàn tất hồ sơ dự xét. Cần 45 nghiệp vụ, 25 thành tích, 20 sức và không bị đình xét.',
     speaker:'mai',quote:'Hôm nay có một chùm chìa khóa, hai người có tên. Mời anh chị bổ sung cho hồ sơ của mình.',
     scene:'Tờ trình đề nghị chị Thu lên giám đốc, anh Lộc lên phó giám đốc, chị Hạnh lên trưởng phòng. Ghế tổ trưởng sắp trống. Bạn và Khang cùng làm 5 năm. Cậu đã có 3 năm quản lý.',
     question:'Bạn sẽ phát biểu thế nào?',
@@ -158,6 +158,6 @@ const endings={
   lost:['Phối hợp thực hiện','Sau một cuộc điện thoại, người ký gạch dưới tên Khang. Bạn được nhờ soạn kế hoạch cho người vừa nhận tổ.'],
   tie:['Ngang điểm','Hội đồng chọn người từng quản lý. Bạn nhớ buổi họp mà chẳng ai được hỏi có muốn giao tổ cho Khang hay không.'],
   blocked:['Ghế chờ ngoài hành lang','Hồ sơ của bạn bị tạm dừng vì giấy hẹn số 41 và hộ bị bỏ sót. Khang nhận chìa khóa.'],
-  short:['Chưa đủ tiêu chuẩn','Chị Vân đỡ bạn ngồi xuống. Những bữa thay mặt cả phòng đi tiếp khách được ghi ở mục tự nguyện. Sức dưới 20, bạn lỡ kỳ xét.'],
+  short:['Chưa đủ tiêu chuẩn','Thư ký trả bìa hồ sơ trước vòng bỏ phiếu.'],
   withdraw:['Để chìa khóa lại','Bạn xin giữ những hồ sơ khó. Khang nhận tổ. Lần này chị Vân hỏi trước khi giao thêm việc cho bạn.']
 };

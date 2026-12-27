@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Sức khỏe">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 57C25 53 5 38 5 23C5 7 22 2 32 15C42 2 59 7 59 23C59 38 39 53 32 57Z" fill="#ff5149" stroke="#30231f" stroke-width="4"/>
+    <path d="M8 29Q15 41 32 47Q53 35 56 19C60 31 44 48 32 54C22 47 12 38 8 29" fill="#b82730"/>
+    <path d="M13 22Q14 14 22 16" fill="none" stroke="#ffb09a" stroke-width="4.8"/>
+    <circle cx="13.5" cy="28" r="2" fill="#fff5cc"/>
+  </g>
+</svg>

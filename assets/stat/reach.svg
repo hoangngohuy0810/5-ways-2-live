@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Mở quan hệ">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 15 14 47H50Z" fill="none" stroke="#30231f" stroke-width="7"/>
+    <path d="M32 15 14 47H50Z" fill="none" stroke="#ffdc98" stroke-width="2.5"/>
+    <circle cx="32" cy="15" r="10.5" fill="#ffbf35" stroke="#30231f" stroke-width="3.7"/>
+    <circle cx="14" cy="47" r="10" fill="#45c795" stroke="#30231f" stroke-width="3.7"/>
+    <circle cx="50" cy="47" r="10" fill="#56adf1" stroke="#30231f" stroke-width="3.7"/>
+    <circle cx="29.5" cy="12" r="3" fill="#fff5cc"/>
+    <circle cx="11.5" cy="44" r="3" fill="#fff5cc"/>
+    <circle cx="47.5" cy="44" r="3" fill="#fff5cc"/>
+  </g>
+</svg>

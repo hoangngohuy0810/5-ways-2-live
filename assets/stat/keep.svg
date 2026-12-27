@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Giữ quan hệ">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(42 32 32)">
+    <rect x="19" y="3" width="26" height="34" rx="12" fill="none" stroke="#30231f" stroke-width="10"/>
+    <rect x="19" y="3" width="26" height="34" rx="12" fill="none" stroke="#ffbf35" stroke-width="4.4"/>
+    <rect x="19" y="27" width="26" height="34" rx="12" fill="none" stroke="#30231f" stroke-width="10"/>
+    <rect x="19" y="27" width="26" height="34" rx="12" fill="none" stroke="#45c795" stroke-width="4.4"/>
+    <path d="M19 17V25Q19 37 31 37" fill="none" stroke="#30231f" stroke-width="10"/>
+    <path d="M19 17V25Q19 37 31 37" fill="none" stroke="#ffbf35" stroke-width="4.4"/>
+    <path d="M21 9Q23 5 29 4" fill="none" stroke="#fff5cc" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

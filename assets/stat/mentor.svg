@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Truyền nghề">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 28H49V47Q32 58 14 47Z" fill="#2867b7" stroke="#30231f" stroke-width="4"/>
+    <path d="M17 33H31V50Q24 50 17 46Z" fill="#56adf1"/>
+    <path d="M4 23 32 9 60 23 32 37Z" fill="#56adf1" stroke="#30231f" stroke-width="4"/>
+    <path d="M10 23 32 12 52 22 32 18Z" fill="#9de3ff"/>
+    <path d="M32 23l22 4v17" fill="none" stroke="#30231f" stroke-width="6.2"/>
+    <path d="M32 23l22 4v17" fill="none" stroke="#ffbf35" stroke-width="3"/>
+    <path d="M50 51 52 40H56L59 51Z" fill="#ffbf35" stroke="#30231f" stroke-width="3"/>
+    <circle cx="32" cy="23" r="4.2" fill="#ffbf35" stroke="#30231f" stroke-width="2.5"/>
+  </g>
+</svg>

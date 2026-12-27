@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Tín nhiệm ban">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 36C22 28 26 26 21 18C13 1 51 1 43 18C38 26 42 28 44 36Z" fill="#ff5149" stroke="#30231f" stroke-width="4"/>
+    <path d="M37 9Q43 13 37 20Q34 25 40 34H32Q29 25 34 18Q39 12 37 9Z" fill="#b82730"/>
+    <path d="M26 15q1-4 6-4" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+    <rect x="10" y="41" width="44" height="14" rx="3" fill="#ff5149" stroke="#30231f" stroke-width="4"/>
+    <path d="M7 45V40Q7 34 14 34H50Q57 34 57 40V45Z" fill="#ffdc98" stroke="#30231f" stroke-width="4"/>
+    <path d="M14 39h21" fill="none" stroke="#fffdf1" stroke-width="3"/>
+  </g>
+</svg>

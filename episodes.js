@@ -11,7 +11,7 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
   const vet=(label)=>p('declare',label||(s.received>s.returned?'Tự khai và nộp lại tiền':'Khai trách nhiệm của mình'),
     'Bản khai có tên bạn. Nhận xét cuối kỳ phải ghi cả phần trách nhiệm này.',
     {risk:-4,ally:-2,g:-6},{declare:true,note:(s.received>s.returned?'Nộp lại '+(s.received-s.returned)+' triệu. ':'')+'Giảm rủi ro, không xóa biên bản.'});
-  const file=old(2)==='B'&&old(5)==='A';
+  const file=(old(2)==='B'||s.case16==='match'&&old(2)==='A')&&old(5)==='A';
   const helped=a[21]==='teach'||a[21]==='sign'&&s.pupil>=2;
   const cross={cross:true,note:'Ghi nhận chủ trì liên phòng.'};
   const review=(title,image,who,line,story,options)=>hearing(s,[title,image,who,line,story],options);
@@ -273,14 +273,15 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
        p('evening','Tự soạn bài, kèm thêm buổi tối','Yến đọc được những dòng chữ mờ trong sổ cũ. Bạn lỡ bữa cơm nhà.',{s:-6,family:-2,pupil:3,proof:1})]);
   }
   case 50:{
-    const original=!lostBox&&(a[41]==='book'||s.proof>=4);
+    const traced=s.case16==='match';
+    const original=!lostBox&&(traced||a[41]==='book'||s.proof>=4);
     const brief=original?'Phiếu gốc đã được cứu và có thể tra đúng mục.':'Bản gốc không đọc được. Phải dựng lại từ chứng từ của hai bên.';
     const role={inside:['Mở sổ hội đồng','Dấu tiếp nhận xác định được ngày sai. Bạn phải giải trình phiếu nội bộ.',{proof:2,g:-3}],
       outside:['Yêu cầu đối chất thay dãy C','Cả hai bên phải trình bản sao. Bạn bị rút một phần hỗ trợ.',{trust:3,proof:1,ally:-2}],
       apart:['Gửi tư liệu với tư cách nhân chứng','Bạn nộp bản cuối cùng đang giữ. Hội đồng tự quyết định phần còn lại.',{proof:-1,trust:2}]}[a[38]];
     return c('Hồ sơ số 16C','archive','yen','Hai cách ghi địa chỉ, một số điện thoại. Em đã thấy trong sổ của chị Vân.',
-      brief+' Tư cách đã ký ở lượt 38 vẫn ràng buộc bạn.',
-      [p('role',...role),p('search',original?'Đối chiếu tại kho':'Tìm lại từng nhân chứng','Yến nối được hai cách viết. Hộ 16C có căn cứ đòi quyền lợi.',{s:original?-3:-10,t:original?0:-12,trust:4,proof:1}),
+      (traced?'Yến tìm được mã hộ 0841 bạn đã đánh dấu năm đầu. ':'')+brief+' Tư cách đã ký ở lượt 38 vẫn ràng buộc bạn.',
+      [p('role',...role),p('search',original?'Đối chiếu tại kho':'Tìm lại từng nhân chứng','Yến nối được hai cách viết. Hộ 16C có căn cứ đòi quyền lợi.',{s:original?-3:traced?-6:-10,t:original||traced?0:-12,trust:4,proof:1}),
        p('close','Kết luận hồ sơ không đủ','Đơn được đóng. Cả gia đình mang bản sao đến buổi họp mở.',{g:5,trust:-4,risk:2})]);
   }
   case 51:return by(

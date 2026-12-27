@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Dự phòng">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="9" y="12" width="48" height="45" rx="6" fill="#08765f" stroke="#30231f" stroke-width="4"/>
+    <rect x="7" y="6" width="50" height="46" rx="6" fill="#45c795" stroke="#30231f" stroke-width="4"/>
+    <rect x="13" y="13" width="37" height="32" rx="3" fill="#247e79" stroke="#30231f" stroke-width="3"/>
+    <rect x="9" y="18" width="7" height="8" rx="1" fill="#ffbf35" stroke="#30231f" stroke-width="2.5"/>
+    <rect x="9" y="32" width="7" height="8" rx="1" fill="#ffbf35" stroke="#30231f" stroke-width="2.5"/>
+    <path d="M34 19v20M24 29h20" fill="none" stroke="#30231f" stroke-width="5"/>
+    <circle cx="34" cy="29" r="9" fill="#ffbf35" stroke="#30231f" stroke-width="3.4"/>
+    <circle cx="34" cy="29" r="3.5" fill="#30231f"/>
+    <path d="M14 10h14" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+  </g>
+</svg>
