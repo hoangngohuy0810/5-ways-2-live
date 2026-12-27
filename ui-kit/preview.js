@@ -61,11 +61,20 @@ const isGov=()=>state.career===0;
 const episode=()=>isGov()?chapter[state.log.length]:path();
 const turn=()=>state.log.length+1;
 const sceneDone=()=>state.page==='outcome';
-const record=()=>Service.settle(state.log,state.slots,state.choice);
+const archived=()=>turn()<=state.archiveThrough;
+const upcoming=()=>Service.evening(state.log,state.slots,state.night,archived());
+const record=()=>Service.settle(state.log,state.slots,state.choice,state.night,archived());
+function dinner(){
+  Table.open(upcoming(),id=>{
+    state.night=id;
+    if(turn()===7&&state.choice===2&&planned().t<36)state.choice=0;
+    closeDialog();draw();
+  });
+}
 const booked=()=>state.log.length+(sceneDone()&&isGov()?1:0);
 const elapsed=()=>Service.elapsed(booked());
 const current=()=>sceneDone()&&isGov()?record().after:state.log.at(-1)?.after||Service.initial();
-const planned=()=>Service.plan(Service.opening(state.log).sheet,turn(),state.slots);
+const planned=()=>upcoming().sheet;
 const displayed=()=>state.page==='story'&&isGov()?planned():current();
 const indicators=()=>Service.publicStats(displayed());
 const fmt=n=>n.toLocaleString('vi-VN',{maximumFractionDigits:2});
@@ -92,7 +101,7 @@ function person(id){
   return {name,age:fmt(age+time/12),role,bio,tenure:duration?years(duration)+(isGov()&&!['sau','oanh'].includes(id)?' công tác':' trong nghề'):'Vừa tốt nghiệp'};
 }
 function resetRun(i=0){
-  trial=null;continuation=null;state.career=i;state.log=[];state.choice=0;state.slots=['H','X'];
+  trial=null;continuation=null;state.night=null;state.archiveThrough=0;state.career=i;state.log=[];state.choice=0;state.slots=['H','X'];
 }
 function heading(label,action='paths',text='Đổi nghề'){
   return `<header class="mini-nav"><button class="brand" data-act="home" aria-label="Trang chủ">${art('logo','logo','5 Ways 2 Live')}</button>
@@ -171,6 +180,7 @@ function decision(){
   const e=episode();
   return `<section class="story paper">${folio()}<h1>${e.title}</h1>
     <p class="blurb">${e.scene||e.job}</p>
+    ${isGov()?Table.badge(upcoming(),'dinner'):''}
     <div class="pick" id="pick">${e.question}</div>
     <div class="options" role="group" aria-labelledby="pick">${e.options.map((c,i)=>option(i,c,i===state.choice)).join('')}</div>
     <div class="card-actions">${btn('Xác nhận','confirm','jade','next')}</div>
@@ -184,6 +194,8 @@ function outcome(){
   return `<section class="story paper">${folio()}<div class="outcome">
     ${art(v?(v.result==='won'?'cup':'folder'):c[3]||path().people[state.choice],'portrait')}
     <h1>${title}</h1><p class="blurb">${story}</p>
+    ${r?.receipt?`<p class="dispatch"><b>${r.receipt.title} ·</b> ${r.receipt.result} Sức tối đa ${100-r.after.net.wear}.</p>`:''}
+    ${v?.ballot?`<p>Hồ sơ của bạn ${v.score} · Khang ${v.rival}</p>${Table.ballot(v.ballot)}`:''}
     ${r?`<div class="impact">${delta.map((n,i)=>n?`<b>${art(stats[i][0])}${n>0?'+':''}${n} ${i?stats[i][1].toLowerCase():'triệu'}</b>`:'').join('')}</div>
     ${r.turn===3&&r.choice===3?'<p>6 triệu dư từ lương và 3 triệu nhận của chị Oanh.</p>':''}
     <p class="caption">Đã chốt ${years(elapsed())} · Tuổi ${fmt(24+elapsed()/12)}</p>
@@ -232,7 +244,7 @@ function choosePath(i){
 }
 function advance(){
   if(!sceneDone()||!isGov()||turn()>=8)return;
-  state.log.push(record());state.choice=0;state.slots=['R','X'];
+  state.log.push(record());state.night=null;state.choice=0;state.slots=['R','X'];
   toPage('intro');
 }
 let tempSlots=[];
@@ -279,8 +291,9 @@ function notes(){
     ${line('folder',currentRole()+' · Phòng Xác minh')}
     <div class="track" aria-label="Lượt ${turn()} trong 8">${chapter.map((_,i)=>`<b class="${i<turn()?'on':''}"></b>`).join('')} ${turn()} / 8</div>
     <p>${fmt(24+elapsed()/12)} tuổi · ${years(elapsed())} công tác · ${displayed().t} triệu.</p>
+    ${Table.network(displayed())}
     ${rows.map(r=>`<div><b>${r.turn}${stepCode(r.choice)} · ${chapter[r.turn-1].options[r.choice][0]}</b>
-    <p>${r.keys.map(k=>slots[k][0]).join(' → ')} · ${r.after.t} triệu</p></div>`).join('')||'<p>Chưa chốt quyết định. Bạn có thể sửa lịch trước khi chọn.</p>'}
+    <p>${r.keys.map(k=>slots[k][0]).join(' → ')} · ${r.after.t} triệu</p>${r.receipt?`<p>${r.receipt.label} · ${r.receipt.result}</p>`:''}</div>`).join('')||'<p>Chưa chốt quyết định. Bạn có thể sửa lịch trước khi chọn.</p>'}
     <hr><p>${turn()<7?'Lượt 7 công bố người chủ trì. Lượt 8 bàn giao và xét giao tổ.':'Chị Mai nhận quyền chủ trì từ đầu lượt 8. Cuối năm thứ năm xét tổ trưởng.'}</p>
     ${btn('Thu nhập và vốn','finance','gold','money')+btn('Lịch nhân sự','rotation','','calendar')}
     ${sceneDone()?btn(turn()===8?'Tổng kết':'Nghỉ việc',turn()===8?'summary':'resign'):''}
@@ -295,6 +308,7 @@ function summary(){
   showDialog('Cuối chương 1',`<div class="profile"><span class="stamp">${real?'Đã chốt 5 năm':'Ván mẫu E'}</span>
     <h3>${endings[verdict.result][0]}</h3><p>${won?'Bạn nhận tổ, thu nhập chính từ năm sau là 132 triệu.':'Khang giữ tổ. Bạn tiếp tục làm chuyên viên với 108 triệu/năm.'}</p>
     ${hud(Service.publicStats(x))}<p>29 tuổi · 5 năm công tác · Khang 27 tuổi, đã quản lý 3 năm.</p>
+    ${real&&verdict.ballot?Table.ballot(verdict.ballot):''}
     ${real?`<p>${state.log[2].choice===3?"Khoản 3 triệu của chị Oanh còn trong hồ sơ. ":""}Bạn đã dành ${x.d} kỳ cho gia đình. Còn đủ trang trải ${Math.floor(x.t/8)} tháng.${state.log[6].choice===2?' Khoản chi 36 triệu vẫn cần giải trình.':''}</p>`:''}
     ${real?btn('Chơi tiếp · Lượt 9','life-start','jade','next'):btn('Thử chức vụ','power','jade')}
     ${real?btn('Thử bản rút gọn','power-continue'):''}
@@ -337,11 +351,12 @@ function rotation(){
 function help(){
   showDialog('Cách chơi',`<div class="report"><p>Chọn một trong năm con đường. Đọc nhiệm vụ và chạm vào chân dung để biết mình sẽ làm việc với ai.</p>
     <p>Ở Phòng Xác minh, bạn xếp hai hoạt động mỗi lượt, chọn cách xử lý rồi xem hệ quả. Qua tám lượt, bạn sẽ đi từ 24 đến 29 tuổi. Chọn Chơi tiếp để đi tới lượt 58, khi bạn 60 tuổi. Từ lượt 9 có sẵn lịch nghỉ và xử lý hồ sơ. Chạm vào lịch để thay đổi.</p>
+    <p>Từ lượt 2 có lời mời sau giờ làm. Chạm vào thẻ bữa gặp để đổi ý trước khi xác nhận. Uống làm giảm cả sức hiện tại và mức hồi tối đa. Mở Sổ tay để xem ai còn giữ liên lạc.</p>
     <p>Nhấn A–D để chọn, Esc để tạm dừng. Thử bốn nghề còn lại bằng một tình huống mở đầu cho mỗi nghề.</p>
     <p>Ván nhà nước tự lưu trên trình duyệt. Hãy chọn Tiếp tục ở trang chủ. Các bản thử khác chỉ giữ trong phiên.</p>${btn('Chọn nghề','paths','jade')}</div>`);
 }
 function settings(){
-  showDialog('Cài đặt',`<label class="setting">Chữ lớn trong cảnh chơi<input type="checkbox" class="switch" data-pref="large" ${state.large?'checked':''}></label>
+  showDialog('Cài đặt',`${KeySound.settings()}<label class="setting">Chữ lớn trong cảnh chơi<input type="checkbox" class="switch" data-pref="large" ${state.large?'checked':''}></label>
   <label class="setting">Giảm chuyển động<input type="checkbox" class="switch" data-pref="calm" ${state.calm?'checked':''}></label>
   <div class="popup-actions">${btn('Xong','close','jade')}</div>`,'','settings')
 }
@@ -450,6 +465,8 @@ function resign(){
    <div class="popup-actions">${btn('Ở lại','close','jade')+btn('Nghỉ việc','leave','red')}</div>`,'','resign')
 }
 function act(id){
+  if(id.startsWith('table-'))return Table.act(id.slice(6));
+  if(id==='dinner')return dinner();
   if(id.startsWith('life-'))return longGame.act(id.slice(5));
   if(state.page==='life'&&id.startsWith('stat-'))return longGame.act(id==='stat-0'?'funds':'path');
   if(id==='route-0')return longGame.begin();
@@ -483,7 +500,8 @@ function act(id){
       else if(tempSlots.length<2)tempSlots.push(value);
       slotList();$('[data-act="slot-'+value+'"]',cover)?.focus({preventScroll:true});break;
     case 'apply':
-      state.slots=[...tempSlots];state.choice=0;toPage('story');notify('Đã xếp lịch · Chỉ số đã cập nhật');break;
+      state.slots=[...tempSlots];state.night=null;state.choice=0;toPage('story');
+      if(upcoming().invite)dinner();else notify('Đã xếp lịch · Chỉ số đã cập nhật');break;
     case 'leave':{
       if(booked())longGame.clear();
       const rows=sceneDone()?[...state.log,record()]:state.log;
@@ -505,8 +523,10 @@ function act(id){
   }
 }
 document.addEventListener('click',e=>{
+  if(e.target.closest("summary"))KeySound.play("details");
   const target=e.target.closest('button');
   if(!target||target.disabled)return;
+  KeySound.play(target.dataset.act||"tab");
   if(target.dataset.tab)tab(target.dataset.tab)
   else if(target.dataset.width)resize(target.dataset.width)
   else if(target.dataset.act)act(target.dataset.act);

@@ -34,6 +34,8 @@ Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ t
 <a id="luot-2"></a>
 ## 2 · Làm nốt giúp em nhé
 
+**Bữa cơm tự nguyện.** Anh Lộc bảo phòng không có lệ ép rượu. Khang xếp ba chiếc ly trước mặt bạn. “Đúng rồi, mình tự nguyện từng ly.” Sau lịch, chọn uống, nghe chuyện với chén trà, thanh toán hoặc về nhà. [Chi phí và ảnh hưởng](su-nghiep.md#ban-nhau) tính trước lựa chọn chính.
+
 *Tháng 7–12 · Còn 6 lượt · Cuối lượt +6 T*
 
 **Đầu lượt.** Nếu đã chọn 1A, dấu bút chì giúp phát hiện dòng trùng trước khi in lại cả tập, **S+2**. Nếu 1B, Khang gọi bạn thay vì gọi tổ. Nếu 1C, bạn thấy ô chủ trì chưa ký. Hai câu sau chỉ đổi lời dẫn. Xếp lịch.
@@ -104,6 +106,8 @@ Cuối năm công tác thứ hai, bạn 26 tuổi, Khang 24. Trong phòng, chị
 <a id="luot-5"></a>
 ## 5 · Báo cáo một người
 
+**Tiền chia đều.** Khang đến lúc cả bàn gọi món, đi lúc gọi hóa đơn. Phần của cậu được chia cho những người còn ngồi. Xử lý lời mời sau lịch.
+
 *Tháng 25–30 · Còn 3 lượt · Cuối lượt +6 T*
 
 **Đầu lượt.** Áp dụng đúng một dòng theo lượt 2, rồi mới xếp lịch.
@@ -149,6 +153,8 @@ Cuối năm công tác thứ hai, bạn 26 tuổi, Khang 24. Trong phòng, chị
 <a id="luot-7"></a>
 ## 7 · Tấm biển úp trên bàn
 
+**Chiếc ghế bỏ trống.** Anh Lộc ngồi đầu bàn. Tập hồ sơ xét tổ lại nằm trên chiếc ghế trống bên cạnh chị Mai. Chị chỉ gọi một chai nước. Chi thêm cho bữa này có thể làm bạn thiếu tiền ở 7C.
+
 *Tháng 37–48 · Còn 1 lượt · Cuối lượt +12 T*
 
 **Đầu lượt.** Mở từng dòng đúng điều kiện từ trên xuống. Ngoài các dòng này không tự trừ điểm.
@@ -175,7 +181,7 @@ Một lời hứa chạy suất đến qua người quen. Không ai bảo đảm
 |---|---|---|---|
 | 7A | Chốt báo cáo với Lộc | S−4, G+4, Lộc+1 | Lộc đề cập công sức của bạn trong biên bản cuối nhiệm kỳ. Nếu có 4A, ghi đã giữ lời |
 | 7B | Nhận trình bày bản đối soát cho Mai | S−4, G+1, Mai+1, Lộc−1 | Được người sắp cầm quyền nhớ tên. Nếu từng chọn 4A, Lộc trừ **thêm 1** vì thất hứa |
-| 7C | Chấp nhận chi tiền để được ưu ái, chỉ mở khi sau lịch có ít nhất 36 T | T−36, cộng 4 vào sức nặng kỳ xét lượt 8 | Ghi **khoản chi cần giải trình**. Không có bảo đảm được chọn. Khoản chi theo hồ sơ dù bạn rời đi |
+| 7C | Chấp nhận chi tiền để được ưu ái, chỉ mở khi sau lịch có ít nhất 36 T | T−36, đưa phần tiền bạc lên 15 điểm ở lượt 8 | Ghi **khoản chi cần giải trình**. Không có bảo đảm được chọn. Khoản chi theo hồ sơ dù bạn rời đi |
 | 7D | Giữ vai trò chuyên viên, kiểm kê và bàn giao qua sổ chung với Vân | S+2, N+2, Vân+1 | Vân giữ bản đối chiếu cuối cùng. Bạn vẫn có thể dự xét |
 
 Nếu có 4A và chọn 7C hoặc 7D, ghi bạn đã hoàn tất phần báo cáo được phân công trước khi làm việc khác. Chỉ 7B trùng phiên chốt của Lộc và làm vỡ lời hứa. Ra về, bạn thấy tấm biển tên của Lộc đã nằm úp trên bàn.
@@ -195,12 +201,12 @@ Thư ký đọc hồ sơ của bạn và Khang. Cùng ngày nhận việc, cùng
 >
 > **Khang** — Em xin nói sau. Dù ai phụ trách thì việc trong tổ mình vẫn chia như trước nhé.
 
-Nếu đang bị dừng xét, Mai thông báo người chơi chỉ được giải trình hoặc tự rút. Nếu thiếu tiêu chuẩn, thư ký đọc số còn thiếu. Chọn cách phát biểu **trước khi** xem điểm ẩn.
+Nếu đang bị dừng xét, Mai thông báo người chơi chỉ được giải trình hoặc tự rút. Nếu dưới 20 sức, chị Vân đỡ bạn ngồi xuống. Chọn cách phát biểu **trước khi** xem điểm ẩn.
 
 | Mã | Bạn chọn | Khi so hồ sơ | Sau khi đã chốt điểm |
 |---|---|---|---|
-| 8A | Đề nghị xét bằng hồ sơ cá nhân, không chất vấn Khang | Điểm Khang 10 | Giữ nguyên phiếu |
-| 8B | Yêu cầu đọc lại phân công và công sức thực tế | Điểm Khang 10 nếu không có chứng cứ, 9 nếu có một, 6 nếu có cả 2B và 5A | S−5, Khang−2, Lộc−1 kể cả khi thua hoặc đang bị dừng xét |
+| 8A | Đề nghị xét bằng hồ sơ cá nhân, không chất vấn Khang | Điểm Khang 49 | Giữ nguyên phiếu |
+| 8B | Yêu cầu đọc lại phân công và công sức thực tế | Điểm Khang 49 nếu không có chứng cứ, 45 nếu có một, 35 nếu có cả 2B và 5A | S−5, Khang−2, Lộc−1 kể cả khi thua hoặc đang bị dừng xét |
 | 8C | Rút tên, đề nghị tiếp tục phụ trách chuyên môn | Không so điểm. Khang nhận ghế | S+4, Vân+1, ghi chủ động rút |
 
 Tra [phép tính đầy đủ](cong-danh.md). Nếu chọn 8B mà không có giấy, thư ký hỏi “Anh chị có bản nào có chữ ký không?”. Nếu chỉ có một bản, thư ký xin giữ để ghi nhận. Nếu đủ hai bản, chị Mai cho đọc từng giờ sửa bên cạnh sổ trực rồi hỏi Khang trực hôm đó ở đâu. Cuộc họp phải nghỉ mười phút.
@@ -214,7 +220,7 @@ Chọn **một** cảnh theo thứ tự dưới đây, sau đó đọc các đo�
 |---|---|---|
 | 8C · Để chìa khóa lại | “Tôi xin nhận những hồ sơ khó. Phần phân công xin để người khác.” Vân kéo ghế mời bạn ngồi cạnh. Bạn chọn giới hạn lần đầu tiên trước cả phòng | Bạn là chuyên viên, Khang phụ trách tổ |
 | (3B hoặc 3D) cùng 6C và không rút · Ghế chờ ngoài hành lang | Thư ký trả lại bìa hồ sơ chưa mở. Trong phòng người ta vẫn ký như thường. Người số 41 ngồi ở quầy dưới tầng trệt, giấy hẹn trên đầu gối | Bạn là chuyên viên chờ xác minh, Khang phụ trách tổ |
-| Thiếu N hoặc G · Chưa đủ tên trên giấy | Thư ký khoanh con số còn thiếu. Nếu G thiếu mà N đã đủ, Vân chỉ chồng hồ sơ do bạn sửa rồi lặng lẽ gấp tờ đánh giá | Bạn là chuyên viên, Khang phụ trách tổ |
+| S dưới 20 · Không đủ sức | Thư ký khoanh vào ô sức khỏe. Những bữa đi thay cả phòng lại được ghi ở mục tự nguyện | Bạn là chuyên viên, Khang phụ trách tổ |
 | Điểm bạn cao hơn · Nhận chìa khóa | Khang đẩy chùm chìa khóa sang cho bạn. Chưa hết buổi, cậu đã xin vắng cuộc phân ca ngày mai. Người phải ký nếu tổ sai bây giờ là bạn | Bạn phụ trách tổ, lương 11 từ lượt 9. Khang về chuyên viên |
 | Bằng điểm · Ưu tiên người có kinh nghiệm | Mai nói “Hai hồ sơ ngang nhau. Ta chọn người đã từng được giao tổ”. Bạn nhớ buổi họp mà không ai được hỏi có muốn giao tổ cho Khang hay không | Bạn là chuyên viên, Khang tiếp tục phụ trách |
 | Điểm bạn thấp hơn · Phối hợp thực hiện | Có tiếng điện thoại rung. Sau khi ra ngoài nghe máy, người ký gạch dưới tên Khang. Ô “phối hợp thực hiện” lại có tên bạn | Bạn là chuyên viên, Khang phụ trách tổ |
@@ -225,8 +231,8 @@ Sau cảnh kết, đọc một chi tiết khớp với ván. Xét từ trên xu�
 
 | Điều kiện trên phiếu | Lời thoại hoặc hình ảnh người chơi nhận được |
 |---|---|
-| Thắng với 8B và đủ hai giấy, điểm của bạn không quá 10 | Mai kẹp hai tờ giấy vào cùng một bìa. “Không có bản phân công thì chỗ này tôi chỉ ghi là ý kiến cá nhân thôi.” |
-| Thắng với 7C nhưng bỏ 4 điểm ưu ái sẽ hòa hoặc thua | Người quen đứng ngoài hành lang đã biết kết quả trước khi cửa mở. “Thấy chưa, anh đã bảo sẽ có người nhắc tên em.” |
+| Thắng với 8B và đủ hai giấy, điểm của bạn không quá 49 | Mai kẹp hai tờ giấy vào cùng một bìa. “Không có bản phân công thì chỗ này tôi chỉ ghi là ý kiến cá nhân thôi.” |
+| Thắng với 7C nhưng tính lại phần tiền theo chi tiếp khách sẽ hòa hoặc thua | Người quen đứng ngoài hành lang đã biết kết quả trước khi cửa mở. “Thấy chưa, anh đã bảo sẽ có người nhắc tên em.” |
 | Thắng và nếu mất phần ủng hộ của Mai sẽ hòa hoặc thua | Lộc đi ngang qua. “Hóa ra mấy buổi ở lại rà sổ với chị Mai cũng đáng công.” |
 | Thua hoặc hòa, N và G đều cao hơn Khang | Thư ký ghi nhận xét bạn “vững nghiệp vụ”, rồi nhờ bạn soạn hộ kế hoạch cho người vừa được giao tổ |
 | Đã rút tên | Lần này Vân hỏi trước khi đặt lô việc tiếp theo lên bàn bạn. “Phần này em còn nhận được không?” |

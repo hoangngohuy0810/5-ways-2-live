@@ -6,15 +6,15 @@
 
 ## Năm người đi qua cùng một phòng
 
-Tất cả cùng bắt đầu với 30 triệu, gồm 12 triệu dự phòng, sức khỏe 72, năng lực 40, thành tích 10. Khang ở cùng bậc với họ. Cả năm ván đều thấy Khang được giao tổ ở lượt 4, dù năng lực của cậu khi ấy chỉ là 32.
+Các ván đối chiếu chọn về đúng giờ ở cả ba bữa. Tất cả cùng bắt đầu với 30 triệu, gồm 12 triệu dự phòng, sức khỏe 72, năng lực 40, thành tích 10. Khang ở cùng bậc với họ. Cả năm ván đều thấy Khang được giao tổ ở lượt 4, dù năng lực của cậu khi ấy chỉ là 32.
 
 | Ván | Hai ưu tiên ban đầu | Kết quả xét | Tiền cuối | Sức | Năng lực | Ghi nhận | Kỳ gia đình |
 |---|---|---|---|---|---|---|---|
-| A · Chuyên môn | Được công nhận, ổn định | Hòa 10–10, mất suất | 75 | 33 | 69 | 51 | 0 |
-| B · Giữ quan hệ | Quyền lực, ổn định | Thắng 11–10 | 87 | 32 | 51 | 41 | 0 |
-| C · Chớp cơ hội | Quyền lực, thu nhập | Thắng 11–10, có khoản chi cần giải trình | 45 | 57 | 55 | 50 | 0 |
+| A · Chuyên môn | Được công nhận, ổn định | Thua 43–49 | 75 | 33 | 69 | 51 | 0 |
+| B · Giữ quan hệ | Quyền lực, ổn định | Thắng 54–49 | 87 | 32 | 51 | 41 | 0 |
+| C · Chớp cơ hội | Quyền lực, thu nhập | Thắng 59–49, có khoản chi cần giải trình | 45 | 57 | 55 | 50 | 0 |
 | D · Giữ đời sống | Cân bằng, chính trực | Đủ tiêu chuẩn, chủ động rút | 70 | 100 | 52 | 27 | 7 |
-| E · Giữ bằng chứng | Chính trực, được công nhận | Thắng 7–6 sau khi đối chiếu | 78 | 52 | 64 | 55 | 0 |
+| E · Giữ bằng chứng | Chính trực, được công nhận | Thắng 40–35 sau khi đối chiếu | 78 | 52 | 64 | 55 | 0 |
 
 ### Cách tái hiện
 
@@ -33,17 +33,15 @@ Tất cả cùng bắt đầu với 30 triệu, gồm 12 triệu dự phòng, s�
 
 ### Phiếu kín lúc xét
 
-Quan hệ ghi theo thứ tự **Lộc / Mai / Vân / Khang**, ngay sau lịch lượt 8. Khi cộng điểm, **Mai** là chủ trì mới. Không nhầm vị trí của hai người trong tổng.
+Bảng ghi điểm ngay trước phản hồi 8B. Điểm từng phần đã áp trần.
 
-| Ván | Quan hệ | N + G | Mai + Lộc | Vân + Khang | Tiền | Đối chiếu |
-|---|---|---|---|---|---|---|
-| A | −1 / 1 / 3 / −1 | 3 + 3 | 2 + 0 | 2 + 0 | 0 | 10 bằng 10, Khang có kinh nghiệm phụ trách |
-| B | 3 / 2 / 2 / 3 | 2 + 2 | 4 + 1 | 2 + 0 | 0 | 11 lớn hơn 10 |
-| C | 2 / 1 / −3 / 2 | 2 + 3 | 2 + 1 | −1 + 0 | 4 | 11 lớn hơn 10 |
-| D | −2 / 2 / 3 / −2 | — | — | — | — | Rút trước khi so |
-| E | −1 / 0 / 3 / −3 | 3 + 3 | 0 + 0 | 2 − 1 | 0 | 7 lớn hơn 6, có 2B và 5A |
-
-Ở E, sau khi đã so xong, ý kiến 8B làm S từ 57 xuống 52 và Lộc từ −1 xuống −2. Khang vẫn ở mức sàn −3. Nếu dùng Lộc sau phát biểu để so, điểm sai sẽ là 6, khiến người chơi mất ghế. Đây là tình huống kiểm tra thứ tự xử lý.
+| Ván | Chuyên môn | Ngoại giao | Mở | Giữ | Phán đoán | Hậu thuẫn | Tiền | Kết quả |
+|---|---|---|---|---|---|---|---|---|
+| A | 19 | 6 | 2 | 3 | 8 | 5 | 0 | 43–49 |
+| B | 14 | 15 | 8 | 6 | 3 | 8 | 0 | 54–49 |
+| C | 16 | 13 | 6 | 2 | 2 | 5 | 15 | 59–49 |
+| D | 13 | 6 | 4 | 3 | 8 | 6 | 0 | Rút tên |
+| E | 18 | 5 | 2 | 3 | 10 | 2 | 0 | 40–35 |
 
 ### Đọc lại ưu tiên
 
@@ -59,15 +57,15 @@ Trừ chi tiết ghi dưới đây, giữ nguyên lịch và lựa chọn của 
 
 | Ván | Can thiệp duy nhất | Kết quả cần thấy | Điều đang kiểm tra |
 |---|---|---|---|
-| B | Đổi MX ở lượt 7 thành LX | T/S/N/G vẫn là 87/32/51/41. Mai chỉ còn 1, điểm 9–10, mất suất | Chọn gặp đúng người trước bàn giao có tác dụng dù không đổi chỉ số công khai |
-| B | Đổi 7A thành 7B | Lộc từ 3 còn 1 vì có lời hứa 4A. Mai đạt 3. G cuối 38. Hòa 10–10 | Đổi phe sát giờ có thể phản tác dụng |
-| C | Đổi 7C thành 7D | Còn 81 triệu, điểm 7–10, mất suất | Chênh bốn điểm đủ đảo kết quả, đổi lấy 36 triệu và nghĩa vụ về sau |
+| B | Đổi MX ở lượt 7 thành LX | T/S/N/G vẫn là 87/32/51/41. Mai chỉ còn 1, điểm 52–49 | Chọn gặp đúng người trước bàn giao có tác dụng dù không đổi chỉ số công khai |
+| B | Đổi 7A thành 7B | Lộc từ 3 còn 1 vì có lời hứa 4A. Mai đạt 3. G cuối 38. Thắng 57–49 | Đổi phe làm giảm tín nhiệm của anh Lộc |
+| C | Đổi 7C thành 7D | Còn 81 triệu, điểm 48–49, mất suất | Chênh lệch đủ đảo kết quả, đổi lấy 36 triệu và nghĩa vụ về sau |
 | C | Đổi 6D thành 6C | 3B cộng 6C làm dừng xét. T cuối vẫn 45 | Quan hệ và tiền không hủy vụ việc đang mở |
 | C | Đổi 8A thành 8C | Rút và giữ 45 triệu. Khoản chi vẫn phải giải trình | Không hoàn chi phí chìm |
-| E | Đổi 8B thành 8A | Giữ hai giấy nhưng không trình, thua 7–10, S cuối 57 | Có bằng chứng khác với sử dụng bằng chứng |
-| E | Đổi 5A thành 5C | Chỉ có phiếu phân công, thua 7–9 | Một giấy tờ chưa đủ chứng minh cả quá trình |
-| A | Đổi 8A thành 8B | Không có giấy, vẫn hòa 10–10, S còn 28 | Phản đối mà thiếu căn cứ có giá phải trả |
-| D | Đổi 8C thành 8A | Đủ điều kiện và thua 7–10 | Phân biệt rút tên và bị gạt tên |
+| E | Đổi 8B thành 8A | Giữ hai giấy nhưng không trình, thua 40–49, S cuối 57 | Có bằng chứng khác với sử dụng bằng chứng |
+| E | Đổi 5A thành 5C | Chỉ có phiếu phân công, thua 41–45 | Một giấy tờ chưa đủ chứng minh cả quá trình |
+| A | Đổi 8A thành 8B | Không có giấy, vẫn thua 43–49, S còn 28 | Phản đối mà thiếu căn cứ có giá phải trả |
+| D | Đổi 8C thành 8A | Đủ điều kiện và thua 40–49 | Phân biệt rút tên và bị gạt tên |
 | A | Nghỉ ngay sau lượt 4 | Tuổi 26, kinh nghiệm 24 tháng, T/S/N/G = 45/45/57/33, năm tháng dự phòng. Giữ 2A chờ đối chiếu | Không tự chạy lượt 5, không nhận thêm lương |
 
 ## Kiểm tra các giới hạn
@@ -78,21 +76,21 @@ Trừ chi tiết ghi dưới đây, giữ nguyên lịch và lựa chọn của 
 | Sau tin đầu lượt còn 29 S hoặc 0 S | Chỉ nhận lịch bắt đầu bằng R. Ở 30 S chọn tự do. Lượt 8 vẫn cấm L và M |
 | Tiền sau lịch lượt 7 lần lượt là 35 và 36 | 35 khóa 7C. 36 cho phép 7C, số dư về 0 rồi nhận 12 cuối lượt |
 | Quan hệ đã +3 hoặc −3 | Cộng hay trừ tiếp cùng hướng vẫn giữ đúng trần hoặc sàn |
-| N 48 và G 25, không bị dừng | Được dự xét. Chỉ cần hạ một trong hai đi 1 thì báo thiếu đúng chỉ số đó |
-| Cùng N 60, G 45, Lộc +3, Mai −1, Vân 0, Khang 0, không chi | Nếu Lộc còn cầm quyền thì được 10 điểm. Sau bàn giao còn 5. Không xóa số quan hệ khi đổi trọng số |
+| S ngay trước xét là 19 hoặc 20 | 19 không đủ, 20 được dự nếu không bị đình |
+| Chuyên môn tối đa | Chỉ đóng góp 30 trên 100. Các phần khác tối đa 70 |
 | Đến mốc 8, 16, 24, 32, 40, 48, 56 | Bàn giao Ban điều phối một lần mỗi mốc. Sau bảy chương và hai lượt cuối đủ 432 tháng, từ 24 lên 60 tuổi |
-| Đang công tác cuối chương 1 | Lưu nguyên G. Chỉ giảm một nửa, làm tròn xuống, khi thực sự bắt đầu chương kế |
+| Đang công tác cuối chương 1 | Giữ G khi chuyển sang chương kế |
 
 ## Kiểm tra toàn bộ câu trả lời với hai lịch cố định
 
-Dùng phép tính độc lập đối chiếu với bộ kiểm tra trong repo để duyệt lần lượt A–C ở các lượt 1, 2, 4, 5, 8 và A–D ở lượt 3, 6, 7. Mỗi lịch có **3⁵ × 4³ = 15.552** chuỗi. Hai lịch đều có R đầu mỗi lượt nên không vi phạm quy tắc sức khỏe. Tất cả đủ tiền để chọn 7C lúc cần. Không tính trường hợp nghỉ giữa chừng.
+Dùng bộ kiểm tra trong repo để duyệt lần lượt A–C ở các lượt 1, 2, 4, 5, 8 và A–D ở lượt 3, 6, 7. Mỗi lịch có **3⁵ × 4³ = 15.552** chuỗi. Hai lịch đều có R đầu mỗi lượt nên không vi phạm quy tắc sức khỏe. Tất cả đủ tiền để chọn 7C lúc cần. Không tính trường hợp nghỉ giữa chừng.
 
 | Hai ô mỗi lượt, từ 1 đến 8 | Nhận tổ | Thua điểm | Hòa | Thiếu chuẩn | Dừng xét | Tự rút | Tổng |
 |---|---|---|---|---|---|---|---|
-| RH RX RX RX RX RX RX RX | 1.049 | 3.707 | 596 | 3.720 | 1.296 | 5.184 | 15.552 |
-| RH RH RX RX RX RX RX RX | 1.682 | 6.463 | 927 | 0 | 1.296 | 5.184 | 15.552 |
+| RH RX RX RX RX RX RX RX | 2.672 | 6.078 | 322 | 0 | 1.296 | 5.184 | 15.552 |
+| RH RH RX RX RX RX RX RX | 2.772 | 5.940 | 360 | 0 | 1.296 | 5.184 | 15.552 |
 
-Hai lần học ở lịch thứ hai đưa N từ 40 lên ít nhất 48. Sáu lần xử lý đủ giữ G qua ngưỡng. Chỉ đổi một ô ở lượt 2 nên có thể kiểm tra được vì sao số trường hợp thiếu chuẩn biến mất. Mọi chuỗi tiếp tục qua lượt 4 đều gặp cùng sự kiện giao tổ cho Khang. Số liệu này không đại diện cho xác suất thắng của người thật hoặc mọi lịch khả dĩ.
+Mỗi lượt đều nghỉ trước và từ chối mọi bữa tiệc, nên các chuỗi trên đều đủ sức dự xét. Mọi chuỗi tiếp tục qua lượt 4 đều gặp cùng sự kiện giao tổ cho Khang. Số liệu này không đại diện cho xác suất thắng của người thật hoặc mọi lịch khả dĩ.
 
 ## Đối chiếu tiền và người sau khi nhận chức
 
@@ -110,8 +108,9 @@ Bộ kiểm tra duyệt 279 nhánh kết thúc chặng từ năm bậc thử và
 
 Chạy `node ui-kit/verify.cjs`. Phần đường dài chạy 512 ván theo dãy lựa chọn có thể tái lập. Kiểm tra 432 tháng, đủ 50 bản ghi sau chương 1, tất cả các bậc và 12 kết trên toàn bộ tập thử. Mỗi lượt xác nhận lương theo bậc lúc mở, giữ tiền không âm, kiểm soát nộp lại và bảo toàn số dư. Những quyết định bị khóa phải giữ nguyên tới ngày nghỉ hưu.
 
-- Đổi ở 20, 28, 36 phải tốn lần lượt 12, 48, 96 triệu. Thử đổi với 11 triệu ở 20 phải bị từ chối. Sau khi đổi, mất quyền tranh suất ở các lượt 24, 32, 40 tương ứng.
-- Ký ở 21 hoặc 30 phải vô hiệu hóa đổi về sau kể cả khi người chơi có tiền. Vẫn được xử lý việc nhà và chọn người kế nhiệm.
+- Trả ghế tổ trưởng ở 20 mất 42 triệu, còn 11 thì thiếu 31. Nếu chỉ giữ bậc chuyên viên và tiếp tục đổi ở 28, 36, hai lần này mất thêm 78 và 144 triệu. Sau 36 phải giữ hướng đến cuối ván.
+- Nhận trách nhiệm ở 21 cho phép chị An xét lại ở 24. Mặc kệ đơn và không có liên lạc mới thì lỡ kỳ này. Trượt ở 48 không thể xin chị Quỳnh ký lại cùng ghế ở 52.
+- Thử đủ năm bậc dự tiệc. Kiểm tra trần sức sau khi ngủ bù, lịch sử bữa gặp khi tải lại, thu chi và rủi ro trễ một lượt từ cái gật đầu của giám đốc.
 - Lần lượt đi cả bốn hướng, giữ đủ chuỗi 41, 44, 50, 55. Tái dựng từ bản lưu phải cho cùng trạng thái. Bỏ việc ở 41 phải mất phương án làm tiếp ở 44.
 - Một ván lên giám đốc có cả hai khoản 450 và 420 triệu. Một ván không tranh ghế vẫn kết thúc đúng 60 tuổi với 36 × 108 triệu lương trước sinh hoạt.
 - Phát hiện sai phạm lúc tiền mặt không đủ phải thu dần, khóa dự xét và giữ lại dư nợ. Kết thúc lượt 58 không được chốt thêm lượt.

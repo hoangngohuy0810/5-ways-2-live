@@ -42,6 +42,13 @@ Hồi xét tổ, tập chứng cứ đã nằm yên trong bìa. Nhóm nhập li�
 
 *30 tuổi khi mở cảnh · 6 tháng · Chị Mai chủ trì ban.*
 
+**Ngoài giờ · Liên hoan tiết kiệm** _Một ván ở bậc tổ trưởng._ Giấy mời ghi “gọn nhẹ”. Chị Phương tính tiền một buổi bằng cả tuần cơm trưa. “Hôm nay ai trực thay mình nhỉ?” Bạn phải đi từng bàn thay mặt tổ.
+
+- **Đi hết các bàn của tổ.** Tên bạn vào nhóm liên lạc. Đến sáng, bạn phải hỏi lại tối qua đã nhận việc gì. _−2 triệu · −7 sức · −2 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Chị Phương ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Khang sau bữa.** Khang nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−5 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Minh Khang** — Em có hẹn trên tỉnh. Hôm nay anh chị xoay giúp nhé.
 
 Bạn là người ký lịch. Tin nhắn chuyển đến trước giờ mở cửa năm phút.
@@ -101,6 +108,13 @@ Dòng 36 triệu ở lượt 7 nằm giữa hai khoản cơm trưa. Có sẵn b�
 
 *32 tuổi khi mở cảnh · 12 tháng · Chị Mai chủ trì ban.*
 
+**Ngoài giờ · Một cái bắt tay sớm** _Một ván ở bậc tổ trưởng._ Anh Duy sắp nhận ban. Cả bàn hỏi anh uống gì. Anh hỏi ai đang giữ danh sách người trực đêm. Bạn phải đi từng bàn thay mặt tổ.
+
+- **Đi hết các bàn của tổ.** Tên bạn vào nhóm liên lạc. Đến sáng, bạn phải hỏi lại tối qua đã nhận việc gì. _−2 triệu · −7 sức · −2 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Anh Duy ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Khang sau bữa.** Khang nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−5 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Anh Duy** — Tôi sẽ nhận ban năm tới. Mười ngày có kịp không?
 
 Mục lục có mười bảy địa chỉ trùng. Chị Mai trao bạn bản dự thảo cuối.
@@ -127,7 +141,7 @@ Tổ bạn vẫn còn. Cuộc tách tổ cho phép bạn giới thiệu một ng
 
 **Một ván khác · Chuyên viên.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 
-**Một ván khác · Chuyên viên.** **Chi 36 triệu xin ưu ái.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Thêm 4 điểm xét. Chi dù trượt._ _-36 triệu, +2 rủi ro, +1 hậu thuẫn_
+**Một ván khác · Chuyên viên.** **Chi 36 triệu xin ưu ái.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Tổng 71 điểm. Chi dù trượt._ _-36 triệu, +2 rủi ro, +1 hậu thuẫn_
 
 ## Cửa công danh
 
@@ -163,6 +177,13 @@ Bạn có quyền ký phần của tổ. Con dấu địa chỉ cũ lệch đún
 
 *35 tuổi khi mở cảnh · 6 tháng · Anh Duy chủ trì ban.*
 
+**Ngoài giờ · Bàn người nhà** _Một ván ở bậc tổ trưởng._ Anh Dũng giới thiệu ba người cháu. Cả ba đều đã làm ở Sở. Người duy nhất phải tự giới thiệu là bạn. Bạn phải đi từng bàn thay mặt tổ.
+
+- **Đi hết các bàn của tổ.** Tên bạn vào nhóm liên lạc. Đến sáng, bạn phải hỏi lại tối qua đã nhận việc gì. _−2 triệu · −7 sức · −2 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Anh Dũng ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Anh Lộc sau bữa.** Anh Lộc nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−5 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Minh Khang** — Cậu em chỉ nhờ thêm một chỗ. Ngày trước phòng cũng kê bàn cho em đấy.
 
 Ghế cạnh bạn để một hồ sơ xin việc. Người ngồi đối diện muốn bạn kể rằng ứng viên đã từng đi cơ sở.
@@ -176,16 +197,16 @@ Ghế cạnh bạn để một hồ sơ xin việc. Người ngồi đối diệ
 
 *35,5 tuổi khi mở cảnh · 6 tháng · Anh Duy chủ trì ban.*
 
-**Theo hồ sơ.** Điều chuyển nhiệm vụ tự nguyện. Người đổi hướng phải ngồi ngoài đợt xét 24.
+**Theo hồ sơ.** Điều chuyển nhiệm vụ tự nguyện. Trả ghế và chờ chị An ở lượt 24. Người mất cơ hội sẽ đến gặp bạn ở 21.
 
 > **Chị gái** — Mẹ cứ hỏi chuyến công tác này con đi mấy năm.
 
-Tỉnh lập đoàn xử lý hồ sơ tồn. Lịch đoàn mới cho phép bạn trả nhiệm vụ cũ. Ai rút phải hoàn kinh phí, chịu đánh giá lại và nhường đợt xét sau.
+Tỉnh lập đoàn xử lý hồ sơ tồn. Lịch đoàn mới cho phép bạn trả nhiệm vụ cũ. Ai rút phải hoàn kinh phí và đợi ban mới xét lại. Tờ đơn chỉ có ô ký tên của bạn. Danh sách người phải giải trình nằm ở mặt sau.
 
 - **Giữ · Chuyên môn.** Bạn về tổ đối chiếu. Người đi thay mang theo cả suất phát biểu. _Giữ sổ gốc, bảo vệ chứng cứ và đào tạo người thay mình._ _+1 chứng cứ, +3 nghiệp vụ, -1 hậu thuẫn_
-- **Điều hành.** Bạn dẫn đoàn. Chị gái treo biển nghỉ bán những hôm mẹ đi khám. _Bỏ kỳ xét lượt 24. Nhận chỉ tiêu, phân việc và chịu trách nhiệm cho cả phòng._ _-12 triệu, -4 sức, -5 thành tích_
-- **Bảo trợ.** Bạn ngồi xe của đoàn khách. Một người nhờ bạn nhớ con trai họ. _Bỏ kỳ xét lượt 24. Dùng quan hệ để mở cửa, mang theo lời hứa với người đỡ đầu._ _-12 triệu, -4 sức, -5 thành tích_
-- **Địa bàn.** Bạn nhận tuyến phường gần nhà. Báo cáo cuối chuyến không còn tên bạn. _Bỏ kỳ xét lượt 24. Theo hộ dân đến cùng, giữ thời gian cho nhà và ít xuất hiện ở Sở._ _-12 triệu, -4 sức, -5 thành tích_
+- **Điều hành.** Bạn dẫn đoàn. Chị gái treo biển nghỉ bán những hôm mẹ đi khám. _Lùi về Chuyên viên. Chờ Chị An ở lượt 24. Nhận chỉ tiêu, phân việc và chịu trách nhiệm cho cả phòng._ _-42 triệu, -10 sức, -5 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_
+- **Bảo trợ.** Bạn ngồi xe của đoàn khách. Một người nhờ bạn nhớ con trai họ. _Lùi về Chuyên viên. Chờ Chị An ở lượt 24. Dùng quan hệ để mở cửa, mang theo lời hứa với người đỡ đầu._ _-42 triệu, -10 sức, -5 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_
+- **Địa bàn.** Bạn nhận tuyến phường gần nhà. Báo cáo cuối chuyến không còn tên bạn. _Lùi về Chuyên viên. Chờ Chị An ở lượt 24. Theo hộ dân đến cùng, giữ thời gian cho nhà và ít xuất hiện ở Sở._ _-42 triệu, -10 sức, -5 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_
 
 <a id="canh-21"></a>
 ### Lượt 21 · Người kế cận biết quá nhiều
@@ -221,6 +242,13 @@ Chị Phương gửi bản sao có ngày thực địa. Người bị tố đang
 
 *37 tuổi khi mở cảnh · 12 tháng · Anh Duy chủ trì ban.*
 
+**Ngoài giờ · Bữa chia tay anh Duy** _Một ván ở bậc tổ trưởng._ Bánh ghi tên anh Duy. Tất cả ghế ở bàn chị An đã có túi xách giữ chỗ. Chị nhờ bạn tìm tờ bảo lưu. Bạn phải đi từng bàn thay mặt tổ.
+
+- **Đi hết các bàn của tổ.** Tên bạn vào nhóm liên lạc. Đến sáng, bạn phải hỏi lại tối qua đã nhận việc gì. _−2 triệu · −7 sức · −2 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Chị An ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Anh Lộc sau bữa.** Anh Lộc nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−5 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Chị An** — Tôi xin cả phụ lục. Nhất là những dòng không được chấp nhận.
 
 Bản đối chiếu từ lượt 18 vẫn nằm trong kho. Tháng tới chị An tiếp quản ban.
@@ -235,10 +263,10 @@ Bản đối chiếu từ lượt 18 vẫn nằm trong kho. Tháng tới chị A
 
 > **Chị An** — Tôi cần biết người bị bỏ lại sẽ làm việc ở đâu.
 
-Chị Phương đến cùng bản danh sách gốc. Chị An nhận ban. Hai phòng sáp nhập, một trưởng phòng chuyển lên khối nghiệp vụ. Ghế trưởng phòng mở. Hồ sơ đạt 11 điểm, cần 10.
+Chị Phương đến cùng bản danh sách gốc. Chị An nhận ban. Hai phòng sáp nhập, một trưởng phòng chuyển lên khối nghiệp vụ. Ghế trưởng phòng mở. Hồ sơ đạt 60 điểm, cần 49.
 
 - **Trình hồ sơ công khai.** Hội đồng chọn bạn làm trưởng phòng. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
-- **Chi 100 triệu xin ưu ái.** Hội đồng chọn bạn làm trưởng phòng. Bậc lương mới áp dụng từ lượt sau. _Thêm 4 điểm xét. Chi dù trượt._ _-100 triệu, +2 rủi ro, +1 hậu thuẫn_
+- **Chi 100 triệu xin ưu ái.** Hội đồng chọn bạn làm trưởng phòng. Bậc lương mới áp dụng từ lượt sau. _Tổng 75 điểm. Chi dù trượt._ _-100 triệu, +2 rủi ro, +1 hậu thuẫn_
 - **Giữ nhóm hướng dẫn.** Bạn đổi cơ hội đứng đầu lấy quyền chọn người học việc. _+4 nghiệp vụ, +2 truyền nghề, -3 thành tích_
 - **Nhận hồ sơ liên phòng.** Ngày đầu đã có hai phòng gọi cùng lúc. Bạn đứng tên chung. _Ghi nhận chủ trì liên phòng._ _+4 thành tích, -6 sức_
 
@@ -303,6 +331,13 @@ Hai người khuân đồ ở chợ không thuộc biên chế. Ban tổ chức 
 
 *40 tuổi khi mở cảnh · 6 tháng · Chị An chủ trì ban.*
 
+**Ngoài giờ · Một người vắng mặt** _Một ván ở bậc trưởng phòng._ Kế toán nhắc khách mời chỉ có mười người. Mười một người đồng loạt chỉ vào cái ghế trống. Mỗi tổ mời trưởng phòng một ly riêng.
+
+- **Đáp lễ từng tổ.** Cả phòng nhớ bạn đã ghé từng bàn. Bạn chỉ nhớ đã gọi ba lần mới có xe về. _−4 triệu · −11 sức · −3 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Chị Vy ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Chị Phương sau bữa.** Chị Phương nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−9 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Chị An** — Hộ 16C đã có hai biên nhận mà chưa có người xử lý.
 
 Hai phòng đều nói đã chuyển hồ sơ. Bạn đủ quyền triệu tập cuộc họp.
@@ -326,9 +361,9 @@ Hai phòng đều nói đã chuyển hồ sơ. Bạn đủ quyền triệu tập
 Người bạn đã dạy ở lượt 21 nhận ca thay. Lúc chờ kết quả, bạn nhận phụ lục phân nhiệm mới. Lần sau cùng được đổi là lượt 36.
 
 - **Giữ · Chuyên môn.** Bạn đem tập đối chiếu đến bệnh viện. Mẹ lót một tờ báo cho bạn ngồi. _Giữ sổ gốc, bảo vệ chứng cứ và đào tạo người thay mình._ _+1 chứng cứ, +3 nghiệp vụ, -1 hậu thuẫn_
-- **Điều hành.** Bạn gọi cả phòng chia ca. Người ký quyết định vẫn phải đến Sở trước bình minh. _Bỏ kỳ xét lượt 32. Nhận chỉ tiêu, phân việc và chịu trách nhiệm cho cả phòng._ _-36 triệu, -8 sức, -10 thành tích_
-- **Bảo trợ.** Người quen lo cho bạn một ca thay. Họ gửi kèm một phiếu nhờ xác nhận. _Bỏ kỳ xét lượt 32. Dùng quan hệ để mở cửa, mang theo lời hứa với người đỡ đầu._ _-36 triệu, -8 sức, -10 thành tích_
-- **Địa bàn.** Bạn trực tiếp nhận lịch đưa mẹ đi viện. Đoàn kiểm tra tìm đầu mối khác. _Bỏ kỳ xét lượt 32. Theo hộ dân đến cùng, giữ thời gian cho nhà và ít xuất hiện ở Sở._ _-36 triệu, -8 sức, -10 thành tích_
+- **Điều hành.** Bạn gọi cả phòng chia ca. Người ký quyết định vẫn phải đến Sở trước bình minh. _Lùi về Tổ trưởng. Chờ Chị Hà ở lượt 32. Nhận chỉ tiêu, phân việc và chịu trách nhiệm cho cả phòng._ _-114 triệu, -19 sức, -10 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_
+- **Bảo trợ.** Người quen lo cho bạn một ca thay. Họ gửi kèm một phiếu nhờ xác nhận. _Lùi về Tổ trưởng. Chờ Chị Hà ở lượt 32. Dùng quan hệ để mở cửa, mang theo lời hứa với người đỡ đầu._ _-114 triệu, -19 sức, -10 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_
+- **Địa bàn.** Bạn trực tiếp nhận lịch đưa mẹ đi viện. Đoàn kiểm tra tìm đầu mối khác. _Lùi về Tổ trưởng. Chờ Chị Hà ở lượt 32. Theo hộ dân đến cùng, giữ thời gian cho nhà và ít xuất hiện ở Sở._ _-114 triệu, -19 sức, -10 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_
 
 #### Đã khóa từ trước · Không ai đổi ca
 
@@ -343,6 +378,12 @@ Quyết định ở lượt 21 giữ bạn ở hướng Chuyên môn. Người b
 ### Lượt 29 · Một lần bỏ qua
 
 *41 tuổi khi mở cảnh · 6 tháng · Chị An chủ trì ban.*
+
+**Ngoài giờ · Một chữ ký, ba người** _Một ván ở bậc tổ trưởng._ Chị An phải giải trình vì đã chọn bạn. Anh Dũng đặt lá đơn lên bàn. “Lúc tôi trượt, các anh chị bảo chưa có ghế. Hôm nay ghế có rồi, sao lại bảo hết đợt?”
+
+- **Ký nhận phần mình, trả lại lượt cho người bị gạt.** Anh Dũng nhận một lượt trình bày trước hội đồng mới và rút kiến nghị. Chị An vẫn mất quyền giới thiệu lại bạn. _−6 sức · −5 thành tích · gỡ kiến nghị_
+- **Tìm người nối chuyện với ban sắp tới.** Bạn có cuộc hẹn với Chị Hà. Anh Dũng giữ lá đơn. Chị An nhận cả phần trách nhiệm bạn bỏ lại. _−8 triệu · −3 sức · +1 rủi ro_
+- **Để người ký quyết định tự trả lời.** Chị An phải đọc lại lời khen năm ấy. Anh Dũng yêu cầu đưa cả hai bản vào đợt xét sau. _Khó dự xét nếu chưa có người mới đứng tên · +2 rủi ro_
 
 > **Chị Phương** — Hồi chị Vân sai, mọi người đã làm gì?
 
@@ -372,6 +413,13 @@ Bốn mươi đơn chưa mở vẫn nằm dưới gầm bàn. Mục lục kho đ
 
 *42 tuổi khi mở cảnh · 12 tháng · Chị An chủ trì ban.*
 
+**Ngoài giờ · Chị Hà không uống** _Một ván ở bậc trưởng phòng._ Chị Hà báo mai đi cơ sở lúc sáu giờ. Ba người xin ngồi chung xe. Chưa ai hỏi chị muốn gặp hộ nào. Mỗi tổ mời trưởng phòng một ly riêng.
+
+- **Đáp lễ từng tổ.** Cả phòng nhớ bạn đã ghé từng bàn. Bạn chỉ nhớ đã gọi ba lần mới có xe về. _−4 triệu · −11 sức · −3 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Chị Hà ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Khang sau bữa.** Khang nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−9 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Chị Hà** — Tôi muốn gặp người chờ lâu nhất, ngay sáng mai.
 
 Có thể tra số thứ tự của từng người. Chị Hà kiểm tra tồn đọng trước ngày nhận ban.
@@ -379,7 +427,7 @@ Có thể tra số thứ tự của từng người. Chị Hà kiểm tra tồn 
 - **Mời từng hộ đối chiếu.** Sổ mở đến tối. Một người đưa lại bản sao giấy hẹn cũ. _-8 sức, +3 dân tin, -2 rủi ro, +1 chứng cứ_
 - **Chỉ mời tổ đại diện.** Báo cáo xong trước trưa. Người đến sớm nhất không được vào. _+5 thành tích, -2 dân tin, +1 rủi ro_
 
-**Một ván khác · Trưởng phòng.** **Khai trách nhiệm của mình.** Bản khai có tên bạn. Nhận xét cuối kỳ phải ghi cả phần trách nhiệm này. _Giảm rủi ro, không xóa biên bản._ _-4 rủi ro, -2 hậu thuẫn, -6 thành tích_
+**Một ván khác · Tổ trưởng.** **Khai trách nhiệm của mình.** Bản khai có tên bạn. Nhận xét cuối kỳ phải ghi cả phần trách nhiệm này. _Giảm rủi ro, không xóa biên bản._ _-4 rủi ro, -2 hậu thuẫn, -6 thành tích_
 
 <a id="canh-32"></a>
 ### Lượt 32 · Một khối công việc
@@ -388,10 +436,10 @@ Có thể tra số thứ tự của từng người. Chị Hà kiểm tra tồn 
 
 > **Chị Hà** — Anh chị nhận chức hay nhận phần việc khó nhất?
 
-Chị Hà nhận ban. Một phó giám đốc đến hạn và các phòng chờ chuỗi bổ nhiệm. Ghế phó giám đốc mở. Hồ sơ đạt 14 điểm, cần 12.
+Chị Hà nhận ban. Một phó giám đốc đến hạn và các phòng chờ chuỗi bổ nhiệm. Ghế phó giám đốc mở. Hồ sơ đạt 61 điểm, cần 54.
 
 - **Trình hồ sơ công khai.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
-- **Chi 264 triệu xin ưu ái.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Thêm 4 điểm xét. Chi dù trượt._ _-264 triệu, +2 rủi ro, +1 hậu thuẫn_
+- **Chi 264 triệu xin ưu ái.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Tổng 76 điểm. Chi dù trượt._ _-264 triệu, +2 rủi ro, +1 hậu thuẫn_
 - **Xin điều phối hai phòng.** Chức vụ giữ nguyên. Từ nay bạn đứng tên mọi ca liên phòng. _Ghi nhận chủ trì liên phòng._ _+5 nghiệp vụ, -6 sức, +2 thành tích_
 - **Nhận bàn hướng dẫn.** Không có phụ cấp. Ba người mới biết tự trả lời dân. _+2 truyền nghề, +2 dân tin, -3 thành tích_
 
@@ -428,6 +476,13 @@ Nước sắp chạm kệ dưới. Hồ sơ hỗ trợ dân ở bên trái, hồ
 
 *45 tuổi khi mở cảnh · 6 tháng · Chị Hà chủ trì ban.*
 
+**Ngoài giờ · Bản sao hóa đơn** _Một ván ở bậc phó giám đốc._ Anh Đức hỏi bạn còn giữ tờ thanh toán cũ không. Nửa bàn bảo nhớ rất rõ. Nửa kia bỗng có điện thoại. Giám đốc vừa đặt chén xuống. Bạn được nhờ uống thay cả đoàn.
+
+- **Uống thay giám đốc.** Giám đốc về sớm để giữ sức. Sáng sau bạn được giao soạn bài phát biểu về sức khỏe cán bộ. _−7 triệu · −16 sức · −4 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Anh Đức ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Chị Phương sau bữa.** Chị Phương nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−15 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Chị Ngọc** — Người ta có thể đổi lời. Còn anh chị có đổi bản gốc không?
 
 Ý kiến của bạn ở lượt 18 còn nguyên. Một đồng nghiệp xin rút chữ ký sau khi nước làm nhòe ngày nhận.
@@ -442,7 +497,7 @@ Nước sắp chạm kệ dưới. Hồ sơ hỗ trợ dân ở bên trái, hồ
 
 *45,5 tuổi khi mở cảnh · 6 tháng · Chị Hà chủ trì ban.*
 
-**Theo hồ sơ.** Chọn giữ hay đổi đều khóa hướng. Thay đổi lần thứ ba tốn 96 triệu và nhường lượt xét 40.
+**Theo hồ sơ.** Chọn giữ hay đổi đều khóa hướng. Đổi lần thứ ba tốn ít nhất 144 triệu. Phải chờ anh Lâm ở lượt 40.
 
 #### Còn quyền đổi · Chuyến xe không có vé về
 
@@ -451,9 +506,9 @@ Nước sắp chạm kệ dưới. Hồ sơ hỗ trợ dân ở bên trái, hồ
 Đề án Bến Sậy được giao dài hạn. Bạn phải chọn nơi giữ hồ sơ gốc, người chịu trách nhiệm và lịch trực cho đến khi nghỉ. Đây là lần đổi hướng cuối cùng.
 
 - **Giữ · Chuyên môn.** Bạn đứng tên bảo quản kho. Từ nay, mọi lần sửa một dòng trong sổ đều phải qua tay bạn. _Giữ sổ gốc, bảo vệ chứng cứ và đào tạo người thay mình._ _+1 chứng cứ, +3 nghiệp vụ, -1 hậu thuẫn_ _Khóa hướng đến ngày nghỉ._
-- **Điều hành.** Bạn nhận quyền phân công đoàn liên ngành. Bản cam kết tiến độ có hiệu lực đến ngày bàn giao. _Bỏ kỳ xét lượt 40. Nhận chỉ tiêu, phân việc và chịu trách nhiệm cho cả phòng._ _-72 triệu, -12 sức, -15 thành tích_ _Khóa hướng đến ngày nghỉ._
-- **Bảo trợ.** Bạn ký bảo lãnh danh sách kế nhiệm của nhóm. Từ giờ một người bị hỏi, cả nhóm phải trả lời. _Bỏ kỳ xét lượt 40. Dùng quan hệ để mở cửa, mang theo lời hứa với người đỡ đầu._ _-72 triệu, -12 sức, -15 thành tích_ _Khóa hướng đến ngày nghỉ._
-- **Địa bàn.** Bạn nhận trụ sở thường trực tại chợ. Người nhà biết chính xác tối nào bạn sẽ về. _Bỏ kỳ xét lượt 40. Theo hộ dân đến cùng, giữ thời gian cho nhà và ít xuất hiện ở Sở._ _-72 triệu, -12 sức, -15 thành tích_ _Khóa hướng đến ngày nghỉ._
+- **Điều hành.** Bạn nhận quyền phân công đoàn liên ngành. Bản cam kết tiến độ có hiệu lực đến ngày bàn giao. _Lùi về Trưởng phòng. Chờ Anh Lâm ở lượt 40. Nhận chỉ tiêu, phân việc và chịu trách nhiệm cho cả phòng._ _-204 triệu, -28 sức, -15 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_ _Khóa hướng đến ngày nghỉ._
+- **Bảo trợ.** Bạn ký bảo lãnh danh sách kế nhiệm của nhóm. Từ giờ một người bị hỏi, cả nhóm phải trả lời. _Lùi về Trưởng phòng. Chờ Anh Lâm ở lượt 40. Dùng quan hệ để mở cửa, mang theo lời hứa với người đỡ đầu._ _-204 triệu, -28 sức, -15 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_ _Khóa hướng đến ngày nghỉ._
+- **Địa bàn.** Bạn nhận trụ sở thường trực tại chợ. Người nhà biết chính xác tối nào bạn sẽ về. _Lùi về Trưởng phòng. Chờ Anh Lâm ở lượt 40. Theo hộ dân đến cùng, giữ thời gian cho nhà và ít xuất hiện ở Sở._ _-204 triệu, -28 sức, -15 thành tích, -3 hậu thuẫn, -3 tín nhiệm ban_ _Khóa hướng đến ngày nghỉ._
 
 #### Đã khóa từ trước · Tên đã in sẵn
 
@@ -525,6 +580,13 @@ Bạn được mời tham gia xét bồi thường. Dãy C cần người đại
 
 *47 tuổi khi mở cảnh · 12 tháng · Chị Hà chủ trì ban.*
 
+**Ngoài giờ · Mừng người sắp tới** _Một ván ở bậc phó giám đốc._ Bài phát biểu cảm ơn người cũ chưa xong. Anh phục vụ đã xoay tấm biển tên sang phía anh Lâm. Giám đốc vừa đặt chén xuống. Bạn được nhờ uống thay cả đoàn.
+
+- **Uống thay giám đốc.** Giám đốc về sớm để giữ sức. Sáng sau bạn được giao soạn bài phát biểu về sức khỏe cán bộ. _−7 triệu · −16 sức · −4 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Anh Lâm ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Chị Phương sau bữa.** Chị Phương nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−15 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Anh Lâm** — Danh sách này có cả người đã nghỉ. Ai còn dám xác nhận?
 
 Bạn được đọc phiếu của hội đồng. Anh Lâm đang mở lại các đơn trước khi tiếp quản ban.
@@ -542,10 +604,10 @@ Bạn được đọc phiếu của hội đồng. Anh Lâm đang mở lại cá
 
 > **Anh Lâm** — Đừng chỉ kể mình đã làm gì. Nếu đi, anh chị để ai ở lại?
 
-Anh Lâm nhận ban. Giám đốc đến hạn. Kho cần người chịu trách nhiệm bản gốc. Ghế giám đốc mở. Hồ sơ đạt 15 điểm, cần 14.
+Anh Lâm nhận ban. Giám đốc đến hạn. Kho cần người chịu trách nhiệm bản gốc. Ghế giám đốc mở. Hồ sơ đạt 61 điểm, cần 58.
 
 - **Trình hồ sơ công khai.** Hội đồng chọn bạn làm giám đốc. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
-- **Chi 420 triệu xin ưu ái.** Hội đồng chọn bạn làm giám đốc. Bậc lương mới áp dụng từ lượt sau. _Thêm 4 điểm xét. Chi dù trượt._ _-420 triệu, +2 rủi ro, +1 hậu thuẫn_
+- **Chi 420 triệu xin ưu ái.** Hội đồng chọn bạn làm giám đốc. Bậc lương mới áp dụng từ lượt sau. _Tổng 76 điểm. Chi dù trượt._ _-420 triệu, +2 rủi ro, +1 hậu thuẫn_
 - **Ở lại chuẩn bị người thay.** Bạn giao cho học trò một phần quyền ký nháy. Tên bạn lùi xuống dòng thứ hai. _+3 truyền nghề, -3 thành tích, +1 dân tin_
 - **Đứng đầu đoàn liên phòng.** Bạn tiếp nhận cả đơn của đơn vị bạn. Hai buổi tối mỗi tuần dành cho họp. _Ghi nhận chủ trì liên phòng._ _+4 thành tích, -2 gia đình, +4 nghiệp vụ_
 
@@ -557,6 +619,19 @@ Anh Lâm nhận ban. Giám đốc đến hạn. Kho cần người chịu trách
 *49 tuổi khi mở cảnh · 6 tháng · Anh Lâm chủ trì ban.*
 
 **Theo hồ sơ.** Bắt đầu một trong bốn việc dài hạn. Nếu đang từ phó giám đốc trở lên và không ghi đủ đơn ở lượt 30, còn có đề nghị của anh Tuấn.
+
+**Ngoài giờ · Bốn ấm trà, một chiếc chén** _Một ván ở bậc giám đốc._ Bạn nói trà hơi nhạt. Bốn người cùng đứng dậy nhận khuyết điểm. Người thứ năm tranh thủ đẩy sang một tập hồ sơ. Không ai mời bạn uống rượu nữa.
+
+- **Gật đầu cho qua bữa.** Bạn tưởng mình vừa khen món cá. Sáng mai họ sẽ nói là bạn đã đồng ý. _Thêm hậu thuẫn · nợ một lời hứa_
+- **Mời người ít nói nhất phản biện.** Chị Vy đọc phần chi phí bị bỏ khỏi báo cáo. Lần đầu tiên trong tối nay, mọi người ăn trong yên lặng. _−2 sức · +2 phán đoán · −1 hậu thuẫn_
+- **Trả lại hồ sơ, đề nghị nộp ở quầy.** Người vừa khen bạn gần dân xin phép sang bàn khác. Hóa ra bên ấy cũng có một giám đốc. _−2 hậu thuẫn · +1 dân tin_
+
+**Ngoài giờ · Thực đơn hai mặt** _Một ván ở bậc chuyên viên._ Một mặt ghi tên món. Mặt kia là danh sách đơn vị đang chờ nghiệm thu. Chị Vy úp tờ giấy xuống. Một vòng chào phòng.
+
+- **Uống hết vòng chào phòng.** Được khen “hòa đồng”. Sáng hôm sau, bạn vừa đọc vừa lấy tay che ánh đèn. _−1 triệu · −4 sức · −1 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Chị Vy ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Chị Hà sau bữa.** Chị Hà nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−3 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
 
 > **Chị Vân** — Chị về hưu rồi. Chỗ nào cần sửa thì em cứ viết đè lên.
 
@@ -594,6 +669,19 @@ Anh Đức xin phiếu lên giám đốc ở đơn vị khác. Bạn nhớ ngư�
 ### Lượt 43 · Về Bến Sậy
 
 *50 tuổi khi mở cảnh · 6 tháng · Anh Lâm chủ trì ban.*
+
+**Ngoài giờ · Ý kiến rất sâu sắc** _Một ván ở bậc giám đốc._ Bạn vừa hỏi mấy giờ. Thư ký đã ghi vào biên bản “Giám đốc chỉ đạo phải coi trọng thời gian”. Không ai mời bạn uống rượu nữa.
+
+- **Gật đầu cho qua bữa.** Bạn tưởng mình vừa khen món cá. Sáng mai họ sẽ nói là bạn đã đồng ý. _Thêm hậu thuẫn · nợ một lời hứa_
+- **Mời người ít nói nhất phản biện.** Chị Vy đọc phần chi phí bị bỏ khỏi báo cáo. Lần đầu tiên trong tối nay, mọi người ăn trong yên lặng. _−2 sức · +2 phán đoán · −1 hậu thuẫn_
+- **Trả lại hồ sơ, đề nghị nộp ở quầy.** Người vừa khen bạn gần dân xin phép sang bàn khác. Hóa ra bên ấy cũng có một giám đốc. _−2 hậu thuẫn · +1 dân tin_
+
+**Ngoài giờ · Họp mặt Bến Sậy** _Một ván ở bậc chuyên viên._ Chị Phương mang ảnh các hộ đến. Người xếp bàn đề nghị để ảnh bên ngoài, sợ khách ăn mất ngon. Một vòng chào phòng.
+
+- **Uống hết vòng chào phòng.** Được khen “hòa đồng”. Sáng hôm sau, bạn vừa đọc vừa lấy tay che ánh đèn. _−1 triệu · −4 sức · −1 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Chị Phương ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Chị Hà sau bữa.** Chị Hà nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−3 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
 
 > **Chị Oanh** — Chúng tôi nhớ từng buổi phải kéo cửa sạp xuống.
 
@@ -658,6 +746,19 @@ Bạn ký phân quyền. Sở chỉ đào tạo một đầu mối cho tới ng�
 
 *52 tuổi khi mở cảnh · 12 tháng · Anh Lâm chủ trì ban.*
 
+**Ngoài giờ · Một câu nói vui** _Một ván ở bậc giám đốc._ Bạn đùa quán này nên mở thêm chi nhánh. Anh Tuấn nhờ thư ký ghi lại làm chủ trương. Không ai mời bạn uống rượu nữa.
+
+- **Gật đầu cho qua bữa.** Bạn tưởng mình vừa khen món cá. Sáng mai họ sẽ nói là bạn đã đồng ý. _Thêm hậu thuẫn · nợ một lời hứa_
+- **Mời người ít nói nhất phản biện.** Chị Vy đọc phần chi phí bị bỏ khỏi báo cáo. Lần đầu tiên trong tối nay, mọi người ăn trong yên lặng. _−2 sức · +2 phán đoán · −1 hậu thuẫn_
+- **Trả lại hồ sơ, đề nghị nộp ở quầy.** Người vừa khen bạn gần dân xin phép sang bàn khác. Hóa ra bên ấy cũng có một giám đốc. _−2 hậu thuẫn · +1 dân tin_
+
+**Ngoài giờ · Ai đặt chỗ?** _Một ván ở bậc chuyên viên._ Chị Quỳnh hỏi sao buổi tri ân người đi lại có sáu bài phát biểu dành cho người đến. Một vòng chào phòng.
+
+- **Uống hết vòng chào phòng.** Được khen “hòa đồng”. Sáng hôm sau, bạn vừa đọc vừa lấy tay che ánh đèn. _−1 triệu · −4 sức · −1 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Chị Quỳnh ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Chị Hà sau bữa.** Chị Hà nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−3 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
+
 > **Chị Quỳnh** — Tôi cần một câu chuyện có thể kể với người mới ngay ngày mai.
 
 Chị Quỳnh sắp nhận ban. Bài phát biểu của bạn sẽ được in cùng sổ bàn giao. Phần nhận lỗi vẫn còn nguyên.
@@ -678,9 +779,9 @@ Chị Quỳnh nhận ban. Đợt điều chuyển mở ghế mới. Yến đến
 - **Đặt sát bàn mình.** Yến nhìn được từng trang bạn lật. Bạn phải đọc chậm lại. _+2 truyền nghề, -4 sức, +3 nghiệp vụ_
 - **Đặt ở quầy nhìn ra chợ.** Yến thuộc mặt dân rất nhanh. Bạn phải tự xử lý việc tồn. _+3 dân tin, -3 thành tích, +1 truyền nghề_
 
-**Một ván khác · Trưởng phòng.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
+**Một ván khác · Chuyên viên.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 
-**Một ván khác · Trưởng phòng.** **Chi 264 triệu xin ưu ái.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Thêm 4 điểm xét. Chi dù trượt._ _-264 triệu, +2 rủi ro, +1 hậu thuẫn_
+**Một ván khác · Chuyên viên.** **Chi 36 triệu xin ưu ái.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Tổng 79 điểm. Chi dù trượt._ _-36 triệu, +2 rủi ro, +1 hậu thuẫn_
 
 ## Sổ bàn giao
 
@@ -688,6 +789,13 @@ Chị Quỳnh nhận ban. Đợt điều chuyển mở ghế mới. Yến đến
 ### Lượt 49 · Đơn xin học việc
 
 *54 tuổi khi mở cảnh · 6 tháng · Chị Quỳnh chủ trì ban.*
+
+**Ngoài giờ · Chỗ ngồi của Yến** _Một ván ở bậc chuyên viên._ Yến hỏi có được về sớm để học thi. Người ngồi cạnh cười. “Đang thi đấy, em.” Một vòng chào phòng.
+
+- **Uống hết vòng chào phòng.** Được khen “hòa đồng”. Sáng hôm sau, bạn vừa đọc vừa lấy tay che ánh đèn. _−1 triệu · −4 sức · −1 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Yến ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Chủ động lo phần thanh toán.** Chị Quỳnh nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−3 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
 
 > **Yến** — Em muốn biết tại sao có người phải đến tận ba lần.
 
@@ -722,6 +830,13 @@ Phiếu gốc đã được cứu và có thể tra đúng mục. Tư cách đã
 ### Lượt 51 · Hai người cùng đọc được sổ
 
 *55 tuổi khi mở cảnh · 6 tháng · Chị Quỳnh chủ trì ban.*
+
+**Ngoài giờ · Hai tấm danh thiếp** _Một ván ở bậc chuyên viên._ Khang giới thiệu bạn với một người quen. Mười phút sau, cậu giới thiệu lại chính người ấy bằng chức mới. Một vòng chào phòng.
+
+- **Uống hết vòng chào phòng.** Được khen “hòa đồng”. Sáng hôm sau, bạn vừa đọc vừa lấy tay che ánh đèn. _−1 triệu · −4 sức · −1 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Khang ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Yến sau bữa.** Yến nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−3 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
 
 #### Chuyên môn · Hai người cùng đọc được sổ
 
@@ -771,14 +886,27 @@ Ghế ở khối bên cạnh có lịch riêng. Người tiếp quản đang đ�
 - **Giữ nhịp để về đúng giờ.** Bạn rút tên khỏi tổ huy động, có thêm một buổi tối mỗi tuần. _+3 gia đình, +5 sức, -4 thành tích_
 - **Dẫn đoàn kiểm tra chéo.** Bạn nhận trách nhiệm thêm một khối. Yến cùng đi ghi biên bản. _Ghi nhận chủ trì liên phòng._ _-6 sức, +2 truyền nghề, +4 thành tích_
 
-**Một ván khác · Trưởng phòng.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
+**Một ván khác · Chuyên viên.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 
-**Một ván khác · Trưởng phòng.** **Chi 264 triệu xin ưu ái.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Thêm 4 điểm xét. Chi dù trượt._ _-264 triệu, +2 rủi ro, +1 hậu thuẫn_
+**Một ván khác · Chuyên viên.** **Chi 36 triệu xin ưu ái.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Tổng 77 điểm. Chi dù trượt._ _-36 triệu, +2 rủi ro, +1 hậu thuẫn_
 
 <a id="canh-53"></a>
 ### Lượt 53 · Người đã rời phòng
 
 *56 tuổi khi mở cảnh · 6 tháng · Chị Quỳnh chủ trì ban.*
+
+**Ngoài giờ · Người không cần nâng ly** _Một ván ở bậc giám đốc._ Cả bàn nâng cốc chúc bạn giữ gìn sức khỏe. Người rót nước cúi xuống hỏi nhỏ có thể gửi tên một đứa cháu không. Không ai mời bạn uống rượu nữa.
+
+- **Gật đầu cho qua bữa.** Bạn tưởng mình vừa khen món cá. Sáng mai họ sẽ nói là bạn đã đồng ý. _Thêm hậu thuẫn · nợ một lời hứa_
+- **Mời người ít nói nhất phản biện.** Chị Vy đọc phần chi phí bị bỏ khỏi báo cáo. Lần đầu tiên trong tối nay, mọi người ăn trong yên lặng. _−2 sức · +2 phán đoán · −1 hậu thuẫn_
+- **Trả lại hồ sơ, đề nghị nộp ở quầy.** Người vừa khen bạn gần dân xin phép sang bàn khác. Hóa ra bên ấy cũng có một giám đốc. _−2 hậu thuẫn · +1 dân tin_
+
+**Ngoài giờ · Bạn cũ** _Một ván ở bậc tổ trưởng._ Khang mang tấm ảnh những ngày đầu, rồi hỏi nhỏ dạo này ai ký giấy điều động. Bạn phải đi từng bàn thay mặt tổ.
+
+- **Đi hết các bàn của tổ.** Tên bạn vào nhóm liên lạc. Đến sáng, bạn phải hỏi lại tối qua đã nhận việc gì. _−2 triệu · −7 sức · −2 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Khang ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Yến sau bữa.** Yến nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−5 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
 
 > **Minh Khang** — Có việc này em nhớ khác anh chị. Mình đọc lại từ đầu được không?
 
@@ -802,12 +930,19 @@ Yến đã ghim bản đối chiếu 16C lên bảng. Biên bản được niêm
 - **Công khai tiêu chí và bản sửa sai.** Yến đọc cả đoạn bất lợi cho bạn. Người dân nhận một bản đóng dấu. _+4 dân tin, -6 thành tích, -2 hậu thuẫn, -2 rủi ro_ _Bản công khai không thể rút lại._
 - **Niêm phong phụ lục.** Bạn giữ được lời hứa với nhóm. Đoàn phải gọi lại từng người. _+2 hậu thuẫn, +3 rủi ro, -3 dân tin_ _Hết quyền tự mở phụ lục._
 
-**Một ván khác · Phó giám đốc.** **Đính bản tự khai.** Bản khai có tên bạn. Nhận xét cuối kỳ phải ghi cả phần trách nhiệm này. _Giảm rủi ro, không xóa biên bản._ _-4 rủi ro, -2 hậu thuẫn, -6 thành tích_ _Bản tự khai được lưu vĩnh viễn._
+**Một ván khác · Trưởng phòng.** **Đính bản tự khai.** Bản khai có tên bạn. Nhận xét cuối kỳ phải ghi cả phần trách nhiệm này. _Giảm rủi ro, không xóa biên bản._ _-4 rủi ro, -2 hậu thuẫn, -6 thành tích_ _Bản tự khai được lưu vĩnh viễn._
 
 <a id="canh-55"></a>
 ### Lượt 55 · Người nhận sổ
 
 *57 tuổi khi mở cảnh · 12 tháng · Chị Quỳnh chủ trì ban.*
+
+**Ngoài giờ · Bàn giao chỗ ngồi** _Một ván ở bậc tổ trưởng._ Anh Phúc chưa nhận ban. Mọi người đã dạt sang hai bên để anh có thể tự do chọn đúng ghế đầu bàn. Bạn phải đi từng bàn thay mặt tổ.
+
+- **Đi hết các bàn của tổ.** Tên bạn vào nhóm liên lạc. Đến sáng, bạn phải hỏi lại tối qua đã nhận việc gì. _−2 triệu · −7 sức · −2 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Anh Phúc ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Yến sau bữa.** Yến nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−5 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
 
 > **Anh Phúc** — Chỉ còn đủ người giải quyết một việc trước khi bàn giao.
 
@@ -836,9 +971,9 @@ Anh Phúc nhận ban. Đợt bổ nhiệm cuối mở sau kỳ điều chuyển.
 - **Ký cùng đầu mối đã chọn.** Một bản ở Sở, một bản về tổ. Cả hai phải trả lời nếu dân hỏi. _+2 truyền nghề, +1 chứng cứ, -4 sức_
 - **Tự nhận trách nhiệm cuối.** Người mới tránh được một lần giải trình. Bạn phải có mặt đến ngày chót. _+3 dân tin, -5 sức, +1 rủi ro_
 
-**Một ván khác · Phó giám đốc.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm giám đốc. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
+**Một ván khác · Tổ trưởng.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm trưởng phòng. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 
-**Một ván khác · Phó giám đốc.** **Chi 420 triệu xin ưu ái.** Hội đồng chọn bạn làm giám đốc. Bậc lương mới áp dụng từ lượt sau. _Thêm 4 điểm xét. Chi dù trượt._ _-420 triệu, +2 rủi ro, +1 hậu thuẫn_
+**Một ván khác · Tổ trưởng.** **Chi 100 triệu xin ưu ái.** Hội đồng chọn bạn làm trưởng phòng. Bậc lương mới áp dụng từ lượt sau. _Tổng 74 điểm. Chi dù trượt._ _-100 triệu, +2 rủi ro, +1 hậu thuẫn_
 
 ## Một năm cuối
 
@@ -846,6 +981,13 @@ Anh Phúc nhận ban. Đợt bổ nhiệm cuối mở sau kỳ điều chuyển.
 ### Lượt 57 · Nửa năm dạy việc
 
 *59 tuổi khi mở cảnh · 6 tháng · Anh Phúc chủ trì ban.*
+
+**Ngoài giờ · Tiệc tất niên cuối** _Một ván ở bậc tổ trưởng._ Yến tìm mãi không thấy tên bạn trên sơ đồ chỗ ngồi. Bên tổ chức đã dùng danh sách năm sau. Bạn phải đi từng bàn thay mặt tổ.
+
+- **Đi hết các bàn của tổ.** Tên bạn vào nhóm liên lạc. Đến sáng, bạn phải hỏi lại tối qua đã nhận việc gì. _−2 triệu · −7 sức · −2 trần sức · +3 ngoại giao_
+- **Giữ chén trà, nghe chuyện cuối bàn.** Yến ở lại sau bữa. Bạn biết ai thực sự đọc hồ sơ và ai chỉ đến để chụp ảnh. _−2 sức · +1 ngoại giao · +2 phán đoán_
+- **Mời riêng Chị Quỳnh sau bữa.** Chị Quỳnh nhớ ai đã ở lại trả tiền. Trong ảnh tổng kết, bạn khuất sau quầy thu ngân. _−5 triệu · −3 sức · nối lại quan hệ_
+- **Xin phép về đúng giờ.** Bạn về kịp bữa cơm. Sáng mai đồng nghiệp nói “Tối qua mọi người thống nhất rồi, chắc quên báo bạn”. _Không mất tiền hay sức · xa dần người mời_
 
 > **Yến** — Sáng mai nếu anh chị không tới, em có tự mở cửa được không?
 

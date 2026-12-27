@@ -74,13 +74,25 @@ L hoặc M tăng 1 tín nhiệm của người tương ứng. Chặn từng quan
 |---|---|
 | Sau ô lịch thứ hai | N = …　G = …　Lộc = …　Mai = …　Vân = …　Khang = … |
 | Cách phát biểu | 8A / 8B / 8C |
-| Thứ tự xét | 8C rút trước. Sau đó kiểm tra (3B hoặc 3D) cùng 6C. Cuối cùng cần N ≥ 48 và G ≥ 25 |
-| Thành phần điểm | N … + G … + Mai … + Lộc … + Vân … + Khang … + tiền … = … |
-| Điểm đối thủ | 8A lấy 10. Với 8B, có 0 / 1 / 2 chứng cứ thì lấy 10 / 9 / 6 |
+| Thứ tự xét | 8C rút trước. Sau đó kiểm tra (3B hoặc 3D) cùng 6C. Cuối cùng cần S ≥ 20 |
+| Thành phần điểm | Chuyên môn … + ngoại giao … + mở mối … + giữ mối … + phán đoán … + hậu thuẫn … + tiền … − phạt 3D … = … |
+| Điểm đối thủ | 8A lấy 49. Với 8B, có 0 / 1 / 2 chứng cứ thì lấy 49 / 45 / 35 |
 | Phán quyết | Chỉ thắng khi điểm cao hơn. Người giữ chìa khóa là … |
 | Giá phải trả sau xét | 8B trừ 5 S, 2 Khang, 1 Lộc. 8C cộng 4 S, 1 Vân |
 
-Tra [bảng trọng số](cong-danh.md). Chia N cho 20 và G cho 15, lấy phần nguyên và tối đa 3 mỗi phần. Mai âm / 0 / 1 / từ 2 cho −2 / 0 / 2 / 4. Lộc từ 2 cho +1, Vân từ 2 cho +2. Lộc, Vân và Khang từ −2 trở xuống trừ mỗi người 1. Phần còn lại 0. Thêm 4 khi có 7C.
+Tra [bảng trọng số](cong-danh.md). Lưu riêng số liên lạc từ 0 tới 4 của từng người. Mở đầu chưa có liên lạc, ngoại giao 2, phán đoán 1. Trong mỗi ô dưới đây ghi tên người tăng 1 liên lạc rồi đến số ngoại giao và phán đoán cộng thêm. L và M trong lịch tăng 2 liên lạc với người tương ứng và 1 ngoại giao. Giữ trần mỗi phần.
+
+| Lượt | A | B | C | D |
+|---|---|---|---|---|
+| 1 | Vân 0/1 | Lộc 2/0 | Mai 1/1 | — |
+| 2 | Khang 1/0 | Vân 1/2 | — | — |
+| 3 | Mai 1/1 | Lộc 2/0 | Vân 1/1 | Lộc 1/0 |
+| 4 | Lộc 2/0 | Mai 1/2 | Vân 0/1 | — |
+| 5 | 0/1 | Khang 2/0 | Vân 1/1 | — |
+| 6 | Mai 0/1 | Vân 1/1 | Khang 1/0 | Mai 1/1 |
+| 7 | Lộc 2/0 | Mai 2/1 | — | Vân 0/2 |
+
+Sau lịch ở 2, 5, 7, tính [bữa ngoài giờ](su-nghiep.md#ban-nhau). Người mời lần lượt là anh Lộc, Khang, chị Mai. Về nhà trừ 1 liên lạc với người mời. Uống cộng 2 với người mời và 2 với anh Lộc, riêng lượt 2 người thứ hai là Khang. Trà cộng 1 với người mời. Thanh toán cộng 1 với người mời và 3 với mối ít liên lạc nhất ngoài anh Lộc và người mời. Nếu hòa chọn người quen trước, không có ai thì cộng cho anh Lộc. Ghi chi phí lũy kế và trần sức còn lại.
 
 ## Chốt ván hoặc tạm dừng
 

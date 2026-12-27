@@ -2,10 +2,11 @@
 // Timeline, ledger and staffing rules for the first public service chapter.
 // Months are elapsed months. The initial post is held until the effective date.
 const Service = (() => {
+  const office=typeof module==='undefined'?Office:require('./office.js');
   const months = [6,6,6,6,6,6,12,12];
   const elapsed = n => months.slice(0,n).reduce((a,b)=>a+b,0);
   const term = 60;
-  const initial = () => ({t:30,reserve:12,s:72,n:40,g:10,l:0,m:0,v:0,k:0,d:0});
+  const initial = () => ({net:office.initial(),t:30,reserve:12,s:72,n:40,g:10,l:0,m:0,v:0,k:0,d:0});
   function budget(x,cost){
     const cash=x.t-x.reserve, remaining=x.t-cost;
     return {cash,fromReserve:Math.min(x.reserve,Math.max(0,cost-cash)),
@@ -45,7 +46,7 @@ const Service = (() => {
       const v=y[k]+d;
       if(k==='t' && v<0)throw new Error('Không đủ tiền');
       if(k==='t')y.reserve=Math.min(y.reserve,v);
-      y[k]='sng'.includes(k)?Math.max(0,Math.min(100,v)):
+      y[k]='sng'.includes(k)?Math.max(0,Math.min(k==='s'?100-(x.net?.wear||0):100,v)):
         'lmvk'.includes(k)?Math.max(-3,Math.min(3,v)):v;
     }
     return y;
@@ -94,27 +95,34 @@ const Service = (() => {
       return add(x,activities(x)[k]);
     },sheet);
   }
-  function review(pre,history,choice){
+  function evening(history,keys,night,legacy=false){
+    const turn=history.length+1;
+    const base=office.open(plan(opening(history).sheet,turn,keys),turn,keys);
+    const invite=legacy?null:office.event(turn,0,base.net);
+    return {...office.attend(base,invite,night,add),invite,base};
+  }
+  function review(pre,history,choice,legacy){
     const proof=Number(history[1].choice===1)+Number(history[4].choice===0);
     const blocked=[1,3].includes(history[2].choice) && history[5].choice===2;
-    const parts=[Math.min(3,Math.floor(pre.n/20)),Math.min(3,Math.floor(pre.g/15)),
-      pre.m<0?-2:Math.min(4,2*pre.m),Number(pre.l>=2)-Number(pre.l<=-2),
-      2*Number(pre.v>=2)-Number(pre.v<=-2),-Number(pre.k<=-2),history[6].choice===2?4:0];
-    const score=parts.reduce((a,b)=>a+b,0), rival=choice===1?[10,9,6][proof]:10;
-    const result=choice===2?'withdraw':blocked?'blocked':pre.n<48||pre.g<25?'short':
+    const paid=history[6].choice===2;
+    const backing=2+2*pre.m+Number(pre.l>=2)+Number(pre.v>=2)-Number(pre.k<=-2);
+    const ballot=office.score(pre,{backing,proof,paid,penalty:history[2].choice===3?8:0});
+    const score=legacy?office.legacyScore(pre,proof,paid):ballot.score;
+    const rival=legacy?(choice===1?[10,9,6][proof]:10):(choice===1?[49,45,35][proof]:49);
+    const result=choice===2?'withdraw':blocked?'blocked':(legacy?pre.n<48||pre.g<25:pre.s<20)?'short':
       score>rival?'won':score===rival?'tie':'lost';
-    return {result,score,rival,proof,blocked};
+    return {result,score,rival,proof,blocked,ballot:legacy?null:ballot};
   }
-  function settle(history,keys,choice){
+  function settle(history,keys,choice,night,legacy=false){
     const turn=history.length+1;
     if(!changes[turn-1]?.[choice])throw new Error('Lựa chọn không hợp lệ');
-    const {sheet}=opening(history), before=plan(sheet,turn,keys);
+    const {sheet}=opening(history),{sheet:before,receipt}=evening(history,keys,night,legacy);
     const delta={...changes[turn-1][choice]};
     if(turn===7 && choice===1 && history[3].choice===0)delta.l=-2;
-    const verdict=turn===8?review(before,history,choice):null;
+    const verdict=turn===8?review(before,history,choice,legacy):null;
     // Pay only after checking that the expense can be paid immediately.
-    const after=add(add(before,delta),{t:months[turn-1]*savings(0)/12});
-    return {turn,keys:[...keys],choice,before,after,verdict,draw:sheet.reserve-after.reserve};
+    const after=office.first(add(add(before,delta),{t:months[turn-1]*savings(0)/12}),turn,choice);
+    return {turn,keys:[...keys],choice,before,after,verdict,receipt,legacy,draw:sheet.reserve-after.reserve};
   }
 
   // An internal promotion opens up the former position. Outside hires end the chain.
@@ -149,6 +157,6 @@ const Service = (() => {
       {name:verdict?.result==='won'?'Bạn':'Minh Khang',from:0}]);
     return {log,leaders:leaders.map(d=>({...d,due:deadline(d.rank,d.start)}))};
   }
-  return {months,elapsed,initial,publicStats,opening,canPick,plan,settle,ranks,staffing,deadline,cascade,budget,pay,add,living,exposure,priority,promotion,savings,investment};
+  return {office,evening,months,elapsed,initial,publicStats,opening,canPick,plan,settle,ranks,staffing,deadline,cascade,budget,pay,add,living,exposure,priority,promotion,savings,investment};
 })();
 if(typeof module!=='undefined')module.exports=Service;

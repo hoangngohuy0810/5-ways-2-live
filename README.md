@@ -1,6 +1,6 @@
 # 5 Ways 2 Live
 
-**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.4 · Tiếng Việt**
+**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.5 · Tiếng Việt**
 
 > “Anh kê thêm cái bàn nhé. Cháu anh Thạch về phòng mình từ hôm nay.”
 >
@@ -16,10 +16,12 @@
 
 Tải repo và mở `ui-kit/index.html`. Chọn **Bắt đầu → Làm nhà nước** để đi từ chuyên viên 24 tuổi đến ngày nghỉ hưu 60 tuổi. Có thể chọn hai ưu tiên trước lượt đầu. Tại tổng kết lượt 8, chọn **Chơi tiếp · Lượt 9**. Đến lượt 13, bạn phải chọn công việc sẽ gắn với tên mình.
 
-- [Đường rẽ và cái giá để đổi hướng](docs/government/su-nghiep.md#nga-re) giải thích bốn hướng chuyên môn, điều hành, bảo trợ và địa bàn. Đổi muộn hơn tốn thêm tiền, sức, thành tích và một kỳ xét. Sau lượt 36 không thể đổi. Có thể khóa sớm bằng chữ ký ở lượt 21 hay 30.
+- **Cài đặt → Âm thanh văn phòng** cho phép tắt tiếng hoặc đổi âm lượng. Chọn đáp án gõ một phím, xếp xong lịch nghe một nhịp gõ ngắn, mở sổ có tiếng giấy. Game chạy cả khi không có mạng.
+- [Chuyện ngoài giờ](docs/government/su-nghiep.md#ban-nhau) bắt đầu ở lượt 2. Ai còn nghe máy khi bạn cần người ký? [Phiếu xét chức](docs/government/cong-danh.md) dành 30 điểm cho chuyên môn và 70 điểm cho ngoại giao, quan hệ, phán đoán, hậu thuẫn và tiền.
+- [Đường rẽ và cái giá để đổi hướng](docs/government/su-nghiep.md#nga-re) giải thích bốn hướng chuyên môn, điều hành, bảo trợ và địa bàn. Quay đầu phải trả nhiệm vụ, lùi một bậc nếu đã lên chức và chờ người chủ trì mới. Sau lượt 36 không thể đổi. Có thể khóa sớm bằng chữ ký ở lượt 21 hay 30.
 - [Đọc kịch bản lượt 9–58](docs/government/kich-ban.md) gồm lời thoại, lựa chọn, hậu quả và 12 kết chính. Quyết định hôm nay có thể thay đổi quyền lên tiếng trong cuộc họp nhiều năm sau.
 - [Sau cánh cửa](docs/government/cong-danh.md#sau-canh-cua) là chế độ thử nhanh từng chức vụ, mở bằng **Thử chức vụ** hoặc **Thử bản rút gọn**. Bốn nghề ngoài nhà nước vẫn có cảnh mở đầu riêng.
-- [Hướng dẫn UI kit](ui-kit/README.md) có cách mở và xuất bản ngoại tuyến cùng 89 hình.
+- [Hướng dẫn UI kit](ui-kit/README.md) có cách mở và xuất bản ngoại tuyến cùng 93 hình và 7 mẫu âm thanh.
 
 ## Thử một ván trên giấy
 

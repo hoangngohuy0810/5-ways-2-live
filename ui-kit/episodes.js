@@ -18,7 +18,7 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
       'Việc kiêm nhiệm sẽ theo bạn qua những lần đổi chức. Được xin đổi ở lượt 20, 28 và 36.'],
       lines:['Bạn nhận chìa khoá kho và việc trả lời từng đơn sai địa chỉ.','Bạn đứng tên lịch liên phòng. Từ giờ, một ca thiếu người cũng thành việc của bạn.','Bạn nhận danh sách khách của phòng trên. Tối ấy đã có hai cuộc gọi nhờ.','Bạn chọn bàn tiếp dân gần chợ. Chị gái cất chìa khóa sạp dự phòng vào túi bạn.']},
     20:{intro:['Một túi đồ đã xếp','hospital','sister','Mẹ cứ hỏi chuyến công tác này con đi mấy năm.',
-      'Tỉnh lập đoàn xử lý hồ sơ tồn. Lịch đoàn mới cho phép bạn trả nhiệm vụ cũ. Ai rút phải hoàn kinh phí, chịu đánh giá lại và nhường đợt xét sau.'],
+      'Tỉnh lập đoàn xử lý hồ sơ tồn. Lịch đoàn mới cho phép bạn trả nhiệm vụ cũ. Ai rút phải hoàn kinh phí và đợi ban mới xét lại. Tờ đơn chỉ có ô ký tên của bạn. Danh sách người phải giải trình nằm ở mặt sau.'],
       lines:['Bạn về tổ đối chiếu. Người đi thay mang theo cả suất phát biểu.','Bạn dẫn đoàn. Chị gái treo biển nghỉ bán những hôm mẹ đi khám.','Bạn ngồi xe của đoàn khách. Một người nhờ bạn nhớ con trai họ.','Bạn nhận tuyến phường gần nhà. Báo cáo cuối chuyến không còn tên bạn.']},
     28:{intro:['Cuộc gọi từ bệnh viện','hospital','sister','Mẹ lại bảo đừng phiền con. Chị thì hết ngày nghỉ rồi.',
       (helped?'Người bạn đã dạy ở lượt 21 nhận ca thay. ':'Không ai biết cách mở sổ thay bạn. ')+

@@ -30,7 +30,8 @@ const longGame=(()=>{
     return {name,age:fmt(now),role:retired?'Đã nghỉ hưu':role,
       length:fmt(years+(retired?60-age:year-start))};
   }
-  const pack=rows=>rows.map(r=>[r.keys.join(''),r.choice]);
+  const pack=rows=>rows.map(r=>[r.keys.join(''),r.choice,r.receipt?.id??null]);
+  let night=null,archiveThrough=0;
   let x=null,first=[],goals=[...defaults],choosing=[],keys=['R','X'],draft=[],index=null,feedback=false;
   let volatile=null,local=true;
   function stored(){
@@ -47,13 +48,13 @@ const longGame=(()=>{
     catch{local=false}
   }
   function saveFirst(rows){
-    write({goals,first:pack(rows),moves:[],long:false});
+    write({version:5,archiveThrough:state.archiveThrough||0,goals,first:pack(rows),moves:[],long:false});
   }
   function save(){
-    write({goals,first:pack(first),moves:x.log.map(r=>[r.keys.join(''),r.id]),long:true});
+    write({version:5,archiveThrough,goals,first:pack(first),moves:x.log.map(r=>[r.keys.join(''),r.id,r.receipt?.id??null]),long:true});
   }
   function startOver(){
-    goals=[...defaults];x=null;first=[];choosePath(0);
+    goals=[...defaults];archiveThrough=0;x=null;first=[];choosePath(0);
   }
   function begin(){
     if(!stored())return startOver();
@@ -67,7 +68,7 @@ const longGame=(()=>{
     const h=$('.life-title');h?.focus({preventScroll:true});
   }
   function enter(h,game){
-    first=h;x=game;
+    first=h;x=game;night=null;
     state.log=[];index=null;feedback=false;keys=['R','X'];save();show();
   }
   function resume(){
@@ -76,17 +77,20 @@ const longGame=(()=>{
     try{
       if(!Array.isArray(data.goals)||data.goals.length!==2||data.goals.some(n=>!Number.isInteger(n)||!Saga.priorities[n]))throw new Error();
       goals=data.goals;
+      const count=data.first.length+data.moves.length;
+      archiveThrough=data.version===5?data.archiveThrough:count;
+      if(!Number.isInteger(archiveThrough)||archiveThrough<0||archiveThrough>count)throw new Error();
       if(data.long){
-        const result=Saga.replay(data.first,goals,data.moves);
+        const result=Saga.replay(data.first,goals,data.moves,archiveThrough);
         return enter(result.history,result.x);
       }
       const h=[];
-      for(const [pair,i] of data.first){
+      for(const [pair,i,extra] of data.first){
         if(!Number.isInteger(i))throw new Error();
-        h.push(Service.settle(h,[...pair],i));
+        h.push(Service.settle(h,[...pair],i,extra,h.length<archiveThrough));
       }
       resetRun();
-      const last=h.pop();state.log=h;state.slots=last.keys;state.choice=last.choice;
+      const last=h.pop();state.night=last.receipt?.id;state.archiveThrough=archiveThrough;state.log=h;state.slots=last.keys;state.choice=last.choice;
       toPage('outcome');
     }catch{notify('Không đọc được bản lưu. Bạn có thể bắt đầu ván mới.')}
   }
@@ -124,6 +128,7 @@ const longGame=(()=>{
       <strong>${pathName()}</strong>
       <span>${x.locked?'Khóa từ lượt '+x.locked:x.path?'Lần đổi tiếp · lượt '+[20,28,36].find(n=>n>=x.turn):'Chọn ở lượt 13'}</span>
       ${m?`<small>${project()}</small>`:''}
+      <small>Sức tối đa ${100-x.sheet.net.wear} · ${Object.keys(x.sheet.net.ties).length} mối còn liên lạc</small>
       <small>Rủi ro ${x.risk} · Hậu thuẫn ${x.ally} · Dân tin ${x.trust} · Gia đình ${x.family}</small>
       </div>`;
   }
@@ -143,15 +148,19 @@ const longGame=(()=>{
     const special=[13,20,28,36].includes(t)&&!x.locked;
     const m=Saga.mission(x);
     return `<h1 tabindex="-1" class="life-title">${q.title}</h1><p class="blurb">${q.story}</p>
-      ${special?`<p class="dispatch">${t===13?'Chọn hướng đầu tiên miễn phí.':t===36?'Chốt lần cuối. Mọi hướng đều sẽ khóa.':'Giữ hướng không tốn phí. Đổi hướng mất tiền, sức, thành tích và một kỳ xét.'}</p>`:''}
+      ${special?`<p class="dispatch">${t===13?'Chọn hướng đầu tiên miễn phí.':t===36?'Chốt lần cuối. Mọi hướng đều sẽ khóa.':'Giữ hướng không tốn phí. Đổi hướng phải chờ người chủ trì mới, dù đủ điểm và có tiền.'}</p>`:''}
+      ${Table.pivot(q.pivot)}
       ${m?.option?`<p class="dispatch">${m.title} · Bước ${m.done+1}/4. Chỉ “${m.option.label}” giữ được nhánh này.</p>`:''}
       ${audit?`<p class="dispatch">Kiểm tra sau lựa chọn · từ 6 rủi ro sẽ bị thu hồi tiền còn giữ và đình xét.</p>`:''}
       <button class="balance" data-act="life-calendar">${art('calendar')}<span><b>${keys.map(k=>Saga.activities[k]).join(' → ')}</b><br>Đổi lịch · ${fmt(Saga.duration(t)/12)} năm</span>${art('next')}</button>
+      ${Table.badge(q,'life-dinner')+Table.ballot(q.review)}
       ${options(q)}
       <div class="card-actions"><button class="btn jade" data-act="life-commit" ${index===null?'disabled':''}>${t===58?'Chốt và nghỉ hưu':'Xác nhận'}${art('next')}</button></div>`;
   }
   function result(row){
     return `<h1 tabindex="-1" class="life-title">${row.label}</h1>${row.notes.map(n=>`<p class="blurb">${n}</p>`).join('')}
+      ${row.receipt?`<p class="dispatch"><b>${row.receipt.title} ·</b> ${row.receipt.result}</p>`:''}
+      ${Table.ballot(row.ballot)}
       <div class="life-ticket"><b>${fx(row.effects)||'Không đổi chỉ số'}</b>
       <p>Lương ${row.wage} · Sinh hoạt ${Service.living*Saga.duration(row.t)/12} · Ngoài luồng +${row.take} · Nộp lại ${row.returned} triệu</p>
       <p>Số dư ${fmt(x.sheet.t)} triệu · ${yearsOld(x.time)}</p></div>
@@ -165,9 +174,12 @@ const longGame=(()=>{
       <small>${x.discipline} lần bị kết luận sai phạm · Còn phải nộp ${x.due} triệu</small></div></div>
       <section class="story paper"><span class="stamp">Nghỉ hưu · 60 tuổi</span>
       <h1 class="life-title" tabindex="-1">${e.title}</h1>
-      <p class="blurb">${e.story}</p><p class="blurb">${e.desk}</p>
+      <p class="blurb">${e.story}</p><p class="blurb">${e.desk}</p><p class="blurb">${e.souvenir}</p>
       <p class="dispatch">${x.log.at(-1).notes.join(' ')}</p>
       ${e.post?`<p class="blurb"><b>${project()}</b><br>${e.post}</p>`:''}
+      <details class="life-goal"><summary>Những bữa cơm còn nhớ</summary>
+      <p>${x.sheet.net.rounds} bữa nâng ly, ${x.sheet.net.spent} triệu tiếp khách. Sức tối đa còn ${100-x.sheet.net.wear}. ${x.sheet.net.flattery?'Đến lúc không phải uống nữa, đã có '+x.sheet.net.flattery+' bữa người khác tìm cách lấy lòng bạn.':''}</p>
+      ${Table.network(x.sheet,x)}</details>
       <div class="pick">Hai ưu tiên đầu đời</div>
       ${e.goals.map(g=>`<details class="life-goal"><summary>${g.label}</summary><p>${g.text}</p><p>Lượt ${g.memory.t} · ${g.memory.label}. ${g.memory.notes[0]}</p></details>`).join('')}
       <div class="popup-actions">${btn('Nhật ký','life-log','gold','book')+btn('Trang chủ','home','jade')}</div></section></div>`;
@@ -176,7 +188,7 @@ const longGame=(()=>{
     const finished=x.turn===59&&!feedback;
     const t=phase(),part=Saga.chapter(t);
     const row=feedback&&x.log.at(-1);
-    const q=feedback||finished?null:Saga.prepare(x,keys);
+    const q=feedback||finished?null:Saga.prepare(x,keys,night);
     const content=finished?finalView():`<div class="board">
       <div class="life-side">${feedback?picture(row.t===58?'sunset':row.after>row.rank?'promotion':row.t%8===0?'handover':'keys',null):
         picture(q.image,q.who,q.quote,x.time/12)}${strip()}</div>
@@ -195,21 +207,24 @@ const longGame=(()=>{
   }
 
   function journal(){
-    const recent=x.log.map(row=>`<div class="power-note"><b>${row.t}. ${row.title} · ${row.label}</b><p>${row.notes.join(' ')}</p>
+    const extra=r=>r.receipt?`<p><b>${r.receipt.title} · ${r.receipt.label}</b> · ${r.receipt.result}</p>`:'';
+    const recent=x.log.map(row=>`<div class="power-note"><b>${row.t}. ${row.title} · ${row.label}</b><p>${row.notes.join(' ')}</p>${extra(row)}${Table.ballot(row.ballot)}
       <small>${row.keys.map(k=>Saga.activities[k]).join(' → ')} · ${fx(row.effects)} · Còn ${fmt(row.balance)} triệu</small></div>`);
     const old=first.map(r=>`<div class="power-note"><b>${r.turn}${stepCode(r.choice)}. ${chapter[r.turn-1].title}</b>
-      <p>${chapter[r.turn-1].options[r.choice][0]}</p><small>${r.after.t} triệu</small></div>`);
+      <p>${chapter[r.turn-1].options[r.choice][0]}</p>${extra(r)}<small>${r.after.t} triệu</small></div>`);
     showDialog('Sổ tay · '+(first.length+recent.length)+'/58',`<div class="report"><p>${goalLabel()}</p>
       ${[...old,...recent].reverse().join('')}</div>`,'wide');
   }
   function funds(){
-    const entries=[['Vốn ban đầu',30],['Lương',x.wage],['Sinh hoạt và chi cá nhân',-x.expenses],
+    const pivots=x.breaks.reduce((n,b)=>n+b.cash,0);
+    const hosting=x.sheet.net.spent;
+    const entries=[['Vốn ban đầu',30],['Lương',x.wage],['Sinh hoạt và chi khác',-x.expenses+pivots+hosting],['Tiếp khách và gặp riêng',-hosting],['Trả nhiệm vụ',-pivots],
       ['Tiền ngoài luồng',x.received],['Chi xin ưu ái',-x.spent],['Đã nộp lại',-x.returned],['Số dư',x.sheet.t]];
     showDialog('Sổ tiền',`<div class="report"><p>Đơn vị triệu đồng · ${fmt(x.time/12)} năm</p>
       <div class="money-log">${entries.map(([k,n])=>`<div>${k}<b>${fmt(n)}</b></div>`).join('')}</div>
       <p>Dự phòng trong số dư ${x.sheet.reserve} triệu · Còn phải nộp ${x.due} triệu.</p>
       <p>${x.turn===59?'Đã chốt kỳ lương cuối.':'Lương '+Service.pay[x.rank]+' triệu/năm · Sinh hoạt 96 triệu/năm.'}</p>
-      <p>Đổi hướng được tính vào chi cá nhân. Tiền từng chi xin ưu ái không được trả lại.</p></div>`);
+      <p>Tiền từng chi xin ưu ái không được trả lại.</p></div>`);
   }
   function pathBook(){
     const next=[20,28,36].filter(t=>x.turn<=t);
@@ -219,13 +234,15 @@ const longGame=(()=>{
       <p>${fmt(x.time/12)} năm công tác · ${fmt((x.time-x.rankSince)/12)} năm giữ chức · ${x.rotations} lần điều chuyển ngang.</p>
       <p>${x.turn===59?'Đã nghỉ hưu':Saga.chair(t)+' chủ trì ban'+(x.executiveDue?' · Còn '+fmt((x.executiveDue-x.time)/12)+' năm đến hạn điều chuyển':'')}</p>
       <b>${pathName()} · Đã đổi ${x.changes} lần</b>
-      <p>${x.locked?'Hướng đã khóa từ lượt '+x.locked+'.':(x.path?'':'Chọn hướng ở lượt 13. ')+next.map(n=>'Lượt '+n+' · '+({20:12,28:36,36:72}[n]+12*x.changes)+' triệu').join(' / ')}</p>
+      <p>${x.locked?'Hướng đã khóa từ lượt '+x.locked+'.':(x.path?'':'Chọn hướng ở lượt 13. ')+next.map(n=>'Lượt '+n+' · '+Office.pivot({...x,turn:n}).cash+' triệu').join(' / ')}</p>
+      <p>Giá ước tính theo chức và số lần đổi hiện tại. Trả một bậc nếu đang giữ chức.</p>
+      ${Table.network(x.sheet,x)}
       <p>${project()}</p>
       <p>${[38,46,54].map(n=>x.log.find(r=>r.t===n)).filter(Boolean).map(r=>'Lượt '+r.t+' · '+r.label).join(' / ')}</p>
       <div class="plan">${['ally','risk','proof','trust','family','pupil','chair'].map(k=>`<span>${Saga.labels[k]} · ${x[k]}</span>`).join('')}</div>
       <p>${x.cross?'Đã':'Chưa'} chủ trì liên phòng. Lên phó giám đốc cần kinh nghiệm này. Lên giám đốc cần 2 điểm truyền nghề.</p>
       <p>Đình xét khi dưới 20 sức, còn nợ thu hồi hoặc từ 6 rủi ro. Đoàn kiểm tra ở lượt 14, 22, 31, 39, 45, 54 và 58.</p>
-      <p>Cần 48/25 nghiệp vụ và thành tích để lên tổ trưởng, 70/45 lên trưởng phòng, 80/55 lên phó giám đốc, 90/65 lên giám đốc.</p>
+      <p>Chuyên môn 30 điểm. Ngoại giao, mở và giữ mối, phán đoán, hậu thuẫn và tiền 70 điểm. Cùng sếp chỉ ký một lần cho mỗi ghế.</p>
       ${btn('Sổ tiền','life-funds','gold')}</div>`,'wide');
   }
   function calendar(){
@@ -234,7 +251,7 @@ const longGame=(()=>{
     const available=Object.keys(Saga.activities);
     const valid=possible(draft);
     const hints={R:'+9 sức',H:'−3 triệu · −3 sức · +4 nghiệp vụ',X:'−5 sức · +4 hoặc 5 thành tích',
-      D:'−2 triệu · +4 sức · +1 gia đình',B:'−3 sức · +1 tín nhiệm ban',V:'−4 sức · +1 nghiệp vụ · +1 dân tin'};
+      D:'−2 triệu · +4 sức · +1 gia đình',B:'−3 sức · +1 tín nhiệm ban · giữ mối với sếp',V:'−4 sức · +1 nghiệp vụ · +1 dân tin · giữ mối ở cơ sở'};
     showDialog('Xếp lịch · '+x.turn,`<p>Chạm để bỏ rồi chọn lại. ${locked?'Ô đầu bắt buộc nghỉ. ':''}Theo ban trùng lịch đi cơ sở. ${x.turn%8===0?'Ban đang bàn giao.':''}</p>
       <div class="slot-grid">${available.map(k=>{
         const pos=draft.indexOf(k),pair=[...draft,k];
@@ -246,18 +263,23 @@ const longGame=(()=>{
   }
   function commit(confirmed){
     if(feedback||x.turn>58||index===null)return;
-    const o=Saga.prepare(x,keys).options[index];
+    const o=Saga.prepare(x,keys,night).options[index];
     if(!o||o.disabled)return;
     const m=Saga.mission(x);
     const lose=m?.option&&o.id!=='project';
     if(!confirmed&&(o.change||o.lock||o.seal||o.spend||lose||x.turn===58)){
       return showDialog(x.turn===58?'Chốt ngày cuối?':'Xác nhận cam kết',`<div class="report"><b>${o.label}</b>
+        ${Table.pivot(o.pivot)}
         <p>${o.note||''} ${fx(o.effects)}</p><p class="danger">${warning(o)} ${o.change?'Không thể hoàn tác giao dịch này.':''}
         ${lose?'Khép nhánh “'+m.title+'” vĩnh viễn.':''}
         ${x.turn===58?'Chốt đủ 36 năm. Không thể sửa lại quyết định.':''}</p>
         ${btn('Cân nhắc lại','close')+btn('Chốt quyết định','life-seal','red')}</div>`);
     }
-    x=Saga.choose(x,o.id,keys);save();feedback=x.turn!==59;index=null;show();
+    x=Saga.choose(x,o.id,keys,night);save();feedback=x.turn!==59;index=null;show();
+  }
+  function dinner(){
+    if(x.turn>58||feedback)return;
+    Table.open(Saga.evening(x,keys,night),id=>{night=id;index=null;show()});
   }
   function pause(){
     showDialog('Tạm dừng',`<div class="pause-menu">${btn('Tiếp tục','close','jade')+btn('Hồ sơ','life-path')+btn('Cài đặt','settings','gold')+
@@ -272,6 +294,7 @@ const longGame=(()=>{
       case 'goal':choosing=choosing.includes(+arg)?choosing.filter(k=>k!==+arg):[...choosing.slice(-1),+arg];return goalBox();
       case 'goalsave':goals=[...choosing];closeDialog();return draw();
       case 'start':{
+        archiveThrough=state.archiveThrough||0;
         const h=[...state.log,record()];
         return enter(h,Saga.start(h,goals));
       }
@@ -281,10 +304,11 @@ const longGame=(()=>{
         $('[data-act="life-commit"]',preview).disabled=false;break;
       case 'commit':return commit(false);
       case 'seal':return commit(true);
-      case 'next':feedback=false;keys=['R','X'];index=null;show();break;
+      case 'next':feedback=false;keys=['R','X'];index=null;night=null;show();return dinner();
+      case 'dinner':return dinner();
       case 'calendar':draft=[...keys];return calendar();
       case 'slot':draft=draft.includes(arg)?draft.filter(k=>k!==arg):[...draft,arg];return calendar();
-      case 'apply':keys=[...draft];index=null;show();break;
+      case 'apply':keys=[...draft];index=null;night=null;show();return dinner();
       case 'pause':return pause();
       case 'log':return journal();
       case 'path':return pathBook();

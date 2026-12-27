@@ -58,7 +58,7 @@ assert.throws(()=>Service.plan({...Service.initial(),s:29},1,['H','X']));
 assert.equal(Service.plan({...Service.initial(),n:52},1,['H','X']).g,15);
 assert.equal(Service.plan({...Service.initial(),n:52},1,['X','H']).g,14);
 const samples=[
-  ['HX HX HX RX HX HX RX RX','AAACCBDA','tie', [75,33,69,51]],
+  ['HX HX HX RX HX HX RX RX','AAACCBDA','lost', [75,33,69,51]],
   ['LX HX MX LR MX RM MX RX','AABABBAA','won', [87,32,51,41]],
   ['HX XR HR XR HX XR MX XR','BABABDCA','won', [45,57,55,50]],
   ['DR DR HR DX DX DX DH DR','CCACCBDC','withdraw',[70,100,52,27]],
@@ -86,7 +86,7 @@ const spending=Service.settle(reserve,['R','X'],2);
 assert.equal(spending.draw,12);
 assert.equal(spending.after.reserve,0);
 assert.equal(spending.after.t,12);
-for(const [count,expected] of [[1,[1049,3707,596,3720,1296,5184]],[2,[1682,6463,927,0,1296,5184]]]){
+for(const [count,expected] of [[1,[2672,6078,322,0,1296,5184]],[2,[2772,5940,360,0,1296,5184]]]){
   const totals={won:0,lost:0,tie:0,short:0,blocked:0,withdraw:0};
   function walk(log){
     if(log.length===8){totals[log[7].verdict.result]++;return}
@@ -188,6 +188,8 @@ assert.equal(fairCareer.spent+fairCareer.received,0);
 console.log('OK · '+ids.size+' assets · 5 careers · 40 checkpoints · 31,104 chapter sequences · '+endings+' term paths · full clean career');
 
 require('./verify-saga.cjs');
+require('./verify-office.cjs');
+require('./verify-sfx.cjs');
 const script='../docs/government/kich-ban.md';
 if(fs.existsSync(path.join(__dirname,script))){
   assert.equal(read(script),require('./script.cjs')(),'Chạy node ui-kit/script.cjs để đồng bộ bản đọc');

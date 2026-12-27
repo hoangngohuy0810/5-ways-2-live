@@ -97,7 +97,7 @@ const chapter = [
       ['Nhận 3 triệu của chị Oanh','Số 41 mất lượt, sổ còn ngày hẹn','Chị Oanh kịp chuyến xe. Người số 41 xin bản sao phiếu hẹn trước khi về. Chị Vân nhìn thấy bạn cất tiền.','oanh']]},
   {
     title:'Quyết định đã ký',people:['loc','khang','van','mai'],
-    intro:'Cuối năm thứ hai, phòng họp xét người phụ trách Tổ Nhập liệu. Bảng tiêu chuẩn ghi 48 năng lực và 25 thành tích.',
+    intro:'Cuối năm thứ hai, phòng họp xét người phụ trách Tổ Nhập liệu. Hồ sơ đề cử còn trống. Tấm biển tên Khang đã in xong.',
     job:'Đối chiếu kết quả của bạn với danh sách đề cử và chọn nhóm làm việc cho kỳ sau.',
     speaker:'van',quote:'Hôm nay họp chọn cách triển khai, em ạ. Quyết định có chữ ký từ thứ Sáu rồi.',
     scene:'Khang mới 24 tuổi, năng lực 32, thành tích 18. Anh Lộc đọc quyết định giao tổ cho Khang. Cậu sẽ nhận 132 triệu/năm, bạn vẫn nhận 108 triệu.',
@@ -144,7 +144,7 @@ const chapter = [
   {
     title:'Ai giữ chìa khóa?',people:['mai','loc','khang','van'],
     intro:'Chị Mai đã nhận sổ bàn giao. Cuối năm thứ năm, giám đốc đến hạn điều chuyển. Nếu Sở bổ nhiệm người trong đơn vị, các ghế dưới sẽ lần lượt mở ra.',
-    job:'Hoàn tất hồ sơ dự xét. Tiêu chuẩn thông thường là 48 năng lực, 25 thành tích và không bị dừng xét.',
+    job:'Hoàn tất hồ sơ dự xét. Cần 20 sức và không bị đình xét. Chuyên môn chiếm tối đa 30 điểm, các yếu tố khác 70 điểm.',
     speaker:'mai',quote:'Hôm nay có một chùm chìa khóa, hai người có tên. Mời anh chị bổ sung cho hồ sơ của mình.',
     scene:'Chị Thu lên giám đốc, anh Lộc lên phó giám đốc, chị Hạnh lên trưởng phòng. Còn ghế tổ trưởng. Bạn và Khang cùng làm 5 năm. Cậu đã có 3 năm quản lý.',
     question:'Bạn sẽ phát biểu thế nào?',
@@ -158,6 +158,6 @@ const endings={
   lost:['Phối hợp thực hiện','Sau một cuộc điện thoại, người ký gạch dưới tên Khang. Bạn được nhờ soạn kế hoạch cho người vừa nhận tổ.'],
   tie:['Ngang điểm','Hội đồng chọn người từng quản lý. Bạn nhớ buổi họp mà chẳng ai được hỏi có muốn giao tổ cho Khang hay không.'],
   blocked:['Ghế chờ ngoài hành lang','Hồ sơ của bạn bị tạm dừng vì giấy hẹn số 41 và hộ bị bỏ sót. Khang nhận chìa khóa.'],
-  short:['Chưa đủ tiêu chuẩn','Chị Vân nhìn chồng hồ sơ bạn đã sửa rồi gấp tờ đánh giá. Khang được đặc cách, còn bạn thiếu chỉ số dự xét.'],
+  short:['Chưa đủ tiêu chuẩn','Chị Vân đỡ bạn ngồi xuống. Những bữa thay mặt cả phòng đi tiếp khách được ghi ở mục tự nguyện. Sức dưới 20, bạn lỡ kỳ xét.'],
   withdraw:['Để chìa khóa lại','Bạn xin giữ những hồ sơ khó. Khang nhận tổ. Lần này chị Vân hỏi trước khi giao thêm việc cho bạn.']
 };

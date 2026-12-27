@@ -36,21 +36,45 @@ Bạn có thể lên trưởng phòng ở cả bốn hướng. Điều khác nha
 
 ### Giá đổi hướng
 
-| Lượt | Quyết định | Chi ngay | Mất sức và thành tích | Cơ hội phải nhường |
-|---|---|---|---|---|
-| 13 | Chọn hướng đầu | 0 | Theo bảng trên | Không |
-| 20 | Có thể đổi lần đầu | 12 triệu | 4 sức và 5 thành tích | Lượt 24 |
-| 28 | Còn quyền đổi nếu chưa ký dài hạn | 36 hoặc 48 triệu | 8 sức và 10 thành tích | Lượt 32 |
-| 36 | Quyết định cuối cùng | 72, 84 hoặc 96 triệu | 12 sức và 15 thành tích | Lượt 40 |
-| 37–58 | Chịu trách nhiệm theo hướng đã khóa | Không còn quyền mua lại | Những việc đã ký vẫn có hiệu lực | Tiếp tục được xét những đợt đủ điều kiện |
+Lượt 13 chọn lần đầu miễn phí. Chỉ tính chi phí khi đổi. Phải chi đủ sau khi xếp lịch, trước khi nhận lương. Không nhận phần thưởng giữ hướng.
 
-Mỗi lần đổi trước đó cộng 12 triệu vào giá lần sau. Chuyển ba lần tốn 12 + 48 + 96 = **156 triệu**, chưa tính thu nhập bị lỡ. Trừ tiền sau lịch, trước khi chốt lương. Không đủ tiền thì hiện khoản thiếu và khóa phương án ấy. Khi chuyển chỉ áp dụng chi phí, không nhận lợi ích giữ hướng. Riêng lượt 28, ai chưa đào tạo người thay phải gánh thêm 4 sức dù ở lại hay đổi. Ký dạy đủ quy trình ở 21 hoặc ký dài hạn và có từ 2 truyền nghề được tính là đã chuẩn bị.
+| Lượt | Giá gốc | Sức mất cơ bản | Thành tích mất | Người có thể xem lại hồ sơ |
+|---|---|---|---|---|
+| 20 | 24 triệu | 8 | 5 | Chị An ở lượt 24 |
+| 28 | 60 triệu | 15 | 10 | Chị Hà ở lượt 32 |
+| 36 | 108 triệu | 22 | 15 | Anh Lâm ở lượt 40 |
+
+Mỗi lần từng đổi cộng 18 triệu. Từ chuyên viên đến giám đốc cộng lần lượt 0, 18, 54, 96, 168 triệu và 0, 2, 4, 6, 8 sức. Lượt 28 chưa đào tạo người thay mất thêm 4 sức dù ở lại hay đổi.
+
+Bạn trả nhiệm vụ và lùi một bậc nếu đang giữ chức. Lương bậc thấp tính từ lượt kế. Mất 3 hậu thuẫn, 3 tín nhiệm ban trong giới hạn từng chỉ số. Cắt liên lạc với người từng ký và người từng mất suất. Cùng một người chỉ có thể đề cử bạn **một lần cho mỗi ghế**, kể cả lần trình bị bác. Trong thời gian chờ, cả cách xin ưu ái cũng bị khóa.
+
+**Ván C ở lượt 20.** Bạn trả ghế tổ trưởng, mất 42 triệu, 10 sức và 5 thành tích. Lương năm sau giảm 24 triệu. Chị Mai phải giải trình. Khang hỏi vì sao lúc bạn trả ghế lại không đến lượt cậu. Anh Duy đang chủ trì nhưng cũng không ký. Phải chờ chị An ở lượt 24.
+
+Ngay lượt sau khi đổi, người mất cơ hội nộp đơn. Ký nhận trách nhiệm tốn thêm 6 sức, 5 thành tích và gỡ được đơn. Tìm người nối chuyện với ban mới tốn 8 triệu, 3 sức, thêm 1 rủi ro và 2 điểm liên lạc với người sắp tới. Bỏ mặc người cũ làm tăng 2 rủi ro. Đơn chưa rút mà liên lạc với người tiếp quản dưới 2 thì lỡ kỳ đầu của ban mới. Mỗi lần đổi trừ 3 điểm trong các lần xét sau, còn 1 điểm nếu nhận trách nhiệm.
 
 - **Lượt 21.** Ký dài hạn đổi lấy lợi ích riêng của hướng đó. Cam kết làm mất cả hai lần đổi còn lại. Bệnh viện ở lượt 28 và lượt 36 trở thành những cảnh thu xếp người nhà.
 - **Lượt 30.** Ký bảo lãnh xử lý tồn đọng là cơ hội khóa sớm cuối. Mất quyền đổi ở 36.
 - **Lượt 36.** Dù giữ hay chuyển, hướng nghề được chốt. Người đã ký sớm không thể mở lại lựa chọn bằng tiền hay quan hệ.
 - **Lượt 38, 46 và 54.** Mỗi lần chọn một bên sẽ khép khả năng khác. Tư cách trong vụ 16C quyết định quyền tiếp cận hồ sơ ở 50. Đầu mối bàn giao quyết định ai kèm Yến ở 49. Phụ lục niêm phong không thể dùng cho cuộc đối chiếu công khai ở 55.
 - **Lượt 41, 44, 50 và 55.** Bốn bước liên tiếp của một việc dài hạn. Bỏ một bước là mất cơ hội làm tiếp việc đó. Màn xác nhận nêu tên nhánh sẽ khép. Vẫn được hoàn tất nghề nghiệp và dự các đợt xét còn lại.
+
+<a id="ban-nhau"></a>
+### Chuyện ngoài giờ
+
+Lượt 2, 5 và 7 có lời mời sau khi xếp lịch. Tiếp theo là 11, 15, 19, 23, 27, 31, 35, 39, 41, 43, 47, 49, 51, 53, 55 và 57. Chọn lại trên thẻ bữa gặp trước khi chốt. Mặc định là về đúng giờ, xa người mời một điểm. Lời mời và kết quả ghi chung với lượt chính.
+
+| Khi uống theo bàn | Chi, triệu | Mất sức | Mất vĩnh viễn trên trần 100 |
+|---|---|---|---|
+| Chuyên viên chào phòng | 1 | 4 | 1 |
+| Tổ trưởng đi từng bàn | 2 | 7 | 2 |
+| Trưởng phòng đáp lễ từng tổ | 4 | 11 | 3 |
+| Phó giám đốc uống thay cả đoàn | 7 | 16 | 4 |
+
+Nâng ly được 3 ngoại giao và thêm liên lạc với hai người. Nghỉ chỉ hồi tới trần còn lại. Chọn trà mất 2 sức, tăng 1 ngoại giao, 2 phán đoán và 1 liên lạc với khách. Đứng ra trả tiền mất 3 sức và hai lần mức chi trong bảng cộng 1 triệu, đổi lấy 2 ngoại giao và một cuộc gặp riêng.
+
+Giám đốc không bị ép uống. Một lần gật đầu tăng 2 hậu thuẫn. Đến lượt sau, một hồ sơ chen hàng làm tăng 2 rủi ro và mất 2 dân tin. Mời phản biện tốn 2 sức, bớt 1 hậu thuẫn và tăng 2 phán đoán. Trả hồ sơ về quầy mất 2 hậu thuẫn, tăng 1 dân tin.
+
+Mỗi liên lạc từ 0 đến 4. Từ lượt 17, đầu mỗi chương trừ một điểm mỗi người. Theo ban tăng 2 điểm với người chủ trì và 1 ngoại giao. Đi cơ sở tăng 1 điểm với chị Phương, từ lượt 49 là Yến, thêm 1 ngoại giao và 1 phán đoán. Đây là quy ước riêng của Sở Dân vụ hư cấu ở Nam Vân.
 
 ### Hai ô lịch từ lượt 9
 
@@ -60,9 +84,9 @@ Mỗi lượt có sẵn **Nghỉ → Xử lý hồ sơ**. Chạm vào lịch đ�
 
 Đợt 16 mở đến tổ trưởng, đợt 24 đến trưởng phòng, đợt 32 đến phó giám đốc. Các đợt 40, 48 và 56 có thể mở đến giám đốc. Đợt 52 ở khối bên cạnh chỉ mở đến phó giám đốc. Mỗi đợt chỉ có thể tiến một bậc. Chỉ hai bậc lãnh đạo cao nhất có hạn 5 năm từ khi thực nhận. Nếu có quyết định lên chức đúng hạn, ưu tiên quyết định mới. Nếu hết hạn mà không lên, bàn giao và nhận vị trí ngang bậc ở đơn vị khác, vẫn giữ nhiệm vụ liên ngành của truyện. Giữ chức chuyên viên đến 60 tuổi vẫn có kết riêng theo những gì đã làm.
 
-Kiểm tra [ngưỡng chức vụ](cong-danh.md) trước. Cần 20 sức, không ở đợt đã nhường hay bị đình, không nợ thu hồi và dưới 6 rủi ro. Phó giám đốc cần từng chủ trì liên phòng. Giám đốc cần ít nhất 2 truyền nghề.
+Kiểm tra [ngưỡng chức vụ](cong-danh.md) trước. Cần 20 sức, được người chủ trì mới xem xét nếu đã đổi hướng, không bị đình, không nợ thu hồi và dưới 6 rủi ro. Phó giám đốc cần từng chủ trì liên phòng. Giám đốc cần ít nhất 2 truyền nghề.
 
-Điểm xét là phần nguyên của thành tích chia 15, cộng phần nguyên của nghiệp vụ chia 20, cộng tín nhiệm ban từ −2 đến +3, tối đa 3 hậu thuẫn và 2 chứng cứ. Cộng 1 nếu dân tin trên 2, cộng 2 khi theo điều hành. Trừ phần nguyên của rủi ro chia 2. Các ngưỡng để lên bốn bậc lần lượt là 8, 10, 12 và 14. Xét trước khi áp dụng kết quả lựa chọn. Xin ưu ái thêm 4 điểm riêng lần này và 2 rủi ro, chi tiền cả khi trượt. Lương mới có hiệu lực lượt sau. Người không dự xét vẫn có ít nhất hai việc để chọn.
+Dùng [bảy phần điểm](cong-danh.md) với các ngưỡng 43, 49, 54, 58. Hậu thuẫn gồm tín nhiệm ban, tối đa 5 điểm đồng minh, liên lạc với người chủ trì, thêm 1 khi dân tin trên 2 và 2 khi theo điều hành. Cộng chứng cứ vào phán đoán, giữ trần từng phần. Trừ 2 điểm mỗi rủi ro và các khoản trừ khi đổi hướng. Trình công khai mất 5 sức, tăng 2 thành tích sau xét. Xin ưu ái nâng phần tiền lên 15, thêm 2 rủi ro và 1 đồng minh sau xét. Khoản chi mất cả khi trượt. Lương mới từ kỳ sau.
 
 Kiểm tra ở các lượt 14, 22, 31, 39, 45, 54 và 58, sau quyết định. Từ 6 rủi ro sẽ bị kết luận, mất 14 thành tích, 6 sức, tối đa 2 hậu thuẫn và ngừng xét đến hết bốn lượt kế. Trừ 4 rủi ro khi đã xử lý. Tiền đã nhận còn giữ phải nộp lại. Nếu thiếu thì khấu trừ dần từ tiền dư các kỳ sau. Tự khai cũng phải nộp lại, mất thành tích và hậu thuẫn. Không được đòi lại tiền đã bỏ ra. Cả khi nộp hết, những chữ ký và kết luận cũ vẫn nằm trong sổ.
 
@@ -128,7 +152,7 @@ Trong game, kỳ xét bình thường đầu tiên đến sau 5 năm. Khoảng 5
 | 17 | Một dòng trong danh sách | Đề xuất người xứng đáng hay giữ cơ hội cho mình. Người bị bỏ lại sẽ tham gia lần bàn giao sau |
 | 18 | Chữ ký thay | Duy đi công tác. Người có quyền quyết định chịu rủi ro, người soạn có quyền kiến nghị ghi bảo lưu |
 | 19 | Buổi cơm có ghế trống | Một người xin bạn phát biểu có lợi cho cháu họ. Nhớ lại chiếc bàn năm đầu |
-| 20 | Chuyến công tác dài ngày | Đoàn xử lý hồ sơ tồn mở cơ hội đổi hướng đầu tiên. Đổi sẽ mất quyền dự xét ở 24 |
+| 20 | Chuyến công tác dài ngày | Đoàn xử lý hồ sơ tồn mở cơ hội đổi hướng đầu tiên. Nếu đổi, phải chờ chị An và đối diện người từng mất suất |
 | 21 | Người kế cận biết quá nhiều | Đào tạo người thay thế, giữ bí quyết hoặc ký cam kết dài hạn để khóa sớm |
 | 22 | Đơn phản ánh không tên | Phân biệt chứng cứ và tin đồn trước khi đề nghị kiểm tra đối thủ. Lưu người đã được nghe lời tố cáo |
 | 23 | Đổi dấu, đổi người | An sắp nhận bàn giao, yêu cầu xem toàn bộ ý kiến bảo lưu từ lượt 18 |

@@ -78,25 +78,22 @@ Chốt một năm lương trừ sinh hoạt sau đề nghị cuối, chốt bố
 
 ### Năm thứ năm · Khi có ghế trống
 
-Đợt xét rút gọn dùng tổng phần nguyên của thành tích chia 10 và năng lực chia 20, cộng hậu thuẫn rồi trừ phần nguyên của rủi ro chia 2. Từ chuyên viên tới phó giám đốc, các ngưỡng lần lượt là 6, 7, 8, 9. Dừng xét nếu đoàn kết luận sai phạm, sức dưới 20 hoặc rủi ro từ 6.
-
-Trình hồ sơ công khai mất 4 sức. Chi xin ưu ái được cộng 3 điểm cho lần xét này, thêm 1 rủi ro ở chặng sau. Không đủ tiền thì ẩn lựa chọn chi. Có thể nhường cơ hội để hồi 8 sức. Nếu được bổ nhiệm, mức lương mới có hiệu lực từ năm sau. Nếu nhường ghế, trượt hoặc bàn giao ở bậc giám đốc thì dừng bản rút gọn và cho xem sổ tiền, nhân vật và nhật ký. Các tiêu chuẩn chi tiết dưới đây áp dụng cho kịch bản dài.
+Bản rút gọn dùng cùng bảy phần điểm bên dưới. Được chọn một bữa đầu mỗi chặng. Mỗi lần xử lý đề nghị tăng liên lạc với người được giúp. Trừ hai điểm mỗi rủi ro. Dừng xét nếu đoàn kết luận sai phạm, sức dưới 20 hoặc rủi ro từ 6. Trình công khai tốn 4 sức. Chi xin ưu ái nâng phần tiền lên 15 và thêm 1 rủi ro. Nhường ghế hồi 8 sức. Trượt, nhường hoặc bàn giao ở bậc giám đốc thì khép bản rút gọn.
 
 ## Điều kiện xét thông thường
 
-| Bậc | N tối thiểu | G tối thiểu | Điều kiện và trách nhiệm |
-|---|---|---|---|
-| Chuyên viên | — | — | Đối chiếu hồ sơ, kiến nghị, không ký thay cấp duyệt |
-| Tổ trưởng | 48 | 25 | Đã qua một kỳ đánh giá. Phân công, rà kết quả và ký báo cáo tổ |
-| Trưởng phòng | 70 | 45 | Đã phụ trách tổ. Phân bổ nhân lực và đề xuất nhân sự |
-| Phó giám đốc | 80 | 55 | Từng chịu trách nhiệm cả phòng và chủ trì việc liên phòng |
-| Giám đốc | 90 | 65 | Từng làm phó giám đốc, đã chuẩn bị người tiếp quản việc cũ |
+| Ghế | Điểm cần từ lượt 9 | Trách nhiệm và điều kiện trong ván dài |
+|---|---|---|
+| Tổ trưởng | 43 | Phân công, rà kết quả và ký báo cáo tổ |
+| Trưởng phòng | 49 | Đã phụ trách tổ. Phân bổ nhân lực và đề xuất nhân sự |
+| Phó giám đốc | 54 | Từng chịu trách nhiệm cả phòng và chủ trì việc liên phòng |
+| Giám đốc | 58 | Từng làm phó giám đốc và có ít nhất 2 điểm truyền nghề |
 
 Lượt 4 là đợt đánh giá đầu. Quyết định giao tổ cuối lượt 8 có hiệu lực từ lượt 9. Tổ tạm giải thể thì người phụ trách về bậc gốc nếu chưa có quyết định mới, giữ kinh nghiệm đã có. Nếu chưa có ghế trống, có thể nhận dự án hoặc chờ đợt sau.
 
 ## Hai cuộc xét khác nhau
 
-**Lượt 4 · Quyết định đã ký.** Sở lập Tổ Nhập liệu tạm thời cho đợt số hóa. Người chơi vào họp sau khi quyết định đã được ký. Khang có N 32, G 18, chưa đạt cả hai ngưỡng. Lộc đọc ngoại lệ “yêu cầu tiến độ”, có thư giới thiệu từ anh Thạch và nguồn chi hậu thuẫn của gia đình Khang. Không so điểm người chơi ở bước này. Khang được phân việc cho đồng nghiệp và hưởng 11 triệu từ lượt 5 đến hết lượt 8. Bạn vẫn nhận 9 triệu mỗi tháng. Trong 3 năm, chênh lệch lương chính là **72 triệu**. Sổ lương không cộng thêm khoản nào chỉ vì Khang có quyền phân việc.
+**Lượt 4 · Quyết định đã ký.** Sở lập Tổ Nhập liệu tạm thời cho đợt số hóa. Người chơi vào họp sau khi quyết định đã được ký. Khang có N 32, G 18, thấp hơn nghiệp vụ ban đầu của bạn. Lộc đọc ngoại lệ “yêu cầu tiến độ”, có thư giới thiệu từ anh Thạch và nguồn chi hậu thuẫn của gia đình Khang. Không so điểm người chơi ở bước này. Khang được phân việc cho đồng nghiệp và hưởng 11 triệu từ lượt 5 đến hết lượt 8. Bạn vẫn nhận 9 triệu mỗi tháng. Trong 3 năm, chênh lệch lương chính là **72 triệu**. Sổ lương không cộng thêm khoản nào chỉ vì Khang có quyền phân việc.
 
 **Lượt 8 · Một ghế có thể tranh.** Hai nhiệm vụ cũ kết thúc. Khang mất quyền đương nhiên giữ tổ nhưng được phép dự xét theo ngoại lệ của người đang phụ trách. Hồ sơ Khang được chốt trước phiên phản hồi ở N 36, G 34. G gồm cả thành tích tập thể mà người chủ trì hưởng. Việc bạn đòi ghi thêm tên mình chưa xóa tên Khang. Bằng chứng chỉ làm mất ưu thế khi trình ra ở cuộc họp.
 
@@ -105,33 +102,24 @@ Lượt 4 là đợt đánh giá đầu. Quyết định giao tổ cuối lượ
 Chụp hồ sơ sau hai ô lịch lượt 8. Xử lý theo thứ tự sau.
 
 1. Chọn 8C thì ghi **chủ động rút**, Khang nhận tổ. Không ghi là bị đánh trượt.
-2. Với 8A hoặc 8B, nếu đang bị dừng xét do **(3B hoặc 3D) cùng 6C**, ghi **chờ xác minh**. Nếu thiếu N hoặc G, ghi **chưa đủ tiêu chuẩn** và nêu từng khoảng thiếu. Nếu có cả hai vấn đề, ưu tiên dừng xét và ghi kèm số còn thiếu. Trong các trường hợp này Khang nhận tổ.
+2. Với 8A hoặc 8B, nếu đang bị dừng xét do **(3B hoặc 3D) cùng 6C**, ghi **chờ xác minh**. Nếu dưới 20 sức, ghi **chưa đủ sức**. Trong các trường hợp này Khang nhận tổ.
 3. Khi đủ tư cách, tính điểm bằng hồ sơ đã chụp. Hiệu ứng sau phát biểu 8B không hồi tố vào điểm vừa chốt.
 
 ### 2. Tính sức nặng của hồ sơ
 
-**Điểm của bạn = nghiệp vụ + thành tích + người chủ trì + người vừa bàn giao + nhân chứng + ý kiến Khang + ưu ái bằng tiền.**
+Trong game, chuyên môn tối đa 30 điểm và sáu phần còn lại tối đa 70 điểm. Đó là trọng số của một cơ quan hư cấu. Sổ tay cho xem từng phần sau khi xét.
 
-| Thành phần | Cách tính tại lượt 8 |
-|---|---|
-| Nghiệp vụ | Phần nguyên N chia 20, tối đa 3 |
-| Thành tích | Phần nguyên G chia 15, tối đa 3 |
-| Mai, người chủ trì mới | Quan hệ âm cho −2, bằng 0 cho 0, bằng 1 cho +2, từ 2 cho +4 |
-| Lộc, người vừa bàn giao | Từ 2 cho +1, từ −2 trở xuống cho −1, còn lại 0 |
-| Vân, nhân chứng nghiệp vụ | Từ 2 cho +2, từ −2 trở xuống cho −1, còn lại 0 |
-| Khang | Từ −2 trở xuống cho −1 vì ý kiến bất lợi, còn lại 0 |
-| Khoản chi chạy suất | Chọn 7C cho +4, các lựa chọn khác 0. Không hoàn tiền khi thua, rút hoặc bị dừng xét |
-
-**Điểm Khang trước chất vấn = 1 nghiệp vụ + 2 thành tích + 5 bảo trợ gia đình + 2 ưu ái do tiền = 10.** Quan hệ gia đình vượt qua kỳ luân chuyển. Bảy điểm nhờ xuất thân và tiền còn lớn hơn sáu điểm tối đa từ năng lực và thành tích cộng lại.
-
-| Phát biểu của bạn | Chứng cứ đã giữ | Điểm Khang để so |
+| Thành phần | Trần | Cách tính ở lượt 8 |
 |---|---|---|
-| 8A, chỉ trình hồ sơ cá nhân | Bất kỳ | 10 |
-| 8B, đề nghị đối chiếu | Không có 2B hay 5A | 10 |
-| 8B, đề nghị đối chiếu | Có đúng một trong 2B và 5A | 9 |
-| 8B, đề nghị đối chiếu | Có cả phiếu phân công 2B và lịch sử sửa 5A | 6 |
+| Chuyên môn | 30 | 0,18 × N cộng 0,12 × G, làm tròn đến số nguyên gần nhất |
+| Ngoại giao | 15 | Điểm tích qua công việc, lịch gặp và tiệc |
+| Mở quan hệ | 10 | Mỗi người còn liên lạc được 2 điểm |
+| Giữ quan hệ | 10 | Mỗi người đóng góp phần liên lạc vượt 1 |
+| Phán đoán | 10 | Điểm phán đoán cộng 1 mỗi chứng cứ 2B, 5A |
+| Hậu thuẫn | 10 | Bắt đầu bằng 2 cộng hai lần tín nhiệm Mai. Cộng 1 cho mỗi người trong Lộc, Vân đạt +2. Trừ 1 nếu Khang từ −2 trở xuống. Sàn 0 |
+| Tiền bạc | 15 | Mỗi 2 triệu tiếp khách được 1 điểm, tối đa 5. Nếu chi ở 7C, lấy 15 thay cho điểm tiếp khách |
 
-Một dấu vết riêng lẻ khiến một thành viên hội đồng bớt nâng đỡ. Hai giấy tờ khớp nhau chứng minh người được báo cáo là chủ trì đã vắng mặt khi làm việc. Hội đồng ngại ký vào bản giải trình nên rút cả hai điểm ưu ái bằng tiền và hai trong năm điểm bảo trợ. Khang vẫn giữ ba điểm từ quan hệ gia đình.
+Cộng bảy phần rồi trừ 8 nếu đã nhận tiền ở 3D. Điểm thấp nhất là 0. Khang có 49 điểm. Chọn 8B cùng một chứng cứ hạ xuống 45, đủ cả hai hạ xuống 35.
 
 ### 3. Công bố kết quả
 
@@ -141,4 +129,4 @@ Chỉ khi điểm của bạn **lớn hơn** điểm Khang, bạn mới được
 
 ## Các cuộc xét sau
 
-Trong [ván dài](su-nghiep.md#nga-re), luôn xét ghế trống, tư cách, hồ sơ và hậu quả theo thứ tự. Các cuộc xét sau chương đầu có ngưỡng tăng dần. Điểm 10 của Khang, ngoại lệ và ưu thế 7C chỉ áp dụng ở lượt 8. Danh sách chứng cứ và những khoản đã chi vẫn đi theo người chơi.
+Trong [ván dài](su-nghiep.md#nga-re), luôn xét ghế trống, tư cách, hồ sơ và hậu quả theo thứ tự. Các cuộc xét sau chương đầu có ngưỡng tăng dần. Điểm 49 của Khang, ngoại lệ và ưu thế 7C chỉ áp dụng ở lượt 8. Danh sách chứng cứ và những khoản đã chi vẫn đi theo người chơi.

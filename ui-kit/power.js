@@ -89,6 +89,7 @@ const Power = (() => {
     }
     if(!Number.isInteger(rank)||!agenda[rank])throw new RangeError('Sai chức vụ');
     const sheet=prior?{...prior.after}:{...service.initial(),t:90,n:56,g:36+rank*2};
+    if(!prior)sheet.net={...sheet.net,talk:11,read:7,ties:{van:3,mai:2,loc:2,phuong:2}};
     const inherited=service.exposure(history||[]);
     const {received,spent}=inherited;
     const oldCase=prior?.verdict.blocked;
@@ -96,11 +97,11 @@ const Power = (() => {
       risk:2*Number(!!received)+Number(!!spent)+Number(!!oldCase),
       backing:prior?Math.max(0,Number(sheet.l>=2)+Number(sheet.m>=2)-Number(sheet.k<=-2)):0,
       received,spent,returned:0,unsettled:received,paid:spent,oldCase,
-      wages:0,years:0,log:[],decisions:{},phase:'offer',index:0,stopped:false};
+      hosting:0,wages:0,years:0,log:[],decisions:{},phase:'offer',index:0,stopped:false};
     return nextTerm(base);
   }
   function nextTerm(s){
-    return {...s,phase:'offer',index:0,annual:0,stopped:false,termStart:s.years};
+    return {...s,dinner:null,phase:'offer',index:0,annual:0,stopped:false,termStart:s.years};
   }
   const item=s=>agenda[s.rank][s.index];
   function offer(s){
@@ -119,10 +120,22 @@ const Power = (() => {
     }
     return {...data,echo};
   }
-  function assessment(s){
-    const score=Math.floor(s.sheet.g/10)+Math.floor(s.sheet.n/20)+s.backing-Math.floor(s.risk/2);
-    const needed=6+s.rank;
-    return {score,needed,blocked:s.stopped||s.sheet.s<20||s.risk>=6};
+  // Sample a single dinner per term in the condensed mode.
+  function invite(s){
+    if(s.dinner||s.phase!=='offer'||s.index)return null;
+    return service.office.event([2,11,27,35,41][s.rank],s.rank,s.sheet.net);
+  }
+  function dine(s,id){
+    const invitation=invite(s);
+    if(!invitation)throw new Error('Bữa cơm đã kết thúc');
+    const {sheet,receipt}=service.office.attend(s.sheet,invitation,id,add);
+    return {...s,sheet,hosting:s.hosting+(receipt.cost||0),dinner:receipt,
+      backing:Math.max(0,s.backing+(receipt.ally||0))};
+  }
+  function assessment(s,paid=false){
+    const ballot=service.office.score(s.sheet,{paid,backing:s.backing,penalty:s.risk*2});
+    const needed=[43,49,54,58][s.rank];
+    return {...ballot,needed,blocked:s.stopped||s.sheet.s<20||s.risk>=6};
   }
   const missingRecords=s=>Number(item(s)==='division' && ['accept','favor'].includes(s.decisions.team));
   const fairCost=s=>item(s)==='division' && s.decisions.team==='fair'?2:6;
@@ -155,7 +168,7 @@ const Power = (() => {
       const list=[['stay','Giữ công việc hiện tại','+8 sức · nhường cơ hội lần này']];
       if(!blocked){
         list.unshift(['apply','Trình hồ sơ công khai','−4 sức · cần '+needed+' điểm, đang có '+score]);
-        if(s.sheet.t>=cost)list.push(['pay','Chi '+cost+' triệu để được ưu ái','+3 điểm xét · +1 rủi ro · mất tiền kể cả khi trượt']);
+        if(s.sheet.t>=cost)list.push(['pay','Chi '+cost+' triệu để được ưu ái','Tổng '+assessment(s,true).score+' điểm · +1 rủi ro · mất tiền kể cả khi trượt']);
       }
       return list;
     }
@@ -185,6 +198,11 @@ const Power = (() => {
       const deal=offer(s);
       actor=deal.who;other=deal.affected;
       message=deal[action];
+      if(s.index===0&&s.dinner?.favor){
+        x.risk+=2;
+        message+=' Thư ký trình hồ sơ đã chen lên đầu hàng vì cái gật đầu của bạn. Rủi ro +2.';
+      }
+      x.sheet={...s.sheet,net:service.office.contact(s.sheet.net,action==='fair'?other:actor,2,1,action==='fair'?1:0)};
       x.decisions[item(s)]=action;
       if(action==='accept'){
         amount=deal.amount;
@@ -235,7 +253,7 @@ const Power = (() => {
       change({s:12});
       x.phase=x.rank===4?'end':'vacancy';
     }else{
-      const {score,needed}=assessment(s);
+      const {score,needed}=assessment(s,action==='pay');
       if(action==='pay'){
         x.paid=investment(s.rank);
         amount=-x.paid;
@@ -244,7 +262,7 @@ const Power = (() => {
       }
       if(action==='stay')change({s:8});
       if(action==='apply')change({s:-4});
-      const won=action!=='stay' && score+(action==='pay'?3:0)>=needed;
+      const won=action!=='stay' && score>=needed;
       x.phase=won?'promoted':'end';
       message=won?'Bạn được bổ nhiệm làm '+ranks[x.rank+1].toLowerCase()+'. Lương mới có hiệu lực từ năm sau.':
         action==='stay'?'Người khác nhận chức. Bạn giữ vị trí cũ và có thời gian nghỉ.':
@@ -254,6 +272,6 @@ const Power = (() => {
       actor,other,label:option[1],message,amount,action,phase:s.phase}];
     return x;
   }
-  return {start,choose,choices,offer,assessment,agenda,contacts};
+  return {start,choose,choices,offer,invite,dine,assessment,agenda,contacts};
 })();
 if(typeof module!=='undefined')module.exports=Power;

@@ -787,6 +787,38 @@
       "file": "assets/scene/sunset.webp",
       "width": 760,
       "height": 504
+    },
+    {
+      "id": "toast",
+      "label": "Mâm cơm cơ quan",
+      "group": "scene",
+      "file": "assets/scene/toast.webp",
+      "width": 760,
+      "height": 504
+    },
+    {
+      "id": "bill",
+      "label": "Người ở lại ký hóa đơn",
+      "group": "scene",
+      "file": "assets/scene/bill.webp",
+      "width": 760,
+      "height": 504
+    },
+    {
+      "id": "flattery",
+      "label": "Bốn ấm trà, một chiếc chén",
+      "group": "scene",
+      "file": "assets/scene/flattery.webp",
+      "width": 760,
+      "height": 504
+    },
+    {
+      "id": "petition",
+      "label": "Người từng mất suất",
+      "group": "scene",
+      "file": "assets/scene/petition.webp",
+      "width": 760,
+      "height": 504
     }
   ]
 }

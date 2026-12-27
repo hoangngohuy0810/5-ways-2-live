@@ -8,7 +8,7 @@
 |---|---|---|---|
 | T · Tài chính | 30 triệu đồng | Từ 0, tính bằng triệu nguyên | Trả chi phí lịch, tạo dư địa nghỉ việc, có thể đánh đổi 36 triệu ở lượt 7 |
 | S · Sức khỏe | 72 | 0–100 | Dưới 30 khi mở lịch buộc dành một ô để nghỉ. S bằng 0 vẫn tiếp tục với quy tắc này |
-| N · Năng lực | 40 | 0–100 | Từ 55 xử lý được việc khó hiệu quả hơn. Dùng khi xét điều kiện và so chuyên môn |
+| N · Năng lực | 40 | 0–100 | Từ 55 xử lý được việc khó hiệu quả hơn. Đóng góp tối đa 18 điểm vào hồ sơ xét chức |
 | G · Thành tích ghi nhận | 10 | 0–100 | Là phần việc được ghi vào báo cáo. Có thể giảm dù chính bạn đã làm xong việc |
 
 Dùng chữ G để phân biệt **ghi nhận** với tiền T. Điểm N là nghiệp vụ trong cơ quan. Sự nhanh nhạy chính trị thể hiện qua quyết định của người chơi. Không có thanh “đạo đức” hoặc “may mắn”.
@@ -18,7 +18,7 @@ Ngoài bốn số, phiếu ghi tuổi, chức vụ, lương, số tháng kinh ng
 ## Một lượt tính từ trên xuống
 
 1. **Mở kỳ.** Có thể nghỉ việc trước khi bước vào kỳ mới. Nếu tiếp tục, đọc tin đến hạn trong kịch bản, đổi người chủ trì nếu đến mốc và áp dụng các dòng “Đầu lượt” theo thứ tự. Một dòng áp dụng đúng một lần.
-2. **Xếp lịch.** Chọn hai hoạt động khác nhau. Nếu S dưới 30 sau khi nhận tin, ô đầu luôn là R. Kiểm tra chi phí trên tiền hiện có, tính ô trái rồi ô phải. Trình tự có ý nghĩa khi N sắp đạt 55.
+2. **Xếp lịch.** Chọn hai hoạt động khác nhau. Nếu S dưới 30 sau khi nhận tin, ô đầu luôn là R. Kiểm tra chi phí trên tiền hiện có, tính ô trái rồi ô phải. Trình tự có ý nghĩa khi N sắp đạt 55. Sau lịch, xử lý [lời mời ngoài giờ](su-nghiep.md#ban-nhau) nếu có. Mỗi lần uống làm hạ trần hồi sức.
 3. **Xử lý biến cố.** Đọc cảnh chính và chọn đúng một dòng đủ điều kiện. Tiền cần trả ngay phải có sẵn sau lịch. Không cho chi trước tiền lương cuối lượt. Các mã như `2B` là số lượt kèm chữ lựa chọn, giữ nguyên trong nhật ký suốt ván.
 4. **Phản hồi.** Áp dụng tác động của dòng đã chọn, đọc phản ứng, ghi hệ quả đến muộn. Ở lượt 8 chốt điểm dựa trên hồ sơ ngay sau lịch, trước khi tính hậu quả của quyết định cuối. Không tung xúc xắc.
 5. **Quyết toán.** Cộng tiền ròng, số tháng, kinh nghiệm và thâm niên theo chức vụ ở đầu lượt. Quyết định giao chức cuối lượt chỉ đổi lương từ kỳ tiếp theo. Ghi lại cả thay đổi trong ván và các khoản đang chờ.
@@ -57,4 +57,4 @@ Trong chương đầu, người chơi nhận 108 triệu mỗi năm, dư 6 tri�
 - Sức khỏe thấp làm mất một lựa chọn ở kỳ tới. Nghỉ ngơi là cách chủ động lấy lại quyền quyết định.
 - Đếm số lần D qua nhật ký. Nếu cả tám lượt không có D, lời kết nhắc chị bạn đã thu xếp cả tám kỳ. Con số này không trừ điểm xét chức.
 
-Các hệ số đủ để chạy chương 1. Sang chương mới, giữ S, N, T và lịch sử. Thành tích được chốt vào hồ sơ rồi giữ một nửa G, làm tròn xuống, khi **bắt đầu** chương tiếp theo. Chưa áp dụng bước này lúc kết chương 1.
+Giữ S, N, T, G và lịch sử khi sang chương mới. Từ lượt 17 các liên lạc giảm dần nếu không duy trì.

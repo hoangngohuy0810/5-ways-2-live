@@ -7,7 +7,7 @@ const path=require('node:path');
 const speakers=Object.fromEntries(require('./manifest.json').items.filter(i=>i.group==='portrait').map(i=>[i.id,i.label]));
 const opening=choices=>'HX XR HR XR HX XR MX XR'.split(' ').map((pair,i)=>[pair,'ABCD'.indexOf(choices[i])]);
 function manuscript(){
-  const scenes=new Map(),endings=new Map(),paths=Object.keys(Saga.paths);
+  const scenes=new Map(),endings=new Map(),dinners=new Map(),paths=Object.keys(Saga.paths);
   let seed=813;
   const random=n=>{seed=seed*16807%2147483647;return seed%n};
   for(let i=0;i<256;i++){
@@ -18,6 +18,11 @@ function manuscript(){
       const t=s.turn;
       const keys=s.sheet.n<94?['R','H']:['R','X'];
       const q=Saga.prepare(s,keys);
+      if(q.invite){
+        const meal=q.invite;
+        const key=meal.image==='flattery'||meal.image==='petition'?meal.title:t;
+        if(!dinners.has(key))dinners.set(key,{meal,t,rank:s.rank});
+      }
       if(!scenes.has(t))scenes.set(t,new Map());
       const branches=scenes.get(t);
       if(!branches.has(q.title))branches.set(q.title,{s,q,extra:new Map()});
@@ -43,11 +48,11 @@ function manuscript(){
     13:'Nếu đã hứa với anh Lộc ở 4A rồi bỏ họp ở 7B, anh gạch dòng giới thiệu.',
     14:'Người không chi ở 7C được hỏi với tư cách nhân chứng. Người nhận tiền ở 3D phải đối chiếu phiếu hẹn.',
     16:'Chỉ người chưa có tổ mới có thể tranh ghế. Tổ trưởng sẽ được Nam tìm đến.',
-    20:'Điều chuyển nhiệm vụ tự nguyện. Người đổi hướng phải ngồi ngoài đợt xét 24.',
+    20:'Điều chuyển nhiệm vụ tự nguyện. Trả ghế và chờ chị An ở lượt 24. Người mất cơ hội sẽ đến gặp bạn ở 21.',
     21:'Tùy hướng, cam kết dài hạn là giữ kho, dẫn hai phòng, bảo lãnh nhóm hoặc trực tại chợ.',
     28:'Đã ký dài hạn sẽ chỉ còn quyết định ai đón mẹ. Nếu chưa chuẩn bị người thay, mất thêm sức.',
     30:'Chỉ người còn quyền đổi hướng mới thấy phương án ký bảo lãnh dài hạn.',
-    36:'Chọn giữ hay đổi đều khóa hướng. Thay đổi lần thứ ba tốn 96 triệu và nhường lượt xét 40.',
+    36:'Chọn giữ hay đổi đều khóa hướng. Đổi lần thứ ba tốn ít nhất 144 triệu. Phải chờ anh Lâm ở lượt 40.',
     38:'Bên hội đồng, đại diện dân và nhân chứng độc lập có quyền khác nhau ở lượt 50.',
     41:'Bắt đầu một trong bốn việc dài hạn. Nếu đang từ phó giám đốc trở lên và không ghi đủ đơn ở lượt 30, còn có đề nghị của anh Tuấn.',
     42:'Người nhờ theo cấp bậc lần lượt là chị Oanh, Nam, anh Dũng, anh Đức xin ghế phó và anh Đức xin ghế giám đốc. Mức tiền tương ứng là 3, 36, 100, 264 và 420 triệu.',
@@ -66,6 +71,11 @@ function manuscript(){
     lines.push('<a id="canh-'+t+'"></a>\n### Lượt '+t+' · '+main.q.title);
     lines.push('*'+(24+main.s.time/12).toLocaleString('vi-VN')+' tuổi khi mở cảnh · '+Saga.duration(t)+' tháng · '+Saga.chair(t)+' chủ trì ban.*');
     if(variant[t])lines.push('**Theo hồ sơ.** '+variant[t]);
+    for(const {meal,t:when,rank} of dinners.values()){
+      if(when!==t)continue;
+      lines.push('**Ngoài giờ · '+meal.title+'** _Một ván ở bậc '+Service.ranks[rank].toLowerCase()+'._ '+meal.text);
+      lines.push(meal.options.map(o=>'- **'+o.label+'.** '+o.result+' _'+o.hint+'_').join('\n'));
+    }
     for(const {s,q,extra} of branches.values()){
       if(branches.size>1)lines.push('#### '+([28,36].includes(t)?s.locked?'Đã khóa từ trước':'Còn quyền đổi':Saga.paths[s.path][0])+' · '+q.title);
       lines.push('> **'+speakers[q.who]+'** — '+q.quote,q.story);

@@ -14,7 +14,7 @@ function powerMenu(){
 function powerAct(value){
   if(value==='continue'){
     const history=[...state.log,record()];
-    const key=JSON.stringify(history.map(r=>[r.keys,r.choice]));
+    const key=JSON.stringify(history.map(r=>[r.keys,r.choice,r.receipt?.id]));
     if(continuation?.key!==key)continuation={key,game:Power.start(null,history)};
     activeRun='continuation';
   }else if(value==='resume')activeRun='trial';
@@ -23,6 +23,9 @@ function powerAct(value){
     activeRun='trial';
   }
   const run=activeRun==='trial'?trial:continuation;
+  if(value==='meal')return Table.open({base:run.game.sheet,invite:Power.invite(run.game)},id=>{
+    run.game=Power.dine(run.game,id);powerView(run.game);
+  },true);
   if(value.startsWith('pick-'))run.game=Power.choose(run.game,value.slice(5));
   powerView(run.game);
 }
@@ -41,7 +44,7 @@ function powerBooks(s){
   const items=[
     ['Số dư khi bắt đầu phần này',s.opening],['Lương đã nhận',s.wages],
     ['Sinh hoạt',-s.years*Service.living],['Đã nhận ngoài luồng',receipts],
-    ['Chi để được ưu ái',-expenses],['Đã nộp lại hoặc bị thu hồi',-s.returned],['Số dư hiện tại',s.sheet.t]
+    ['Tiếp khách',-s.hosting],['Chi để được ưu ái',-expenses],['Đã nộp lại hoặc bị thu hồi',-s.returned],['Số dư hiện tại',s.sheet.t]
   ];
   return `<details><summary>Sổ tiền · ${fmt(s.sheet.t)} triệu</summary>
     <p>Lương ${Service.pay[s.rank]} triệu/năm · Sinh hoạt ${Service.living} triệu/năm · Năng lực ${s.sheet.n}/100.</p>
@@ -87,7 +90,7 @@ function powerScene(s){
     const reason=s.stopped?'Kết luận thanh tra đã dừng hồ sơ của bạn.':s.sheet.s<20?'Bạn chưa đủ 20 sức để dự xét.':'Hồ sơ có từ 6 điểm rủi ro, hội đồng tạm dừng xét.';
     return `<h3>Trống ghế ${Service.ranks[s.rank+1].toLowerCase()}</h3>
       <p>Giám đốc đến kỳ điều chuyển. ${s.rank===3?'Hội đồng đang chọn người kế nhiệm.':'Chuỗi bổ nhiệm nội bộ mở đến vị trí ngay trên bạn.'}</p>
-      <p class="old-debt">${blocked?reason:`Điểm xét ${score}/${needed} · tính từ năng lực, thành tích, hậu thuẫn và rủi ro.${s.sheet.t<Service.investment(s.rank)?' Bạn thiếu '+(Service.investment(s.rank)-s.sheet.t)+' triệu nếu muốn xin ưu ái.':''}`}</p>`;
+      <p class="old-debt">${blocked?reason:`Điểm xét ${score}/${needed} · chuyên môn tối đa 30, các phần còn lại 70.${s.sheet.t<Service.investment(s.rank)?' Bạn thiếu '+(Service.investment(s.rank)-s.sheet.t)+' triệu nếu muốn xin ưu ái.':''}`}</p>${Table.ballot(Power.assessment(s))}`;
   }
   if(s.phase==='promoted')return `<h3>Nhận quyết định</h3><p>Lương năm tới tăng từ ${Service.pay[s.rank]} lên ${Service.pay[s.rank+1]} triệu. Bạn sẽ gặp thêm ${Power.contacts(s.rank+1).length-Power.contacts(s.rank).length} người.</p>`;
   return `<h3>${s.rank===4?'Ngày bàn giao':'Khép lại đợt xét'}</h3>
@@ -104,6 +107,8 @@ function powerView(s){
     <div class="power-meters"><span>Sức <b>${s.sheet.s}</b></span><span>Thành tích <b>${s.sheet.g}</b></span><span>Hậu thuẫn <b>${s.backing}</b></span><span>Rủi ro <b>${s.risk}</b></span></div>
     ${last?`<div class="power-last"><b>${last.label}</b> · ${last.message}</div>`:''}
     ${powerScene(s)}
+    ${Table.badge({invite:Power.invite(s)},'power-meal')}
+    ${s.dinner&&!s.index&&s.phase==='offer'?`<p class="dispatch">${s.dinner.result}</p>`:''}
     <div class="power-choices">${decisions.map(([key,label,hint],i)=>`<button data-act="power-pick-${key}">
       <span class="key ${['accept','pay'].includes(key)?'red':i===0?'jade':'gold'}">${stepCode(i)}</span>
       <span><b>${label}</b><small>${hint}</small></span></button>`).join('')}</div>
