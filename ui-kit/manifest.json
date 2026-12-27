@@ -13,7 +13,8 @@
     "sheet": "Giấy tờ",
     "portrait": "Chân dung",
     "trim": "Trang trí",
-    "scene": "Minh họa"
+    "scene": "Minh họa",
+    "stat": "Chỉ số"
   },
   "items": [
     {
@@ -819,6 +820,198 @@
       "file": "assets/scene/petition.webp",
       "width": 760,
       "height": 504
+    },
+    {
+      "id": "stat-balance",
+      "group": "stat",
+      "label": "Số dư",
+      "file": "assets/stat/balance.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-health",
+      "group": "stat",
+      "label": "Sức khỏe",
+      "file": "assets/stat/health.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-skill",
+      "group": "stat",
+      "label": "Nghiệp vụ",
+      "file": "assets/stat/skill.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-achievement",
+      "group": "stat",
+      "label": "Thành tích",
+      "file": "assets/stat/achievement.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-limit",
+      "group": "stat",
+      "label": "Trần sức khỏe",
+      "file": "assets/stat/limit.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-reserve",
+      "group": "stat",
+      "label": "Dự phòng",
+      "file": "assets/stat/reserve.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-due",
+      "group": "stat",
+      "label": "Nợ thu hồi",
+      "file": "assets/stat/due.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-care",
+      "group": "stat",
+      "label": "Kỳ lo việc nhà",
+      "file": "assets/stat/care.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-family",
+      "group": "stat",
+      "label": "Gia đình",
+      "file": "assets/stat/family.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-talk",
+      "group": "stat",
+      "label": "Ngoại giao",
+      "file": "assets/stat/talk.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-contact",
+      "group": "stat",
+      "label": "Liên lạc",
+      "file": "assets/stat/contact.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-read",
+      "group": "stat",
+      "label": "Phán đoán",
+      "file": "assets/stat/read.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-confidence",
+      "group": "stat",
+      "label": "Tín nhiệm cá nhân",
+      "file": "assets/stat/confidence.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-chair",
+      "group": "stat",
+      "label": "Tín nhiệm ban",
+      "file": "assets/stat/chair.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-public",
+      "group": "stat",
+      "label": "Dân tin",
+      "file": "assets/stat/public.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-backing",
+      "group": "stat",
+      "label": "Hậu thuẫn",
+      "file": "assets/stat/backing.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-risk",
+      "group": "stat",
+      "label": "Rủi ro",
+      "file": "assets/stat/risk.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-proof",
+      "group": "stat",
+      "label": "Chứng cứ",
+      "file": "assets/stat/proof.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-mentor",
+      "group": "stat",
+      "label": "Truyền nghề",
+      "file": "assets/stat/mentor.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-discipline",
+      "group": "stat",
+      "label": "Sai phạm",
+      "file": "assets/stat/discipline.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-work",
+      "group": "stat",
+      "label": "Chuyên môn",
+      "file": "assets/stat/work.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-reach",
+      "group": "stat",
+      "label": "Mở quan hệ",
+      "file": "assets/stat/reach.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-keep",
+      "group": "stat",
+      "label": "Giữ quan hệ",
+      "file": "assets/stat/keep.svg",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "stat-cash",
+      "group": "stat",
+      "label": "Tiền bạc",
+      "file": "assets/stat/cash.svg",
+      "width": 64,
+      "height": 64
     }
   ]
 }

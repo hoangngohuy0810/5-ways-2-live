@@ -61,16 +61,17 @@ Ngay lượt sau khi đổi, người mất cơ hội nộp đơn. Ký nhận tr
 <a id="ban-nhau"></a>
 ### Chuyện ngoài giờ
 
-Lượt 2, 5 và 7 có lời mời sau khi xếp lịch. Tiếp theo là 11, 15, 19, 23, 27, 31, 35, 39, 41, 43, 47, 49, 51, 53, 55 và 57. Chọn lại trên thẻ bữa gặp trước khi chốt. Mặc định là về đúng giờ, xa người mời một điểm. Lời mời và kết quả ghi chung với lượt chính.
+Sau khi giải quyết công việc ở lượt 2, 5, 7, 11, 15, 19, 23, 27, 31, 35, 39, 41, 43, 47, 49, 51, 53, 55 và 57, người chơi chọn cách dự tiệc. Đổi ý trước khi chốt chỉ thay dự báo. Nút chốt lưu cả công việc và bữa gặp.
 
-| Khi uống theo bàn | Chi, triệu | Mất sức | Mất vĩnh viễn trên trần 100 |
+| Nhánh | Ngay tại bàn | Sức khỏe | Liên lạc với người chủ trì |
 |---|---|---|---|
-| Chuyên viên chào phòng | 1 | 4 | 1 |
-| Tổ trưởng đi từng bàn | 2 | 7 | 2 |
-| Trưởng phòng đáp lễ từng tổ | 4 | 11 | 3 |
-| Phó giám đốc uống thay cả đoàn | 7 | 16 | 4 |
+| Không uống | +1 phán đoán. Từ bữa trà thứ ba liên tiếp thêm 1 liên lạc với đồng nghiệp | Giữ nguyên | Không tăng do tiếp khách |
+| Uống vừa | +1 ngoại giao | −1 mỗi 3 tháng. Từ bữa thứ hai liên tiếp, −1 mỗi 6 tháng | +1 mỗi 12 tháng |
+| Uống tới bến | +2 ngoại giao, +1 liên lạc với đồng nghiệp, −2 sức, chi tiền và giảm trần sức | −1 mỗi 2 tháng | +1 mỗi 6 tháng. Từ bữa thứ hai liên tiếp, +1 mỗi 4 tháng |
 
-Nâng ly được 3 ngoại giao và thêm liên lạc với hai người. Nghỉ chỉ hồi tới trần còn lại. Chọn trà mất 2 sức, tăng 1 ngoại giao, 2 phán đoán và 1 liên lạc với khách. Đứng ra trả tiền mất 3 sức và hai lần mức chi trong bảng cộng 1 triệu, đổi lấy 2 ngoại giao và một cuộc gặp riêng.
+Hai bữa trà liên tiếp khiến phòng thôi mời đi hết vòng. Vẫn có thể chuyển sang uống vừa. Một lần chốt uống sẽ khóa nhánh trà suốt ván. Sau hai bữa tới bến liên tiếp, giảm xuống uống vừa làm mất ngay 1 liên lạc với người chủ trì. Chi phí đi hết vòng theo bậc từ chuyên viên đến phó giám đốc lần lượt là 1, 2, 4 và 7 triệu. Ván mới bắt đầu với 100/100 sức. Uống tới bến hạ trần vĩnh viễn 4, 5, 6 hoặc 7 điểm tùy bậc. Nếu bữa trước cũng uống tới bến, mất thêm 2 điểm. Khi trần đã ở mức 70 trở xuống, mức giảm mỗi lần còn một nửa, làm tròn xuống. Trần thấp nhất là 40. Không uống và uống vừa giữ nguyên trần hiện tại. Nghỉ ngơi hồi tối đa 9 điểm trong giới hạn này.
+
+Thói quen tiếp tục trong các kỳ không có tiệc. Mỗi tháng cộng dồn phần lẻ, đủ một điểm mới đổi chỉ số. Liên lạc tối đa 4/4, phần tích lũy dở không chuyển sang người chủ trì mới. Lên giám đốc thì dừng tính tiếp khách hằng tháng. Các mức này là luật của game.
 
 Giám đốc không bị ép uống. Một lần gật đầu tăng 2 hậu thuẫn. Đến lượt sau, một hồ sơ chen hàng làm tăng 2 rủi ro và mất 2 dân tin. Mời phản biện tốn 2 sức, bớt 1 hậu thuẫn và tăng 2 phán đoán. Trả hồ sơ về quầy mất 2 hậu thuẫn, tăng 1 dân tin.
 
@@ -224,3 +225,25 @@ Trong game, kỳ xét bình thường đầu tiên đến sau 5 năm. Khoảng 5
 | 58 | Ngày cuối ở phòng | Chốt 432 tháng, trả chìa khóa, nghỉ hưu và nhìn lại hai ưu tiên ban đầu |
 
 **Cảnh cuối.** Trở lại hình ảnh chiếc bàn chênh chân. Có người để sẵn một cuốn sổ hướng dẫn, có người để lại một danh sách số điện thoại, có người chỉ kịp dọn sạch ngăn kéo. Chọn chi tiết dựa trên việc thật đã ghi ở lượt 41, 45 và 47. Trả lại hai ưu tiên đầu đời cùng một lần giữ được và một lần phải đánh đổi, nếu nhật ký có đủ dữ liệu.
+
+## Luật ván dài từ bản lưu 8
+
+Các lượt đã chốt trong bản cũ giữ cách tính của phiên bản tương ứng. Lượt chơi mới dùng các quy tắc dưới đây. Kết đời được dựng lại từ lịch sử lựa chọn, kể cả những giao dịch đã nộp lại tiền.
+
+| Ghế dự xét | Nghiệp vụ tối thiểu | Thành tích tối thiểu |
+|---|---:|---:|
+| Tổ trưởng | 45 | 25 |
+| Trưởng phòng | 55 | 40 |
+| Phó giám đốc | 65 | 50 |
+| Giám đốc | 70 | 60 |
+
+Mỗi ghế còn cần ít nhất 20 sức. Ưu ái chỉ tác động sau khi hồ sơ đủ điều kiện. Dân tin và gia đình nằm trong khoảng −12 đến 12. Từ lượt 9, mỗi dấu vết trong hồ sơ trừ 2 điểm xét, tối đa 10. Nộp tiền giải quyết nghĩa vụ tài chính. Việc đã làm vẫn ảnh hưởng đến kết đời.
+
+- **Hồ sơ 16C.** Tra đúng mã hộ ở lượt 2 giúp lưu dấu đối chiếu khi Khang đứng tên ở lượt 5. Lượt 50 có thể dùng mã cũ để tìm lại hồ sơ ngay cả khi mất thùng tài liệu.
+- **Công việc.** Khi lịch có xử lý hồ sơ, mở mục mang tên chức vụ để nhận thêm việc. Cách phân công có thể ảnh hưởng tới ca trực, chứng cứ, phối hợp liên phòng và người kế nhiệm ở kỳ sau.
+- **Nhóm.** Chọn nhóm ở các lượt 10, 18, 26, 34, 42 và 50. Chuyển nhóm mất 2 hậu thuẫn, 1 tín nhiệm ban và 2 liên lạc với đại diện cũ. Mở sơ đồ và chọn Khang để xem quan hệ cùng các mốc sự nghiệp.
+- **Hai ưu tiên.** Lượt 15, 23, 31, 39, 47 và 55 lần lượt đặt từng ưu tiên trước một đánh đổi. Kết quả xét cả việc giữ lời lẫn tình trạng thực tế khi rời Sở.
+- **Chi phí.** Lượt 12, 17, 25, 33, 43 và 51 mở quyết định về nhà ở, gia đình, chăm mẹ, học tập và chuẩn bị nghỉ hưu. Tính tiền theo số tháng còn lại của từng cam kết. Từ tuổi 35 cộng 0,5 triệu mỗi tháng sinh hoạt, từ 50 cộng 1 triệu. Phần thiếu chuyển sang kỳ sau.
+- **Sức khỏe.** Khởi đầu 100/100. Từ năm thứ sáu, dưới 80 có thể xếp nghỉ để khám. Dưới 60 làm hồ sơ tốn thêm sức, dưới 40 bỏ nghỉ còn mất thành tích. Dưới 20 phải nghỉ điều trị. Cạn sức phải nhập viện và hoãn xét hết kỳ sau. Hồi phục luôn chịu giới hạn của trần sức hiện tại.
+- **Người chủ trì.** Lộc chú trọng tiến độ. Mai cần chứng cứ. Duy ưu tiên đi cơ sở. An quan tâm người mới. Hà trọng kỷ luật và uống trà. Lâm thích vận động đồng minh. Quỳnh cần người kế cận. Phúc chú trọng bàn giao. Đổi sếp vẫn giữ giới hạn lựa chọn rượu đã hình thành.
+- **Rời Sở.** Home cho phép kết thúc ở lượt đã chốt. Từ 45 tuổi có thể nhận kết nghỉ hưu sớm trong trò chơi. Kết quả lưu trên trình duyệt cho đến khi chốt lượt đầu của ván khác.

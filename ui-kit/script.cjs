@@ -5,14 +5,14 @@ const Service=require('./game.js');
 const fs=require('node:fs');
 const path=require('node:path');
 const speakers=Object.fromEntries(require('./manifest.json').items.filter(i=>i.group==='portrait').map(i=>[i.id,i.label]));
-const opening=choices=>'HX XR HR XR HX XR MX XR'.split(' ').map((pair,i)=>[pair,'ABCD'.indexOf(choices[i])]);
+const opening=choices=>'HX XR HR XR HX XR MX XR'.split(' ').map((pair,i)=>[pair,'ABCD'.indexOf(choices[i]),Service.office.invitations.includes(i+1)?'tea':null]);
 function manuscript(){
   const scenes=new Map(),endings=new Map(),dinners=new Map(),paths=Object.keys(Saga.paths);
   let seed=813;
   const random=n=>{seed=seed*16807%2147483647;return seed%n};
   for(let i=0;i<256;i++){
     const route=paths[i%4];
-    const first=['BABABDCA','BADABDCA','BADABCDA','BABABDCB'][i<5?0:i%4];
+    const first=['BABABDAA','BABABDDA','BADABCDA','BABABDCB'][i<5?0:i%4];
     let s=Saga.replay(opening(first),[0,4],[]).x;
     while(s.turn<=58){
       const t=s.turn;
@@ -31,15 +31,17 @@ function manuscript(){
         if(!branch.q.options.some(b=>b.id===o.id)&&!branch.extra.has(o.id))branch.extra.set(o.id,{o,s});
       }
       const legal=q.options.filter(o=>!o.disabled);
-      const selected=i<5?legal.find(o=>o.path===route||o.id==='project'||(i===4&&t===21&&o.id==='sign'))||legal[0]:legal[random(legal.length)];
-      s=Saga.choose(s,selected.id,keys);
+      const clean=legal.filter(o=>!o.take&&!o.spend);
+      const pool=i%3===0&&clean.length?clean:legal;
+      const selected=i<5?legal.find(o=>o.path===route||o.id==='project'||(i===4&&t===21&&o.id==='sign'))||legal[0]:pool[random(pool.length)];
+      s=Saga.choose(s,selected.id,keys,q.invite?.drinks?'tea':null);
     }
     const e=Saga.retirement(s);
     endings.set(e.key,e);
   }
   const lines=['# Kịch bản đến ngày trả chìa khóa · Lượt 9–58',
     '[Chương 1](chuong-1.md) · [Đường rẽ, phí và điểm khóa](su-nghiep.md#nga-re) · [Xem các kết](#ket-doi)',
-    'Bản đọc có tiết lộ nội dung. Cảnh chính đi từ ván C ở chương 1, chọn chuyên môn khi có thể, học đến 94 nghiệp vụ rồi xử lý hồ sơ. Các cảnh riêng của từng hướng, các lần khóa sớm và phương án gặp ở những ván khác được ghi kèm. Lời thoại, mức tiền, khả năng dự xét và phản ứng thay đổi theo ván. Các con số sau lựa chọn chỉ là tác động trực tiếp trong tình huống được trích. Xếp lịch, lương, sinh hoạt, giới hạn chỉ số và kết luận thanh tra tính riêng.',
+    'Bản đọc có tiết lộ nội dung. Cảnh chính đi từ ván C ở chương 1, giữ trà ở các bữa gặp, chọn chuyên môn khi có thể, học đến 94 nghiệp vụ rồi xử lý hồ sơ. Các cảnh riêng của từng hướng, các lần khóa sớm và phương án gặp ở những ván khác được ghi kèm. Lời thoại, mức tiền, khả năng dự xét và phản ứng thay đổi theo ván. Các con số sau lựa chọn chỉ là tác động trực tiếp trong tình huống được trích. Xếp lịch, lương, sinh hoạt, giới hạn chỉ số và kết luận thanh tra tính riêng.',
     'Chuyển nhanh tới '+[9,17,25,33,41,49,57].map(n=>'[lượt '+n+'](#canh-'+n+')').join(' · ')+'.'];
   const variant={
     9:'Nếu 3B hoặc 3D đi cùng 6C, đọc phần giải trình trước. Khi không có 7C, người gọi tùy vào khoản 3D và ai nhận chìa khóa.',
@@ -59,7 +61,7 @@ function manuscript(){
     38:'Bên hội đồng, đại diện dân và nhân chứng độc lập có quyền khác nhau ở lượt 50.',
     40:'Muốn dự vòng toàn ngành cần từng thi cấp tỉnh ở lượt 32. Ngày thi trùng lịch ứng cử. Yến dùng lại bài giải ở lượt 49 và 57.',
     41:'Bắt đầu một trong bốn việc dài hạn. Nếu đang từ phó giám đốc trở lên và không ghi đủ đơn ở lượt 30, còn có đề nghị của anh Tuấn.',
-    42:'Người nhờ theo cấp bậc lần lượt là chị Oanh, Nam, anh Dũng, anh Đức xin ghế phó và anh Đức xin ghế giám đốc. Mức tiền tương ứng là 3, 36, 100, 264 và 420 triệu.',
+    42:'Người nhờ theo cấp bậc lần lượt là chị Oanh, Nam, anh Dũng, anh Đức xin ghế phó và anh Đức xin ghế giám đốc. Mức tiền tương ứng là 3, 36, 100, 360 và 750 triệu.',
     46:'Chọn đầu mối duy nhất đến ngày nghỉ. Ở lượt 49, lịch đầu tiên do đầu mối ấy định.',
     49:'Đầu mối ở lượt 46 quyết định nội dung giáo án. Tự kèm Yến vào buổi tối đánh đổi sức khỏe và thời gian gia đình.',
     50:'Lượt 34 quyết định tình trạng bản gốc. Lượt 38 quyết định quyền truy cập. Nếu dự án còn sống, có thể dùng kết quả ở lượt 41 và 44.',
@@ -76,11 +78,6 @@ function manuscript(){
     lines.push('<a id="canh-'+t+'"></a>\n### Lượt '+t+' · '+main.q.title);
     lines.push('*'+(24+main.s.time/12).toLocaleString('vi-VN')+' tuổi khi mở cảnh · '+Saga.duration(t)+' tháng · '+Saga.chair(t)+' chủ trì ban.*');
     if(variant[t])lines.push('**Theo hồ sơ.** '+variant[t]);
-    for(const {meal,t:when,rank} of dinners.values()){
-      if(when!==t)continue;
-      lines.push('**Ngoài giờ · '+meal.title+'** _Một ván ở bậc '+Service.ranks[rank].toLowerCase()+'._ '+meal.text);
-      lines.push(meal.options.map(o=>'- **'+o.label+'.** '+o.result+' _'+o.hint+'_').join('\n'));
-    }
     for(const {s,q,extra} of branches.values()){
       if(branches.size>1)lines.push('#### '+([28,36].includes(t)?s.locked?'Đã khóa từ trước':'Còn quyền đổi':Saga.paths[s.path][0])+' · '+q.title);
       lines.push('> **'+speakers[q.who]+'** — '+q.quote,q.story);
@@ -96,9 +93,14 @@ function manuscript(){
         lines.push('**Ba việc dài hạn còn lại**\n\n'+other.join('\n'));
       }
     }
+    for(const {meal,t:when,rank} of dinners.values()){
+      if(when!==t)continue;
+      lines.push('**Ngoài giờ · '+meal.title+'** _Một ván ở bậc '+Service.ranks[rank].toLowerCase()+'._ '+meal.text);
+      lines.push(meal.options.map(o=>'- **'+o.label+'.** '+o.result+' _'+o.hint+'_').join('\n'));
+    }
   }
   lines.push('<a id="ket-doi"></a>\n## Mười hai kết chính',
-    'Nếu đã có ít nhất hai kết luận sai phạm, còn nợ thu hồi hoặc thời hạn đình xét chạm lượt 58, đọc kết thứ ba. Nếu không, đọc kết đầu khi đã hoàn thành việc dài hạn hoặc đạt điều kiện riêng của hướng. Các trường hợp còn lại đọc kết thứ hai.');
+    'Nếu có dấu vết nhận tiền, xin ưu ái, hứa can thiệp hoặc đã có ít nhất hai kết luận sai phạm, còn nợ thu hồi hoặc thời hạn đình xét chạm lượt 58, đọc kết thứ ba. Nếu không, đọc kết đầu khi đã hoàn thành việc dài hạn hoặc đạt điều kiện riêng của hướng. Các trường hợp còn lại đọc kết thứ hai.');
   for(const key of paths){
     lines.push('### '+Saga.paths[key][0]);
     for(let i=0;i<3;i++){

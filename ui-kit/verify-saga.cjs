@@ -14,7 +14,7 @@ const plan=(s,keys=['R','X'])=>Saga.prepare(s,keys);
 const one=(s,id,keys)=>Saga.choose(s,id,keys);
 const find=(s,id)=>plan(s).options.find(o=>o.id===id);
 const paths=Object.keys(Saga.paths);
-const pace=s=>s.sheet.n<94?['R','H']:['R','X'];
+const pace=s=>[29,30,36,37,38,39].includes(s.turn)?['R','B']:s.sheet.n<94?['R','H']:['R','X'];
 function reach(s,turn,guide={},calendar=pace){
   while(s.turn<turn){
     const keys=calendar(s),q=plan(s,keys);
@@ -23,7 +23,7 @@ function reach(s,turn,guide={},calendar=pace){
   }
   return s;
 }
-assert.equal(start().sheet.t,45);
+assert.equal(start().sheet.t,165);
 assert.match(plan(start()).story,/36 triệu/);
 assert.match(plan(start('BADABCDA')).story,/giải trình/);
 assert.throws(()=>Saga.retirement(start()));
@@ -78,21 +78,21 @@ const director=reach(start(),41,{13:'lead',20:'lead',28:'lead',30:'defer',36:'le
 assert.equal(director.rank,4);
 assert(!find(reach(start(),41,{30:'count'}),'contract'));
 const offers=reach(director,43,{41:'contract',42:'take'});
-assert.equal(offers.received-director.received,870);
-assert.equal(offers.wage-director.wage,360);
+assert.equal(offers.received-director.received,1650);
+assert.equal(offers.wage-director.wage,456);
 assert.match(plan(offers).story,/can nước/);
 assert.equal(reach(offers,59).rotations,2);
 const alternative=reach(start('BADABCDA'),59,{16:'mentor',24:'train',32:'desk',40:'teach',48:'near',52:'end',56:'joint'});
 assert.equal(alternative.rank,0);
 assert.equal(alternative.time,432);
-assert.equal(alternative.wage,36*108);
+assert.equal(alternative.wage,36*132);
 const fiscal=reach(start(),14);
 const flagged={...fiscal,risk:9,received:500,sheet:{...fiscal.sheet,t:2,reserve:2}};
 const levy=one(flagged,'protect');
 assert.equal(levy.sheet.t,0);
 assert.equal(levy.due+levy.returned,500);
 assert(!find(reach(levy,16,{},()=>['R','X']),'run'));
-assert.equal(plan(one(reach(one(main,'copy'),15), 'rush')).planned.chair,0);
+assert.equal(plan(one(reach(one(main,'copy'),15), 'rush')).planned.chair,1);
 
 // Explore full, legal careers from several chapter-1 outcomes. Stable seed, no
 // randomness in the game. Money, dates and irreversible decisions are invariants.
@@ -100,7 +100,7 @@ const endings=new Set(),scenes=new Set(),posts=new Set();
 let seed=813;
 const random=n=>{seed=seed*16807%2147483647;return seed%n};
 for(let trial=0;trial<512;trial++){
-  const source=['BABABDCA','BADABDCA','BADABCDA','BABABDCB'][trial%4];
+  const source=['BABABDAA','BABABDDA','BADABCDA','BABABDCB'][trial%4];
   let x=start(source);
   const initial=JSON.stringify(x);
   while(x.turn<=58){
@@ -118,7 +118,9 @@ for(let trial=0;trial<512;trial++){
     }
     const menus=Choices.group(q.options.map(o=>o.id),Choices.rule(x.turn));
     assert.deepEqual(menus.flatMap(m=>m.indices).sort(),q.options.map((o,i)=>i));
-    const chosen=options[random(options.length)];
+    const clean=options.filter(o=>!o.take&&!o.spend);
+    const pool=trial%3===0&&clean.length?clean:options;
+    const chosen=pool[random(pool.length)];
     const next=one(x,chosen.id,keys);
     assert.equal(next.log.at(-1).forced,options.length===1);
     const report=next.log.at(-1).report;
@@ -129,7 +131,7 @@ for(let trial=0;trial<512;trial++){
     for(const e of calendar){
       assert(e.text&&e.why&&!/undefined|NaN/.test(e.text+e.why));
     }
-    assert.equal(report.end.t,report.settled.t+(report.wage-report.living)*report.span/12-report.returned);
+    assert.equal(report.end.t,report.settled.t+(report.wage-report.living)*report.span/12-report.returned-report.household.paid);
     if(x.locked){
       assert.equal(x.path,next.path);
       assert.equal(x.locked,next.locked);

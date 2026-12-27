@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Thành tích">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 14H6Q6 34 23 34M47 14H58Q58 34 41 34" fill="none" stroke="#30231f" stroke-width="9"/>
+    <path d="M17 14H6Q6 34 23 34M47 14H58Q58 34 41 34" fill="none" stroke="#ffbf35" stroke-width="3.4"/>
+    <path d="M27 35H37V43L44 49H20L27 43Z" fill="#ffbf35" stroke="#30231f" stroke-width="3.5"/>
+    <path d="M15 8H49Q49 40 32 40Q15 40 15 8Z" fill="#ffbf35" stroke="#30231f" stroke-width="4"/>
+    <path d="M46 10Q43 30 27 36Q44 43 47 10" fill="#dc741d"/>
+    <path d="M21 14l1 7" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+    <path d="M32 13 35 18 41 19 36 23 37 29 32 27 27 29 28 23 23 19 29 18Z" fill="#994719"/>
+    <rect x="16" y="48" width="32" height="9" rx="2" fill="#a85a32" stroke="#30231f" stroke-width="4"/>
+    <rect x="24" y="50" width="16" height="5" rx="1" fill="#ffbf35"/>
+  </g>
+</svg>

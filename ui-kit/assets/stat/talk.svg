@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Ngoại giao">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 7H47Q59 7 59 20V34Q59 47 47 47H32L17 57 19 47Q5 47 5 34V20Q5 7 17 7Z" fill="#56adf1" stroke="#30231f" stroke-width="4"/>
+    <path d="M8 34Q10 39 20 39H46Q55 39 57 27V34Q57 45 46 45H31L20 53 23 45H18Q8 45 8 34Z" fill="#2867b7"/>
+    <path d="M12 19q1-6 8-6h8" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+    <circle cx="19" cy="27" r="4.2" fill="#fff5cc" stroke="#30231f" stroke-width="2.1"/>
+    <circle cx="32" cy="27" r="4.2" fill="#fff5cc" stroke="#30231f" stroke-width="2.1"/>
+    <circle cx="45" cy="27" r="4.2" fill="#fff5cc" stroke="#30231f" stroke-width="2.1"/>
+  </g>
+</svg>

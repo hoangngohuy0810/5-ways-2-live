@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Rủi ro">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 9Q32 0 37 9L59 48Q63 56 53 56H11Q1 56 5 48Z" fill="#ffbf35" stroke="#30231f" stroke-width="4"/>
+    <path d="M36 11 57 49Q60 54 53 54H10L12 49H49Q51 49 50 45Z" fill="#dc741d"/>
+    <path d="M13 44 27 19" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+    <path d="M28 24Q28 20 32 20T36 24L35 36Q32 39 29 36Z" fill="#30231f" stroke="#30231f" stroke-width="1"/>
+    <circle cx="32" cy="44" r="4.1" fill="#30231f"/>
+  </g>
+</svg>

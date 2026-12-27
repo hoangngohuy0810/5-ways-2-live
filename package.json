@@ -1,0 +1,11 @@
+{
+  "name": "5-ways-2-live",
+  "private": true,
+  "scripts": {
+    "dev": "sirv ui-kit --dev --host 127.0.0.1 --port 5173",
+    "test": "node ui-kit/verify.cjs"
+  },
+  "devDependencies": {
+    "sirv-cli": "3.0.1"
+  }
+}

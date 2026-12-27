@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Chuyên môn">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="21" y="7" width="22" height="14" rx="5" fill="#ffdc98" stroke="#30231f" stroke-width="4"/>
+    <rect x="6" y="17" width="52" height="38" rx="5" fill="#b96538" stroke="#30231f" stroke-width="4"/>
+    <path d="M9 35H55V45Q35 49 9 45Z" fill="#8f4327"/>
+    <path d="M6 31V20Q6 16 11 16H53Q58 16 58 20V31Q32 42 6 31Z" fill="#e08a42" stroke="#30231f" stroke-width="3.8"/>
+    <path d="M13 22h20" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+    <rect x="26" y="29" width="12" height="14" rx="2" fill="#ffbf35" stroke="#30231f" stroke-width="3.3"/>
+    <path d="M30 34h4" fill="none" stroke="#fff5cc" stroke-width="2"/>
+  </g>
+</svg>

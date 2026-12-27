@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Tiền bạc">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="34" width="34" height="19" rx="7" fill="#dc741d" stroke="#30231f" stroke-width="4"/>
+    <rect x="6" y="24" width="34" height="19" rx="7" fill="#ffbf35" stroke="#30231f" stroke-width="3.5"/>
+    <rect x="6" y="14" width="34" height="19" rx="7" fill="#dc741d" stroke="#30231f" stroke-width="3.5"/>
+    <path d="M6 18C6 7 40 7 40 18S6 29 6 18Z" fill="#ffbf35" stroke="#30231f" stroke-width="3.6"/>
+    <path d="M13 17q8-4 17-2" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+    <circle cx="41" cy="40" r="18" fill="#ffbf35" stroke="#30231f" stroke-width="4"/>
+    <circle cx="41" cy="40" r="12" fill="none" stroke="#dc741d" stroke-width="3"/>
+    <path d="M41 31 44 36 50 37 45 41 46 47 41 45 36 47 37 41 32 37 38 36Z" fill="#a65419"/>
+    <path d="M28 36q2-7 10-9" fill="none" stroke="#fff5cc" stroke-width="3.2"/>
+  </g>
+</svg>

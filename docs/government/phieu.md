@@ -16,7 +16,7 @@ Khoanh hai điều trong sáu điều sau. Ổn định · Thu nhập · Quyền
 
 | Lượt | Còn | Lịch | Chọn | Tiền T | Sức S | Năng lực N | Ghi nhận G | Tháng đã làm | Ai chịu hậu quả? |
 |---|---|---|---|---|---|---|---|---|---|
-| Gốc | 7 | — | — | 30 | 72 | 40 | 10 | 0 | |
+| Gốc | 7 | — | — | 30 | 100 | 40 | 10 | 0 | |
 | [1](chuong-1.md#luot-1) | 7 | | | | | | | 6 | |
 | [2](chuong-1.md#luot-2) | 6 | | | | | | | 12 | |
 | [3](chuong-1.md#luot-3) | 5 | | | | | | | 18 | |
@@ -92,7 +92,7 @@ Tra [bảng trọng số](cong-danh.md). Lưu riêng số liên lạc từ 0 t�
 | 6 | Mai 0/1 | Vân 1/1 | Khang 1/0 | Mai 1/1 |
 | 7 | Lộc 2/0 | Mai 2/1 | — | Vân 0/2 |
 
-Sau lịch ở 2, 5, 7, tính [bữa ngoài giờ](su-nghiep.md#ban-nhau). Người mời lần lượt là anh Lộc, Khang, chị Mai. Về nhà trừ 1 liên lạc với người mời. Uống cộng 2 với người mời và 2 với anh Lộc, riêng lượt 2 người thứ hai là Khang. Trà cộng 1 với người mời. Thanh toán cộng 1 với người mời và 3 với mối ít liên lạc nhất ngoài anh Lộc và người mời. Nếu hòa chọn người quen trước, không có ai thì cộng cho anh Lộc. Ghi chi phí lũy kế và trần sức còn lại.
+Sau quyết định chính ở lượt 2, 5 và 7, ghi [cách dự tiệc](su-nghiep.md#ban-nhau), số lần liên tiếp, chi phí và trần sức còn lại. Mỗi tháng cập nhật phần tích lũy sức khỏe và liên lạc với người chủ trì.
 
 ## Chốt ván hoặc tạm dừng
 

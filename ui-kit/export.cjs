@@ -10,7 +10,7 @@ if(!output||!output.endsWith('.html')||path.resolve(output)===path.join(__dirnam
 }
 let html=load('index.html');
 const manifest=JSON.parse(load('manifest.json'));
-const images=Object.fromEntries(manifest.items.map(({file})=>[file,data(file,'image/webp')]));
+const images=Object.fromEntries(manifest.items.map(({file})=>[file,data(file,file.endsWith('.svg')?'image/svg+xml':'image/webp')]));
 const fontCSS=load('assets/fonts/fonts.css').replace(/url\(\.\/([^)]+)\)/g,(_,file)=>
   'url("'+data('assets/fonts/'+file,'font/woff2')+'")');
 const licenses=['bungee','be-vietnam-pro'].map(name=>load('assets/fonts/'+name+'-LICENSE.txt')).join('\n\n');

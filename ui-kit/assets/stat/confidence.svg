@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Tín nhiệm cá nhân">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="27" cy="30" r="23" fill="#ffbf35" stroke="#30231f" stroke-width="4"/>
+    <path d="M10 45Q13 32 27 32T45 45Q28 61 10 45Z" fill="#56adf1" stroke="#30231f" stroke-width="3.4"/>
+    <circle cx="27" cy="24" r="10" fill="#fff5cc" stroke="#30231f" stroke-width="3.4"/>
+    <circle cx="46" cy="44" r="13" fill="#45c795" stroke="#30231f" stroke-width="3.7"/>
+    <path d="M39 44l5 5 9-11" fill="none" stroke="#30231f" stroke-width="5.8"/>
+    <path d="M39 44l5 5 9-11" fill="none" stroke="#fff5cc" stroke-width="3.4"/>
+  </g>
+</svg>

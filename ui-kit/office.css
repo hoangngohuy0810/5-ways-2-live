@@ -3,17 +3,13 @@
 .table-invite small {display:block;margin-top:2px}
 .table-mini {width:82px;object-fit:cover;align-self:center;aspect-ratio:1.43;border-radius:5px;flex:none}
 .table-invite .icon {margin-left:auto;--size:24px}
-.afterhours,.network-log {display:grid;gap:10px;color:#412d20}
+.afterhours {display:grid;gap:10px;color:#412d20}
 .dinner-photo {position:relative;overflow:hidden;border:2px solid #392217;border-radius:8px}
 .table-art {width:100%;aspect-ratio:3.45;object-fit:cover;object-position:50% 40%}
 .dinner-photo span {position:absolute;bottom:6px;left:8px;font:400 .86em var(--display);background:#862527;color:#fff6d7;padding:5px 10px;transform:rotate(-2deg);border:2px solid #361d0f}
 .after-stats {display:flex;align-items:center;gap:8px;font-weight:800;color:var(--jade);font-size:.91em}
 .after-stats .icon {--size:26px}
 .afterhours .life-options button {padding-block:4px}
-.network-log h3 {font-size:1.07em;color:#784230;margin-top:6px}
-.ties {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
-.ties span {display:flex;align-items:center;gap:7px;font-size:.88em}
-.ties .portrait {--size:42px}
 .ballot {border-block:1px dashed #8d593c;padding:10px 0;margin:8px 0;width:100%;text-align:left;color:#153f31;font-size:.93em}
 .ballot summary {cursor:pointer;font-weight:800;padding:4px 0}
 .ballot>div {display:grid;grid-template-columns:1.4fr 1fr .61fr;align-items:center;gap:6px;font-size:.88em;padding:3px 0}
@@ -24,7 +20,6 @@
 .return-price::after {display:block;content:'';clear:both}
 @container modal (width < 520px) {
   .table-art {aspect-ratio:2.15}
-  .ties {grid-template-columns:1fr}
   .afterhours {font-size:.92em;gap:8px}
   .afterhours .life-options button {padding:7px 6px;gap:5px}
   .afterhours .life-options .key {--height:35px;--touch:35px;padding:5px 7px 8px}
@@ -33,3 +28,53 @@
   .table-invite {font-size:.86em!important;gap:7px!important}
   .table-mini {width:60px}
 }
+
+/* Dinner choices show immediate changes separately from the monthly rate. */
+.drinks .work-done,.drinks .dinner-boss,.dinner-boss span,.habit-rate,.month-habit {
+  display:flex;gap:5px;align-items:center;flex-wrap:wrap
+}
+.drinks .work-done {font-size:.88em;border-bottom:1px dashed #987253;padding-bottom:7px;flex-wrap:nowrap}
+.drinks .work-done .icon {--size:23px;flex:none}
+.drinks .table-art {aspect-ratio:4.9}
+.dinner-boss {font-size:.9em;font-weight:800;color:#075c48}
+.dinner-boss span {margin-left:auto}
+.dinner-boss .icon {--size:21px}
+.dinner-boss .portrait {--size:32px}
+.drinks .habit-note,.drink-pick {font-size:.88em;line-height:1.4}
+.drinks .habit-note,.drink-pick strong {color:#932e21;font-weight:700}
+.drinks .drink-icon {width:42px;flex:none}
+.drinks .life-options button>span {flex:1;min-width:0}
+.drinks .at-table {display:inline-flex;vertical-align:middle;margin-inline-start:8px}
+.drinks .change-row,.month-habit .change-row {margin:0}
+.drinks .change-token,.month-habit .change-token {font-size:.85rem;min-height:21px;padding:1px 3px}
+.drinks .change-token :is(.icon,.effect-face),.month-habit .change-token :is(.icon,.effect-face) {width:17px;height:17px}
+.drinks .habit-rate {font-weight:700}
+.habit-rate>span {display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.drinks .habit-rate {column-gap:10px}
+.drinks .popup-actions .btn {--type:clamp(.76rem,3.5cqw,.98rem)}
+.drink-pick:empty {display:none}
+.drink-pick>div {display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin:4px 0}
+.drinks .popup-actions {margin:0}
+.habit-recap small,.month-habit {margin-top:5px;font-weight:700;font-size:.87em}
+.habit-recap small {display:block;color:#135542}
+@container modal (width < 520px){
+  .drinks .drink-icon {width:32px}
+  .drinks .table-art {aspect-ratio:3.7}
+  .drinks .at-table {margin-left:4px}
+  .drinks .life-options .change-token {gap:1px;padding-inline:2px;font-size:.8rem}
+  .drinks .life-options .change-row {gap:3px}
+  .drinks .life-options small {line-height:1.3}
+  .drinks .habit-rate {column-gap:7px}
+  .drinks .life-options button {padding:6px}
+  .drinks .life-options small {font-size:.9em}
+  .drinks .dinner-boss {gap:3px;font-size:.82em}
+  .drinks .dinner-boss .portrait {--size:24px}
+  .drinks .dinner-boss .icon {--size:17px}
+}
+
+.ongoing {margin:10px auto;padding:6px 0;border-block:1px dashed #96704d;text-align:center;color:#56351e;font-size:.86em}
+.ongoing .habit-rate {justify-content:center;column-gap:12px;margin-top:3px}
+.ongoing .change-row {margin:0}
+
+.limit-warning {display:flex;align-items:center;gap:5px;color:#942813;margin:5px 0;font-size:.95em}
+.limit-warning .icon {--size:21px;flex:none}

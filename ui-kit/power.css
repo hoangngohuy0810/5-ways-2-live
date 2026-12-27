@@ -6,14 +6,12 @@
   padding:6px 12px; background:linear-gradient(105deg,#fff9eaea,#ffedc89e);
 }
 .kit :is(.rank-list,.power-choices) button:hover {background:#ffda89}
-.rank-list .icon {margin-left:auto; --size:24px}
+.rank-list .icon:last-child {margin-left:auto; --size:24px}
 .rank-list .portrait {--size:60px}
 .rank-list small,.power-report small {display:block; color:#694a36; line-height:1.42; margin-top:2px}
-.power-head,.power-meters,.network-lead,.money-log>div {display:flex; align-items:center; justify-content:space-between; gap:7px}
+.power-head,.network-lead {display:flex; align-items:center; justify-content:space-between; gap:7px}
 .power-head {background:#095848; color:#fff6e0; border-radius:6px; padding:8px 13px; font-weight:800; flex-wrap:wrap}
 .power-head :last-child {color:#ffda77}
-.power-meters {font-size:.85em; flex-wrap:wrap; padding-inline:6px}
-.power-meters span:last-child {color:#982420}
 .power-last {font-size:.88em; border-block:1px dashed #8e684c; padding-block:8px}
 .power-report h3 {font-size:clamp(1.07em,4.3cqw,1.43em); color:#714120}
 .network-card {display:flex; gap:12px; align-items:center; padding-block:6px}
@@ -25,11 +23,8 @@
 .kit .power-choices .key {--height:46px; font:400 1em var(--display)}
 .power-report details {font-size:.9em; border-top:1px dashed #86634b}
 .power-report summary {cursor:pointer; font-weight:800; color:#125646; padding:10px 2px}
-.money-log>div {padding:5px 0; border-bottom:1px solid #4b30172e}
-.money-log>div:last-child {color:#084f3b; font-weight:800; margin-bottom:8px}
 @container modal (width<520px){
   .power-report {font-size:.92em}
-  .power-meters {display:grid; grid-template-columns:1fr 1fr; gap:3px}
   .power-head {padding:7px 9px; font-size:.9em}
   .network-card .portrait,.rank-list .portrait {--size:50px}
   .network-card {gap:7px}
@@ -37,5 +32,5 @@
   .network-lead>strong {display:block; text-align:left; font-size:1em; transform:none}
   .kit .rank-list button,.kit .power-choices button {padding:7px; gap:6px}
   .kit .power-choices .key {--touch:37px; --height:37px; padding:5px 8px 9px}
-  .rank-list .icon {display:none}
+  .rank-list .icon:last-child {display:none}
 }

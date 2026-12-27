@@ -14,11 +14,11 @@
 
 ## Chơi trên trình duyệt
 
-[Chơi ngay trên GitHub Pages](https://hoangngohuy0810.github.io/5-ways-2-live/) hoặc tải repo và mở `ui-kit/index.html`. Chọn **Bắt đầu → Làm nhà nước** để đi từ chuyên viên 24 tuổi đến ngày nghỉ hưu 60 tuổi. Có thể chọn hai ưu tiên trước lượt đầu. Tại tổng kết lượt 8, chọn **Chơi tiếp · Lượt 9**. Đến lượt 13, bạn phải chọn công việc sẽ gắn với tên mình.
+[Chơi ngay trên GitHub Pages](https://hoangngohuy0810.github.io/5-ways-2-live/) hoặc tải repo và mở `ui-kit/index.html`. Chọn **Bắt đầu → Làm nhà nước** để đi từ chuyên viên 24 tuổi đến ngày nghỉ hưu 60 tuổi. Xem bối cảnh, chọn hai ưu tiên rồi gặp đồng nghiệp trước khi xếp lịch. Tại tổng kết lượt 8, chọn **Chơi tiếp · Lượt 9**. Đến lượt 13, bạn phải chọn công việc sẽ gắn với tên mình.
 
 - Ở lượt 3, chọn ai được gọi trước. Nếu ưu tiên chị Oanh, bạn mới quyết định trả lại hay nhận phong bì. Mỗi lượt chỉ chốt một quyết định.
-- **Xếp lịch → So sánh lợi và hại** cho biết ai có thể giúp bạn, bạn bỏ lỡ việc gì và khi nào đổi người chủ trì. Mở **Bảng quan hệ** ngay trong lịch để đối chiếu các phe, tín nhiệm và liên lạc.
-- Khi chọn cách ứng xử ở bàn nhậu, bạn thấy ngay số tiền, sức, trần hồi sức và những mối quan hệ vừa thay đổi. **Đối chiếu từng bước** tách riêng cả lương, sinh hoạt và thanh tra.
+- **Xếp lịch → So sánh lợi và hại** cho biết ai có thể giúp bạn, bạn bỏ lỡ việc gì và khi nào đổi người chủ trì. Mở **Sơ đồ quan hệ** ngay trong lịch rồi bấm vào tên để xem tín nhiệm và mức liên lạc.
+- Xếp lịch rồi xử lý hồ sơ. Nếu có lời mời tan ca, chọn [cách dự tiệc](docs/government/su-nghiep.md#ban-nhau) và chốt lượt. **Đối chiếu từng bước** tách thay đổi tại bàn, tiếp khách hằng tháng, lương, sinh hoạt và thanh tra.
 - [Chuyện từng tháng](docs/government/chi-so.md#dien-bien) kể lại 6 hoặc 12 tháng sau mỗi quyết định. Cuối năm thứ 5 có thông báo về quyết định bổ nhiệm anh Lộc và người nhận ghế tổ trưởng.
 - **Cài đặt → Âm thanh văn phòng** cho phép tắt tiếng hoặc đổi âm lượng. Chọn đáp án gõ một phím, xếp xong lịch nghe một nhịp gõ ngắn, mở sổ có tiếng giấy. Game chạy cả khi không có mạng.
 - [Chuyện ngoài giờ](docs/government/su-nghiep.md#ban-nhau) bắt đầu ở lượt 2. Ai còn nghe máy khi bạn cần người ký? [Phiếu xét chức](docs/government/cong-danh.md) dành 30 điểm cho chuyên môn và 70 điểm cho ngoại giao, quan hệ, phán đoán, hậu thuẫn và tiền.
@@ -26,7 +26,16 @@
 - [Đọc kịch bản lượt 9–58](docs/government/kich-ban.md) gồm lời thoại, lựa chọn, hậu quả và 12 kết chính. Quyết định hôm nay có thể thay đổi quyền lên tiếng trong cuộc họp nhiều năm sau.
 - Sau khi trả chìa khóa ở tuổi 60, xem biểu đồ radar **8 trục hành vi** hoặc mở **5 hướng nghề** để so phong cách làm việc với từng vị trí đầu nghề. Số trong vòng tròn nằm ngay trên đỉnh của đa giác xanh. Điểm 50 nằm giữa tâm và viền lưới. Màn hình chỉ hiển thị kết quả tổng hợp. [Quy ước thiết kế](docs/core/cuoc-doi.md#phong-cach) giải thích cách đọc kết quả.
 - [Sau cánh cửa](docs/government/cong-danh.md#sau-canh-cua) là chế độ thử nhanh từng chức vụ, mở bằng **Thử chức vụ** hoặc **Thử bản rút gọn**. Bốn nghề ngoài nhà nước vẫn có cảnh mở đầu riêng.
-- [Hướng dẫn UI kit](ui-kit/README.md) có cách mở và xuất bản ngoại tuyến cùng 93 hình và 7 mẫu âm thanh.
+- [Hướng dẫn UI kit](ui-kit/README.md) có cách mở và xuất bản ngoại tuyến cùng 93 hình WebP, 24 icon chỉ số SVG và 7 mẫu âm thanh.
+
+## Chạy thử trên máy
+
+Từ thư mục gốc dự án, dùng Node.js 18 trở lên và npm. Chạy `npm ci` lần đầu hoặc khi `package-lock.json` thay đổi, sau đó chạy `npm run dev`.
+
+- [Chơi game](http://127.0.0.1:5173/?solo=1) ẩn thanh công cụ.
+- [Mở bộ giao diện](http://127.0.0.1:5173/) để chuyển màn hình và thử các kích thước thiết bị.
+
+Giữ cửa sổ terminal mở khi chơi. Sau khi sửa mã, tải lại trang để xem thay đổi. Nhấn `Ctrl+C` để dừng máy chủ. Dùng `npm test` để chạy bộ kiểm thử.
 
 ## Thử một ván trên giấy
 

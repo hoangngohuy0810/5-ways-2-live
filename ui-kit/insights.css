@@ -6,15 +6,15 @@
 .stat .gain {color:#74efb7}
 .stat .loss {color:#ffab95}
 .kit .stat b {white-space:nowrap}
-.receipt,.factions {display:grid;gap:12px;color:#392d23;font-size:.96em;text-align:left;line-height:1.52}
-.receipt-head,.chair-info {display:flex;align-items:center;gap:14px;padding:11px 14px;border-radius:9px;color:#fff9e4;background:#10483c;box-shadow:0 3px 0 #392f1d}
+.receipt {display:grid;gap:12px;color:#392d23;font-size:.96em;text-align:left;line-height:1.52}
+.receipt-head {display:flex;align-items:center;gap:14px;padding:11px 14px;border-radius:9px;color:#fff9e4;background:#10483c;box-shadow:0 3px 0 #392f1d}
 .receipt-head .table-mini {width:26%;aspect-ratio:1.37}
-.receipt-head .portrait,.chair-info .portrait {--size:74px;flex:none}
-.receipt-head b,.chair-info b {display:block;font-size:1.15em;line-height:1.35}
-.receipt-head small,.chair-info small {display:block;font-size:.78em;color:#ffcd72;font-weight:900;letter-spacing:.04em;margin-bottom:3px}
-.receipt-head span,.chair-info span {font-size:.89em}
-.receipt .carry,.factions .legend {border-left:4px solid #c8802b;padding:7px 12px;background:#fff5dd9e;font-size:.91em}
-.receipt .popup-actions,.factions .popup-actions {margin-top:4px}
+.receipt-head .portrait {--size:74px;flex:none}
+.receipt-head b {display:block;font-size:1.15em;line-height:1.35}
+.receipt-head small {display:block;font-size:.78em;color:#ffcd72;font-weight:900;letter-spacing:.04em;margin-bottom:3px}
+.receipt-head span {font-size:.89em}
+.receipt .carry {border-left:4px solid #c8802b;padding:7px 12px;background:#fff5dd9e;font-size:.91em}
+.receipt .popup-actions {margin-top:4px}
 .receipt>small,.ledger-detail small {font-size:.86em;color:#684831}
 .cascade {background:#fdf6e6;border:1px solid #bd9775;border-radius:8px;overflow:hidden}
 .cascade strong {display:block;padding:8px 12px}
@@ -26,8 +26,8 @@
 .delta-row span:nth-child(2) {white-space:nowrap}
 .delta-row i {color:#90724c;font-style:normal}
 .delta-row strong {text-align:center;padding:2px 6px;border-radius:5px}
-.delta-row strong.good,.flag-change.good {background:#ddf2dd}
-.delta-row strong.bad,.flag-change.bad {background:#fbe0d6}
+.delta-row strong.good {background:#ddf2dd}
+.delta-row strong.bad {background:#fbe0d6}
 .shift-report,.yearbook,.preview-delta,.alignments {font-size:.92em;text-align:left;margin:12px 0;line-height:1.44}
 .shift-report h3 {font:400 1em var(--display);color:#4e3423;margin:12px 0 6px}
 .shift-report h4 {font:800 .97em var(--body);margin:8px 0 4px}
@@ -59,26 +59,12 @@
 .month-list li>span {font-size:.86em;font-weight:700;color:#865126}
 .month-list li b {color:#0c5847}
 .effect-flags {display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
-.flag-change {font-size:.92em;border-radius:5px;padding:3px 6px;font-weight:600}
 .preview-delta,.alignments {padding:9px 11px;background:#fff8e7b8;border:1px dashed #886a48;border-radius:8px}
 .preview-delta small {font-size:.93em;display:block;margin-top:6px}
 .align-head {display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
 .alignments p {margin:3px 0}
 .alignments .cost {color:#902a1d}
 .alignments article {border-top:1px dashed #ae8b64;padding:7px 0}
-.factions>section {border-radius:8px;overflow:hidden;border:1px solid #b69a74;background:#fff9e9c2}
-.factions h3 {padding:7px 10px;color:#fff6df;background:#26544b;font:400 1.02em var(--display)}
-.factions section>p {padding:8px 10px;font-size:.92em}
-.factions table {width:100%;border-collapse:collapse;font-size:.93em}
-.factions th,.factions td {padding:6px 8px;text-align:center}
-.factions thead {background:#eee1c8;font-size:.88em}
-.factions thead th:first-child {text-align:left}
-.factions tbody th {display:flex;align-items:center;text-align:left;gap:8px}
-.factions tbody tr+tr {border-top:1px dashed #b69a74}
-.factions tbody td {font-weight:800;width:17%}
-.factions th small {display:block;font-size:.91em;color:#694c33;font-weight:500}
-.factions th em {color:#8f3021;font-style:normal;font-size:.83em;display:block}
-.factions .portrait {--size:44px;flex:none}
 .bond-bar {display:flex;gap:2px;justify-content:center;margin-top:4px}
 .bond-bar i {height:5px;background:#dac6a5;flex:1;max-width:14px;border-radius:2px}
 .bond-bar .on {background:#158162}
@@ -86,11 +72,7 @@
 .kit .outcome>.portrait {--size:68px}
 .kit .outcome h1 {margin-top:7px}
 @container modal (width < 520px) {
-  .factions,.receipt {font-size:.9em;gap:9px}
-  .receipt-head,.chair-info {padding:8px;gap:8px}
-  .factions th,.factions td {padding:6px 4px}
-  .factions .portrait {--size:32px}
-  .factions tbody th {gap:5px}
+  .receipt-head {padding:8px;gap:8px}
   .alignments {padding:9px}
   .delta-row {font-size:.95em;padding:5px 6px;gap:5px}
   .appointment .portrait {--size:48px}
@@ -105,8 +87,6 @@
 }
 @container (width < 430px) {
   .stat em {font-size:.61em}
-  .stat:has(.hud-diff) .icon {display:none}
-  .kit .stat:has(.hud-diff) {grid-template-columns:1fr}
   .monthly-card {padding:10px}
   .month-copy {min-height:7em}
   .month-list li {display:block}

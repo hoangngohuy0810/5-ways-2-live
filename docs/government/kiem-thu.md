@@ -6,7 +6,7 @@
 
 ## Năm người đi qua cùng một phòng
 
-Các ván đối chiếu chọn về đúng giờ ở cả ba bữa. Tất cả cùng bắt đầu với 30 triệu, gồm 12 triệu dự phòng, sức khỏe 72, năng lực 40, thành tích 10. Khang ở cùng bậc với họ. Cả năm ván đều thấy Khang được giao tổ ở lượt 4, dù năng lực của cậu khi ấy chỉ là 32.
+Năm ván đối chiếu bản lưu v5 chọn về đúng giờ ở cả ba bữa. Tất cả cùng bắt đầu với 30 triệu, gồm 12 triệu dự phòng, sức khỏe 72, năng lực 40, thành tích 10. Khang ở cùng bậc với họ. Cả năm ván đều thấy Khang được giao tổ ở lượt 4, dù năng lực của cậu khi ấy chỉ là 32.
 
 | Ván | Hai ưu tiên ban đầu | Kết quả xét | Tiền cuối | Sức | Năng lực | Ghi nhận | Kỳ gia đình |
 |---|---|---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Trừ chi tiết ghi dưới đây, giữ nguyên lịch và lựa chọn của 
 | Đến mốc 8, 16, 24, 32, 40, 48, 56 | Bàn giao Ban điều phối một lần mỗi mốc. Sau bảy chương và hai lượt cuối đủ 432 tháng, từ 24 lên 60 tuổi |
 | Đang công tác cuối chương 1 | Giữ G khi chuyển sang chương kế |
 
-## Kiểm tra toàn bộ câu trả lời với hai lịch cố định
+## Kiểm tra bản lưu v5 với hai lịch cố định
 
 Dùng bộ kiểm tra trong repo để duyệt lần lượt A–C ở các lượt 1, 2, 4, 5, 8 và A–D ở lượt 3, 6, 7. Mỗi lịch có **3⁵ × 4³ = 15.552** chuỗi. Hai lịch đều có R đầu mỗi lượt nên không vi phạm quy tắc sức khỏe. Tất cả đủ tiền để chọn 7C lúc cần. Không tính trường hợp nghỉ giữa chừng.
 
@@ -92,9 +92,19 @@ Dùng bộ kiểm tra trong repo để duyệt lần lượt A–C ở các lư�
 
 Mỗi lượt đều nghỉ trước và từ chối mọi bữa tiệc, nên các chuỗi trên đều đủ sức dự xét. Mọi chuỗi tiếp tục qua lượt 4 đều gặp cùng sự kiện giao tổ cho Khang. Số liệu này không đại diện cho xác suất thắng của người thật hoặc mọi lịch khả dĩ.
 
+## So sánh ba nhánh dự tiệc
+
+Bắt đầu với 100/100 sức. Dùng cùng lịch RH RH RX RX RX RX RX RX. Với mỗi chuỗi quyết định, giữ cùng một cách dự tiệc ở ba lượt 2, 5 và 7. Mỗi nhánh có 1.296 trường hợp dừng xét và 5.184 trường hợp tự rút.
+
+| Nhánh | Nhận tổ | Thua điểm | Hòa | Hao sức do dự tiệc và tiếp khách trong 54 tháng |
+|---|---:|---:|---:|---:|
+| Không uống | 5.699 | 2.868 | 505 | 0 |
+| Uống vừa | 6.207 | 2.463 | 402 | 12 |
+| Uống tới bến | 7.967 | 970 | 135 | 33 và giảm 16 trần sức |
+
 ## Đối chiếu tiền và người sau khi nhận chức
 
-Bộ kiểm tra duyệt 279 nhánh kết thúc chặng từ năm bậc thử và hai kết quả chương đầu. Tại mỗi bước, số dư phải bằng số mở sổ cộng lương đã chốt, trừ sinh hoạt và khoản chi, cộng tiền nhận mới, trừ nộp lại. Các giao dịch chương 1 nằm sẵn trong số mở sổ.
+Bộ kiểm tra duyệt 215 nhánh kết thúc chặng từ năm bậc thử và hai kết quả chương đầu. Tại mỗi bước, số dư phải bằng số mở sổ cộng lương đã chốt, trừ sinh hoạt và khoản chi, cộng tiền nhận mới, trừ nộp lại. Các giao dịch chương 1 nằm sẵn trong số mở sổ.
 
 | Cách thử | Điều cần thấy |
 |---|---|
@@ -117,9 +127,9 @@ Chạy `node ui-kit/verify.cjs`. Phần đường dài chạy 512 ván theo dãy
 
 ### Kết quả và chuyện từng tháng
 
-Chạy `node ui-kit/verify.cjs` từ thư mục gốc. Kiểm tra đủ 432 tháng liên tiếp, 27 lựa chọn đầu, phép đối chiếu chỉ số qua từng bước, lịch đổi ban, tác động riêng của hai cách uống và khả năng dựng lại đúng cùng diễn biến từ bản lưu. Mỗi ván trong 512 ván mẫu còn được kiểm tra số tháng, nội dung và tổng tiền thực nhận từng kỳ.
+Chạy `node ui-kit/verify.cjs` từ thư mục gốc. Kiểm tra đủ 432 tháng liên tiếp, 27 lựa chọn đầu, phép đối chiếu chỉ số qua từng bước, lịch đổi ban, tác động riêng của ba cách dự tiệc và khả năng dựng lại đúng cùng diễn biến từ bản lưu. Mỗi ván trong 512 ván mẫu còn được kiểm tra số tháng, nội dung và tổng tiền thực nhận từng kỳ.
 
-Khi thử trên trình duyệt, đổi từ uống rượu sang uống trà rồi chọn lại rượu. Kết quả đầu và cuối phải giống nhau. Mở bảng quan hệ từ lịch, quay lại và kiểm tra hai ô đã chọn. Ở lượt 8, xem quyết định bổ nhiệm trong tình huống thắng lẫn khi rút tên. Khi nghỉ hưu, kiểm tra vị trí các vòng số so với từng đỉnh của đa giác và năm gợi ý nghề. Tải lại trang và kiểm tra kết quả giữ nguyên. Sổ tay, màn nghỉ hưu và ván thử không được có đường dẫn tới lựa chọn cũ.
+Khi thử trên trình duyệt, đổi lựa chọn trước khi chốt để kiểm tra dự báo. Chốt hai bữa trà, bữa thứ ba chỉ còn trà và uống vừa. Chốt uống một lần, tải lại trang rồi kiểm tra bữa sau không còn trà. Mở bảng quan hệ từ lịch, quay lại và kiểm tra hai ô đã chọn. Ở lượt 8, xem quyết định bổ nhiệm trong tình huống thắng lẫn khi rút tên. Khi nghỉ hưu, kiểm tra vị trí các vòng số so với từng đỉnh của đa giác và năm gợi ý nghề. Tải lại trang và kiểm tra kết quả giữ nguyên. Sổ tay, màn nghỉ hưu và ván thử không được có đường dẫn tới lựa chọn cũ.
 
 ## Việc cần quan sát khi có người chơi thật
 
@@ -128,3 +138,15 @@ Khi thử trên trình duyệt, đổi từ uống rượu sang uống trà rồ
 3. Sau lượt 8, mời kể một lợi ích của môi trường này, một điều khó chịu và một việc muốn làm khác đi. Ghi đúng lời họ nói, đặc biệt nếu muốn giữ chức chuyên viên hoặc rời đi.
 4. Chơi lại từ một quyết định trước đó. Nếu ai cũng thấy chỉ có chi tiền mới có thể thắng, đối chiếu B và E rồi xem tín hiệu về nhân chứng đã rõ chưa.
 5. Nếu cùng một lịch luôn áp đảo các lịch khác cả về tiền, sức khỏe và cơ hội, sửa từng hệ số một. Tính lại năm ván và hai bảng đếm trước khi tăng số chỉ số hoặc thay đổi các cảnh sau.
+
+## Đối chứng bản lưu 8
+
+Chạy `node ui-kit/verify-career.cjs` từ thư mục dự án. Ván mẫu tra đúng mã 0841, mua nhà, nhận chức giám đốc, nhận 750 triệu ở lượt 42 và khai lại ở lượt 45. Khi nộp đủ, phiếu chính trực vẫn ghi chưa đạt. Bản lưu phải dựng lại đúng cả 58 lượt, các kỳ trả góp và lựa chọn công việc.
+
+Lần lượt giảm nghiệp vụ, thành tích hoặc sức xuống dưới chuẩn một điểm để kiểm tra điều kiện dự xét. So sánh thêm ca nghỉ điều trị, nhập viện, thay nhóm, hai cách phân công tại mỗi bậc và việc chuyển từ luật cũ giữa ván.
+
+## Bản lưu 9
+
+Các ván đối chứng chương đầu theo luật cũ được giữ làm mẫu kiểm tra tương thích. Với luật mới, thử HX, học cùng chị Vân và xếp phiếu 12 → 15 → 17. Sau sáu tháng phải còn 45 triệu, 92 sức, 48 nghiệp vụ và 14 thành tích. Bỏ qua bài tập cho 46 nghiệp vụ, sửa sai cho 47. Kết quả tiền giống nhau.
+
+Bộ kiểm tra tự động xét từng ghế quản lý với quan hệ bằng 0, thiếu một phần, đủ quan hệ, tiền vừa đủ và tiền chưa về tài khoản. Tiền làm thêm chỉ dùng được từ kỳ sau. Mỗi ván cũ được tính lương theo luật tại thời điểm đã chốt.

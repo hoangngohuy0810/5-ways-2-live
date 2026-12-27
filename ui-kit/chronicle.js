@@ -33,7 +33,9 @@ const Chronicle=(()=>{
       [r.meal?.label||'Ngoài giờ',r.plan,r.before],
       ['Quyết định chính',r.before,r.action],
       ['Hệ quả cũ và thanh tra',r.action,r.settled],
-      ['Lương, sinh hoạt và thu hồi',r.settled,r.end]
+      [r.meal?.label||'Sau giờ làm',r.settled,r.served],
+      ['Tiếp khách hằng tháng',r.served,r.monthly],
+      ['Lương, sinh hoạt và thu hồi',r.monthly,r.end]
     ].filter(([,a,b])=>diff(a,b).length);
   }
   // A contact measures access. Trust is a separate, signed score.
@@ -146,6 +148,8 @@ const Chronicle=(()=>{
       const lines={
         toast:pick('Sáng hôm sau, mùi cồn vẫn vương trên áo. Trong nhóm chat đã có lịch bữa tới.',
           'Ở phòng khám, bạn phải đếm lại số bữa “mỗi người một ly”.','Bức ảnh chúc sức khỏe được gửi lại đúng lúc bạn đang xin thuốc đau đầu.'),
+        sip:pick('Bạn đặt chén xuống sau vòng đầu. Người bên cạnh kéo ghế, hỏi nhỏ chuyện phân công tháng tới.',
+          'Người rót rượu đi ngang qua chén đã úp của bạn. Sếp ngoắc bạn lại gần xem lịch đi cơ sở.'),
         tea:pick('Ngồi cuối bàn với chén trà, bạn nghe được tên người thật sự đọc phụ lục.',
           'Sáng ra bạn còn nhớ ai đã hứa việc gì. Cả bàn lại muốn hỏi bạn chuyện tối qua.'),
         host:'Ảnh liên hoan thiếu người trả tiền. Người đó lại được thêm vào nhóm đặt bàn lần sau.',
@@ -158,7 +162,7 @@ const Chronicle=(()=>{
         nod:'Tổ thư ký chép cái gật đầu vào sổ. Một tập hồ sơ được đặt sang khay “đã xin ý kiến”.',
         probe:'Chị Vy gửi lại phụ lục chi phí. Lần này hộp thư chỉ có một người nhận.'
       };
-      put(meal.wear?'Trần sức còn '+r.before.limit:meal.label,lines[meal.id]);
+      put(meal.wear?'Trần sức còn '+r.served.limit:meal.label,lines[meal.id]);
     }
     function ties(){
       if(group){
@@ -264,6 +268,22 @@ const Chronicle=(()=>{
       e.t<24?'Sau khi nhận lương, số dư chưa đủ ba tháng sinh hoạt. Bạn giữ lại cả tờ hóa đơn bữa trưa.':
       pick('Kế toán chốt sổ. Số tiền có thể để dành được khoanh bằng bút chì.','Hết kỳ, tờ lương về đúng hạn. Những giờ ngồi lại sau khi tắt đèn vẫn không có cột nào để ghi.','Bạn gấp bảng lương làm tư. Bên ngoài là tờ phân công mới đã chờ sẵn.'));
     put('Cuối kỳ · còn '+e.t+' triệu',last);
+    if(t===1&&r.bonus){
+      const lines=[
+        ['Ngày nhận sổ','Chị Vân kéo ghế đến cạnh bạn. “Cứ để máy báo trùng. Mình còn cuốn sổ này mà.”'],
+        ['Khay hồ sơ',r.bonus.n?'Ba phiếu 12, 15, 17 đã vào đúng ngăn. Sáng hôm sau, bạn tự mở tủ trước khi chị Vân đến.':'Bạn dán nhãn cho từng ngăn. Mép giấy đầu tiên đã bắt đầu quăn.'],
+        ['Tan ca',keys.includes('E')?'Đèn phòng đã tắt. Bạn ở lại gõ nốt danh sách cho lớp học buổi tối.':keys.includes('H')?'Học phí hết 3 triệu. Tối về bạn vẽ lại sơ đồ những bàn mà một tờ đơn phải đi qua.':'Trên chuyến xe về nhà, bạn nhận ra mình đã thuộc hết tên người trong phòng.'],
+        ['Một dòng lệch',keys.includes('X')?'Bạn dừng ở hai dòng gần giống nhau. Lần này, bạn biết cần dò thêm số điện thoại.':'Khang để một tờ giấy lên bàn. Bạn nhận ra nét chữ của hai người trên cùng một phiếu.'],
+        ['Người đứng tên','Khang gửi báo cáo cả tổ. Tên cậu đứng đầu. Bạn lật lại trang có nét bút chì của mình.'],
+        ['Cuối tháng sáu','Máy in nhả ra một tờ danh sách. Căn 16C lại xuất hiện hai lần. Bạn gấp tờ giấy, kẹp vào sổ cho sáng mai.']
+      ];
+      lines[0][1]=[lines[0][1],'Anh Lộc đẩy cuốn sổ họp qua bàn. “Ghi cả tên người chịu trách nhiệm vào nhé.”','Chị Mai đưa bạn một phiếu bị trả. Cả trang kín chữ, riêng ô người sửa còn trống.'][r.choice];
+      lines[4][1]=[lines[4][1],'Anh Lộc đọc biên bản bạn viết. Khang ghé tai nhờ bạn ghi hộ cả phần kết luận của cậu.','Bạn gửi lại một phiếu thiếu chữ ký. Chị Mai gật đầu, đẩy thêm một tập sang.'][r.choice];
+      lines.forEach(([why,text],i)=>Object.assign(rows[i],{why,text}));
+    }else if(r.extra){
+      Object.assign(rows[span-2],{why:'Ca ngoài giờ',text:'Bạn gạch ca cuối trên lịch. Phiếu thanh toán ghi thêm '+r.extra+' triệu cho cả kỳ.'});
+    }
+    if(r.cycle)rows.forEach((row,i)=>{row.routine=r.cycle.months[i]});
     return rows;
   }
   return {stats,title,echo,snap,diff,phases,months,trustKey,side,faction};

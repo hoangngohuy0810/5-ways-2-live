@@ -100,7 +100,7 @@ const Office=(()=>{
     57:['Tiệc tất niên cuối','yen','Yến tìm mãi không thấy tên bạn trên sơ đồ chỗ ngồi. Bên tổ chức đã dùng danh sách năm sau.']
   };
   const invitations=Object.keys(guest).map(Number);
-  function event(t,rank,net,breach){
+  function event(t,rank,net,breach,classic=false){
     if(breach&&breach.t+1===t){
       const a=name(breach.boss),b=name(breach.rival);
       return {title:'Một chữ ký, ba người',image:'petition',who:breach.rival,
@@ -118,7 +118,6 @@ const Office=(()=>{
     }
     if(!guest[t])return null;
     const [title,who,text]=guest[t],boss=chief(t);
-    const friend=Object.keys(net.ties).filter(id=>id!==who&&id!==boss).sort((a,b)=>net.ties[a]-net.ties[b])[0];
     if(rank===4){
       const jokes=[
         ['Bốn ấm trà, một chiếc chén','Bạn nói trà hơi nhạt. Bốn người cùng đứng dậy nhận khuyết điểm. Người thứ năm tranh thủ đẩy sang một tập hồ sơ.'],
@@ -136,6 +135,9 @@ const Office=(()=>{
             result:'Người vừa khen bạn gần dân xin phép sang bàn khác. Hóa ra bên ấy cũng có một giám đốc.'}
         ]};
     }
+    if(!classic)return drinks(t,rank,net,title,who,text);
+    const friend=Object.keys(net.ties).filter(id=>id!==who&&id!==boss).sort((a,b)=>net.ties[a]-net.ties[b])[0];
+    // Version 5 saves applied these four options before the work decision.
     const health=[4,7,11,16][rank],wear=rank+1,cost=[1,2,4,7][rank];
     const pressure=['Một vòng chào phòng.','Bạn phải đi từng bàn thay mặt tổ.','Mỗi tổ mời trưởng phòng một ly riêng.','Giám đốc vừa đặt chén xuống. Bạn được nhờ uống thay cả đoàn.'][rank];
     const options=[
@@ -157,25 +159,106 @@ const Office=(()=>{
     return {title,text:text+' '+pressure,image:rank>=2||t===5?'bill':'toast',who,options};
   }
 
-  function attend(base,inv,id,add){
+  const drinkNames={tea:'Không uống',sip:'Uống vừa',toast:'Uống tới bến'};
+  // Heavy evenings become more costly when repeated. Below 70, slow the
+  // permanent loss so recovery remains useful even in a 36-year career.
+  function wearCost(net,rank){
+    const points=4+rank+(net.habit?.id==='toast'?2:0);
+    return Math.max(0,Math.min(60-net.wear,net.wear>=30?Math.floor(points/2):points));
+  }
+  function drinks(t,rank,net,title,who,text){
+    const boss=chief(t),last=net.habit,repeat=last?.streak>=2;
+    const colleague=who===boss?'van':who;
+    const options=[];
+    if(!last||last.id==='tea'){
+      options.push({id:'tea',label:drinkNames.tea,read:1,links:repeat?[[colleague,1]]:[],
+        hint:last?'Ngồi cùng '+name(colleague)+' bên ấm trà.':'Nhấp trà, nghe chuyện cuối bàn.',
+        result:last?name(colleague)+' chừa sẵn một ghế bên ấm trà. Trên bàn bạn không còn chén rượu.':
+          'Bạn đổi chén lấy tách trà. Sáng ra, cả phòng hỏi bạn tối qua ai đã hứa việc gì.'});
+    }
+    const stepDown=last?.id==='toast'&&repeat;
+    options.push({id:'sip',label:drinkNames.sip,talk:1,links:stepDown?[[boss,-1]]:[],
+      hint:stepDown?'Xin rút khỏi nhóm tiếp khách.':'Chào một ly rồi dừng.',
+      result:stepDown?name(boss)+' chuyển lịch tiếp khách cho đồng nghiệp. Bạn về sớm lần đầu sau nhiều bữa.':
+        last?.id==='sip'?'Vừa hết một ly, bạn úp chén. Người ngồi cạnh đã quen, chuyền chai sang bàn khác.':
+        'Bạn dừng ở một ly. Từ hôm ấy, tháng nào phòng cũng để sẵn một chỗ cho bạn.'});
+    if(!(last?.id==='tea'&&repeat)){
+      options.push({id:'toast',label:drinkNames.toast,s:2,cost:[1,2,4,7][rank],wear:wearCost(net,rank),
+        talk:2,links:[[colleague,1]],hint:'Đi hết vòng cùng '+name(colleague)+'.',
+        result:last?.id==='toast'?name(boss)+' xếp bạn vào nhóm tiếp khách hằng tháng. Muốn rút, bạn phải tìm người thay.':
+          'Bạn đi hết lượt bàn. Sáng hôm sau, mắt còn cay, bạn thấy tên mình trong lịch tiếp khách của ban.'});
+    }
+    return {t,rank,title,text,image:rank>=2||t===5?'bill':'toast',who,boss,drinks:true,previous:last,options};
+  }
+  // Accrue one contact point in twelfths. Never transfer partial credit to a new chair.
+  function habit(net,id){
+    const old=net.habit;
+    return {id,streak:old?.id===id?old.streak+1:1,boss:old?.boss,credit:old?.credit||0,fatigue:old?.fatigue||0};
+  }
+  function routine(base,t,rank,span,add){
+    const h=base.net.habit;
+    if(!h||rank===4)return {sheet:base,cycle:null};
+    const {id,streak}=h,boss=chief(t);
+    const usual=id==='toast'?(streak>=2?3:2):id==='sip'?1:0;
+    const rate=!base.net.culture?usual:boss==='ha'?(id==='tea'?1:0):
+      boss==='mai'&&id==='toast'?0:boss==='lam'&&id==='sip'?2:usual;
+    const interval=id==='toast'?2:id==='sip'?(streak>=2?6:3):0;
+    let credit=h.boss===boss?h.credit:0,health=base.s,net=base.net,fatigue=h.fatigue;
+    // Every month contributes sixths of a health point, even in partial periods.
+    const months=[];
+    for(let i=1;i<=span;i++){
+      if(interval)fatigue+=6/interval;
+      const loss=fatigue>=6&&health>0?1:0;
+      fatigue%=6;
+      health-=loss;
+      const old=net.ties[boss]||0;
+      credit=old===4?0:credit+rate;
+      const gain=credit>=12?1:0;
+      if(gain){
+        net=contact(net,boss,1);
+        credit=old===3?0:credit-12;
+      }
+      months.push({loss,gain,credit,level:old+gain});
+    }
+    const sheet=add({...base,net:{...net,habit:{...h,boss,credit,fatigue}}},{s:health-base.s});
+    return {sheet,cycle:{id,streak,boss,rate,interval,months}};
+  }
+  function attend(base,inv,id,add,oldHealth=false){
     if(!inv){
       if(id&&id!=='pass')throw new Error('Không có lời mời');
       return {sheet:base,receipt:null};
     }
-    const o=inv.options.find(a=>a.id===(id??'pass'));
+    if(inv.drinks){
+      if(id==null)return {sheet:base,receipt:null};
+      if(inv.previous!==base.net.habit)inv=drinks(inv.t,inv.rank,base.net,inv.title,inv.who,inv.text);
+    }
+    let o=inv.options.find(a=>a.id===(id??'pass'));
+    if(oldHealth&&inv.drinks&&o?.id==='toast')o={...o,wear:inv.rank+1};
     if(!o||base.t<(o.cost||0))throw new Error('Không thể tiếp khách');
     let net=contact(base.net,null,0,o.talk||0,o.read||0);
     for(const [who,points] of o.links||[])net=contact(net,who,points);
     net.spent+=o.cost||0;
-    if(o.wear){net.rounds++;net.wear=Math.min(75,net.wear+o.wear)}
+    if(o.id==='toast')net.rounds++;
+    if(o.wear)net.wear=Math.min(75,net.wear+o.wear);
+    if(inv.drinks)net.habit=habit(net,id);
+    else if(['bill','toast'].includes(inv.image)){
+      // Preserve a prior drink commitment when continuing a pre-v6 career.
+      if(id==='toast'||net.habit?.id!=='toast')net.habit=habit(net,id==='toast'?'toast':'tea');
+    }
     if(inv.image==='flattery')net.flattery++;
     const sheet=add({...base,net},{t:-(o.cost||0),s:-(o.s||0),g:o.g||0});
     return {sheet,receipt:{...o,title:inv.title,who:inv.who,image:inv.image}};
   }
+  // The work decision and its costs are final before the after-hours choice.
+  function finish(base,invite,id,t,rank,span,add,classic=false,oldHealth=false){
+    const {sheet:served,receipt}=invite?.drinks?attend(base,invite,id,add,oldHealth):{sheet:base,receipt:null};
+    const {sheet,cycle}=classic?{sheet:served,cycle:null}:routine(served,t,rank,span,add);
+    return {sheet,receipt,cycle,served};
+  }
   function followUp(s,receipt){
     if(receipt){
       for(const key of ['risk','ally','trust'])if(receipt[key])
-        s[key]=Math.max(key==='trust'?-12:0,s[key]+receipt[key]);
+        s[key]=Math.min(key==='trust'&&!s.oldRules?12:Infinity,Math.max(key==='trust'?-12:0,s[key]+receipt[key]));
       if(receipt.image==='petition'){
         const last=returning(s);
         s.breaks=[...s.breaks.slice(0,-1),{...last,settlement:receipt.id}];
@@ -189,7 +272,7 @@ const Office=(()=>{
       2*Number(pre.v>=2)-Number(pre.v<=-2),-Number(pre.k<=-2),paid?4:0];
     return parts.reduce((a,b)=>a+b,0);
   }
-  return {initial,name,chief,open,contact,first,score,labels,weights,event,invitations,attend,followUp,
+  return {initial,name,chief,open,contact,first,score,labels,weights,event,invitations,attend,finish,routine,drinkNames,followUp,
     nomination,pivot,waiting,returning,objection,legacyScore};
 })();
 if(typeof module!=='undefined')module.exports=Office;

@@ -1,8 +1,7 @@
 /* The decision sheet stays alongside the chapter illustration at desk widths. */
-.kit .life-priorities {display:block;color:#075642;text-decoration:underline;text-underline-offset:4px;font-size:.91em;font-weight:800;text-align:left;padding:10px 0;min-height:44px}
 .kit .welcome [data-act="life-resume"] {--type:1.07em;--height:55px}
 .view-life .stage-inner {min-width:0}
-.view-life .board>*,.view-life .hud>* {min-width:0}
+.view-life .board>* {min-width:0}
 .view-life .stat b {font-size:clamp(.82em,1.5cqw,1.22em)}
 .view-life .stat:first-child b {white-space:nowrap}
 .view-life .life-title {font-size:clamp(1.38em,2.22cqw,2em);outline:none;box-shadow:none;margin:14px 0 9px}
@@ -39,8 +38,6 @@
   .view-life .life-title {font-size:1.65em}
 }
 @container (width < 620px){
-  .view-life .hud .stat:first-child {display:flex;justify-content:center}
-  .view-life .hud .stat:first-child .icon {display:none}
   .view-life .stat b {font-size:.94em}
   .view-life .board {gap:14px}
   .view-life .life-title {font-size:1.39em}

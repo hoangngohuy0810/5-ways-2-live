@@ -4,7 +4,7 @@
 
 > **Thông báo niêm yết tại phòng**
 >
-> Đầu lượt 8, Ban điều phối đổi người chủ trì. Cuối lượt 8, Tổ Nhập liệu và Tổ Đối chiếu kết thúc nhiệm vụ. Tổ Xác minh liên phòng cần một người phụ trách. Người dự xét thông thường phải đạt 48 nghiệp vụ, 25 thành tích và không có vụ việc đang bị tạm dừng xét. Có thể nộp ý kiến kèm chứng cứ hoặc rút tên.
+> Đầu lượt 8, Ban điều phối đổi người chủ trì. Cuối lượt 8, Tổ Nhập liệu và Tổ Đối chiếu kết thúc nhiệm vụ. Tổ Xác minh liên phòng cần một người phụ trách. Người dự xét thông thường phải đạt 45 nghiệp vụ, 25 thành tích và không có vụ việc đang bị tạm dừng xét. Có thể nộp ý kiến kèm chứng cứ hoặc rút tên.
 
 Đó là phần người chơi được đọc. Các bảng điểm bên dưới là công cụ để tác giả kiểm tra logic của một cuộc xét **có thiên vị** ở Nam Vân. Không dùng như bảng điểm hay quy trình nhân sự ngoài đời.
 
@@ -32,17 +32,17 @@ Chị Thu lên chức sau 2,5 năm làm phó giám đốc. Hạn cũ ở năm 7,
 
 Lương được trả theo chức vụ có hiệu lực. Mọi khoản khác đều gắn với một quyết định cụ thể. Đơn vị tiền là **triệu đồng**. Tất cả mức lương, giá đề nghị và hình thức xử lý dưới đây là quy ước hư cấu cho Sở Dân vụ Nam Vân.
 
-| Bậc | Lương năm | Dư sau sinh hoạt | Chi xin ưu ái | Mốc thiết kế (năm) | Tích lũy chỉ từ lương (năm) | Hoàn vốn nếu lên chức, chỉ từ lương (năm) |
-|---|---|---|---|---|---|---|
-| Chuyên viên | 108 | 12 | 36 | 3 | 3 | 1,5 |
-| Tổ trưởng | 132 | 36 | 100 | 2,5 | 2,78 | 1,19 |
-| Trưởng phòng | 216 | 120 | 264 | 2 | 2,2 | 4,4 |
-| Phó giám đốc | 276 | 180 | 420 | 1 | 2,33 | 5 |
-| Giám đốc | 360 | 264 | — | — | — | — |
+| Bậc | Lương năm | Dư sau sinh hoạt cơ bản | Làm thêm mỗi tháng | Quan hệ để trình công khai | Chi tối đa lên bậc tiếp |
+|---|---:|---:|---:|---:|---:|
+| Chuyên viên | 132 | 36 | 1 | — | 36 |
+| Tổ trưởng | 168 | 72 | 2 | 4 | 100 |
+| Trưởng phòng | 240 | 144 | 5 | 6 | 1.000 |
+| Phó giám đốc | 336 | 240 | 9 | 9 | 3.000 |
+| Giám đốc | 456 | 360 | 12 | — | — |
 
-- Mỗi năm trừ 96 triệu sinh hoạt. **Tích lũy từ số 0** bằng khoản chi chia cho phần lương dư. Vốn sẵn có, chi phí tự chọn, tiền đã nhận và tiền phải nộp lại làm thay đổi thời gian thực tế.
-- **Hoàn vốn bằng phần tăng lương** bằng số đã chi chia cho chênh lệch lương năm giữa hai bậc. Người được bổ nhiệm bằng hồ sơ không mất tiền. Nếu chi nhưng trượt, người chơi mất khoản đã chi và không được tăng lương.
-- Các mốc 3 → 2,5 → 2 → 1 năm là mục tiêu cân bằng khi có thêm thu nhập. Giữ nguyên các khoản chi ở bốn nấc để người chơi sau này gặp lại đúng số tiền ấy. Thời gian thực tế có thể dài hơn, nhất là khi không nhận tiền hoặc bị thu hồi. Một lời hứa của cấp dưới chưa phải tiền trong sổ.
+Mỗi năm trừ 96 triệu sinh hoạt cơ bản. Làm thêm chiếm một ô lịch, mất 6 sức và từ lượt 9 giảm 1 gia đình. Tiền về ở cuối kỳ, sau khi đã xét hồ sơ. Khoản thu từ việc nhận ưu ái có thể bị thu hồi, khác với thu nhập từ làm thêm.
+
+Từ kỳ xét trưởng phòng, mỗi liên lạc trên mức 1 đóng góp phần vượt mức, tổng tối đa 6. Cộng tối đa 4 hậu thuẫn và phần tín nhiệm ban dương. Đủ ngưỡng thì trình công khai. Nếu còn thiếu, nhân mức tối đa với tỷ lệ điểm thiếu và làm tròn lên triệu đồng. Ví dụ 4/6 quan hệ khi xét phó giám đốc cần bù 334 triệu. Kiểm tra tiền ngay lúc nộp, chi dù trượt và lưu dấu trong hồ sơ. Điều kiện sức, nghiệp vụ, thành tích và phiếu hội đồng vẫn áp dụng.
 
 <a id="sau-canh-cua"></a>
 ## Sau cánh cửa · Phần chơi rút gọn
@@ -56,12 +56,12 @@ Lương được trả theo chức vụ có hiệu lực. Mọi khoản khác đ
 | Chuyên viên | Chị Oanh xin chen lượt, 3 triệu cho hồ sơ đổi sạp mới | Hộ ở huyện phải đi thêm một chuyến, gửi đơn đến chị Ngọc |
 | Tổ trưởng | Nam đề nghị 36 triệu để phụ trách một tổ mới | Chị Phương đã đi từng hộ nhưng bị gạch tên |
 | Trưởng phòng | Anh Dũng muốn có ghế trưởng phòng, 100 triệu. Chị Oanh muốn đổi thứ tự cho ba hộ, 9 triệu | Chị Vy giữ ba phiếu chưa ký. Chị Phương phải đứng ra giải thích ở chợ |
-| Phó giám đốc | Anh Đức muốn được giới thiệu làm phó giám đốc ở đơn vị khác, 264 triệu. Chị Vy chuyển lời đội thi công đề nghị 45 triệu | Ý kiến các tổ bị bỏ qua. Hai hộ chưa có nơi ở |
-| Giám đốc | Anh Đức nhờ ủng hộ vào ghế giám đốc, 420 triệu. Anh Tuấn xin nghiệm thu sớm, có thể đề nghị 450 triệu. Chị Oanh xin ưu tiên bồi thường, 24 triệu | Một ứng viên mất cơ hội, dãy C chưa có nước, các hộ đã chờ từ đầu năm phải chờ thêm |
+| Phó giám đốc | Anh Đức muốn được giới thiệu làm phó giám đốc ở đơn vị khác, 360 triệu. Chị Vy chuyển lời đội thi công đề nghị 45 triệu | Ý kiến các tổ bị bỏ qua. Hai hộ chưa có nơi ở |
+| Giám đốc | Anh Đức nhờ ủng hộ vào ghế giám đốc, 750 triệu. Anh Tuấn xin nghiệm thu sớm, có thể đề nghị 900 triệu. Chị Oanh xin ưu tiên bồi thường, 24 triệu | Một ứng viên mất cơ hội, dãy C chưa có nước, các hộ đã chờ từ đầu năm phải chờ thêm |
 
-**Một năm của giám đốc.** Nếu từ chối hết, thu nhập là 360 triệu. Nếu nhận từ anh Đức và anh Tuấn, rồi từ chối chị Oanh, tổng thu năm đó là 1.230 triệu, bằng 11,39 lần lương chuyên viên. Sang năm sau lương vẫn là 360 triệu. Nếu bị thu hồi 870 triệu thì lợi ích tiền mặt của hai quyết định mất hết. Người bị ảnh hưởng vẫn phải chịu hậu quả.
+**Một năm của giám đốc.** Nếu từ chối hết, thu nhập là 456 triệu. Nếu nhận từ anh Đức và anh Tuấn, rồi từ chối chị Oanh, tổng thu năm đó là 2.106 triệu, bằng 15,95 lần lương chuyên viên. Sang năm sau lương vẫn là 456 triệu. Nếu bị thu hồi 1.650 triệu thì lợi ích tiền mặt của hai quyết định mất hết. Người bị ảnh hưởng vẫn phải chịu hậu quả.
 
-**Đổi bên bàn làm việc.** Nếu đã chọn 7C và thắng, Nam đề nghị đúng 36 triệu bạn vừa chi. Hai dòng tiền có chủ thể, thời điểm và rủi ro riêng. Cùng quy tắc áp dụng cho ba nấc tiếp. Không cộng tự động hay bù trừ trước. Sau khi bạn từ chối duyệt tạm ứng ở bậc phó giám đốc, anh Tuấn chỉ nhờ ký sớm, lựa chọn nhận 450 triệu biến mất.
+**Đổi bên bàn làm việc.** Nếu đã chọn 7C và thắng, Nam đề nghị đúng 36 triệu bạn vừa chi. Hai dòng tiền có chủ thể, thời điểm và rủi ro riêng. Cùng quy tắc áp dụng cho ba nấc tiếp. Không cộng tự động hay bù trừ trước. Sau khi bạn từ chối duyệt tạm ứng ở bậc phó giám đốc, anh Tuấn chỉ nhờ ký sớm, lựa chọn nhận 900 triệu biến mất.
 
 Mỗi đề nghị cho phép từ chối và làm đủ thủ tục (−6 sức, +5 thành tích, −1 hậu thuẫn nếu có), ưu tiên không lấy tiền (+2 hậu thuẫn, −3 thành tích, +1 rủi ro), hoặc nhận khoản có thật và ưu tiên (+1 hậu thuẫn, −2 thành tích, +2 rủi ro). Khi xét hồ sơ anh Dũng, chị Phương giúp bạn giảm chi phí kiểm tra từ 6 xuống 2 sức nếu trước đó bạn tổ chức sát hạch. Nếu ưu tiên Nam, ba phiếu tồn khiến cả hai cách giúp anh Dũng tăng thêm 1 rủi ro.
 
@@ -93,7 +93,7 @@ Lượt 4 là đợt đánh giá đầu. Quyết định giao tổ cuối lượ
 
 ## Hai cuộc xét khác nhau
 
-**Lượt 4 · Quyết định đã ký.** Sở lập Tổ Nhập liệu tạm thời cho đợt số hóa. Người chơi vào họp sau khi quyết định đã được ký. Khang có N 32, G 18, thấp hơn nghiệp vụ ban đầu của bạn. Lộc đọc ngoại lệ “yêu cầu tiến độ”, có thư giới thiệu từ anh Thạch và nguồn chi hậu thuẫn của gia đình Khang. Không so điểm người chơi ở bước này. Khang được phân việc cho đồng nghiệp và hưởng 11 triệu từ lượt 5 đến hết lượt 8. Bạn vẫn nhận 9 triệu mỗi tháng. Trong 3 năm, chênh lệch lương chính là **72 triệu**. Sổ lương không cộng thêm khoản nào chỉ vì Khang có quyền phân việc.
+**Lượt 4 · Quyết định đã ký.** Sở lập Tổ Nhập liệu tạm thời cho đợt số hóa. Người chơi vào họp sau khi quyết định đã được ký. Khang có N 32, G 18, thấp hơn nghiệp vụ ban đầu của bạn. Lộc đọc ngoại lệ “yêu cầu tiến độ”, có thư giới thiệu từ anh Thạch và nguồn chi hậu thuẫn của gia đình Khang. Không so điểm người chơi ở bước này. Khang được phân việc cho đồng nghiệp và hưởng 14 triệu từ lượt 5 đến hết lượt 8. Bạn vẫn nhận 11 triệu mỗi tháng. Trong 3 năm, chênh lệch lương chính là **108 triệu**. Sổ lương không cộng thêm khoản nào chỉ vì Khang có quyền phân việc.
 
 **Lượt 8 · Một ghế có thể tranh.** Hai nhiệm vụ cũ kết thúc. Khang mất quyền đương nhiên giữ tổ nhưng được phép dự xét theo ngoại lệ của người đang phụ trách. Hồ sơ Khang được chốt trước phiên phản hồi ở N 36, G 34. G gồm cả thành tích tập thể mà người chủ trì hưởng. Việc bạn đòi ghi thêm tên mình chưa xóa tên Khang. Bằng chứng chỉ làm mất ưu thế khi trình ra ở cuộc họp.
 
@@ -102,7 +102,7 @@ Lượt 4 là đợt đánh giá đầu. Quyết định giao tổ cuối lượ
 Chụp hồ sơ sau hai ô lịch lượt 8. Xử lý theo thứ tự sau.
 
 1. Chọn 8C thì ghi **chủ động rút**, Khang nhận tổ. Không ghi là bị đánh trượt.
-2. Với 8A hoặc 8B, nếu đang bị dừng xét do **(3B hoặc 3D) cùng 6C**, ghi **chờ xác minh**. Nếu dưới 20 sức, ghi **chưa đủ sức**. Trong các trường hợp này Khang nhận tổ.
+2. Với 8A hoặc 8B, nếu đang bị dừng xét do **(3B hoặc 3D) cùng 6C**, ghi **chờ xác minh**. Nếu dưới 20 sức, 45 nghiệp vụ hoặc 25 thành tích, ghi **chưa đủ tiêu chuẩn** và nêu từng phần thiếu. Trong các trường hợp này Khang nhận tổ.
 3. Khi đủ tư cách, tính điểm bằng hồ sơ đã chụp. Hiệu ứng sau phát biểu 8B không hồi tố vào điểm vừa chốt.
 
 ### 2. Tính sức nặng của hồ sơ
