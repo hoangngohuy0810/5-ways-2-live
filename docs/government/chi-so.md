@@ -6,7 +6,7 @@
 
 | Ký hiệu | Ban đầu | Giới hạn | Tác động trong chương 1 |
 |---|---|---|---|
-| T · Tài chính | 18 triệu đồng | Từ 0, tính bằng triệu nguyên | Trả chi phí lịch, tạo dư địa nghỉ việc, có thể đánh đổi 48 triệu ở lượt 7 |
+| T · Tài chính | 30 triệu đồng | Từ 0, tính bằng triệu nguyên | Trả chi phí lịch, tạo dư địa nghỉ việc, có thể đánh đổi 36 triệu ở lượt 7 |
 | S · Sức khỏe | 72 | 0–100 | Dưới 30 khi mở lịch buộc dành một ô để nghỉ. S bằng 0 vẫn tiếp tục với quy tắc này |
 | N · Năng lực | 40 | 0–100 | Từ 55 xử lý được việc khó hiệu quả hơn. Dùng khi xét điều kiện và so chuyên môn |
 | G · Thành tích ghi nhận | 10 | 0–100 | Là phần việc được ghi vào báo cáo. Có thể giảm dù chính bạn đã làm xong việc |
@@ -42,11 +42,13 @@ L và M trùng lịch, không chọn cùng nhau. Ở lượt 8 cả hai nhóm đ
 
 ## Tiền về cuối kỳ
 
-Số dư mới bằng **tiền sau lịch và biến cố + số tháng × (lương tháng đầu lượt − 8)**. Chi phí sống cố định 8 triệu mỗi tháng gồm 3 tiền trọ, 3 ăn uống đi lại và 2 sinh hoạt, hỗ trợ gia đình. Đây là số minh họa của một nhân vật. Lương game là số có thể sử dụng sau các khoản trích, phúc lợi không quy thành khoản thưởng tiền lần hai.
+Số dư mới bằng **tiền sau lịch và biến cố + số năm của lượt × (thu nhập năm khi mở lượt − 96)**. Chi phí sống cố định 8 triệu mỗi tháng gồm 3 tiền trọ, 3 ăn uống đi lại và 2 sinh hoạt, hỗ trợ gia đình. Đây là số minh họa của một nhân vật. Lương game là số có thể sử dụng sau các khoản trích, phúc lợi không quy thành khoản thưởng tiền lần hai.
 
-Trong chương đầu, người chơi nhận 9 triệu mỗi tháng, dư 6 triệu ở lượt 1–4, dư 12 triệu ở lượt 5–8. Một ván không chi gì kết chương có 90 triệu. Dòng tiền riêng như chi học, lo việc nhà hoặc chi cho quan hệ làm thay đổi số ấy. Lương tăng chỉ khi có quyết định hiệu lực.
+Trong chương đầu, người chơi nhận 108 triệu mỗi năm, dư 6 triệu ở lượt 1–6, dư 12 triệu ở lượt 7–8. Một ván không chi gì kết chương có 90 triệu. Dòng tiền riêng như chi học, lo việc nhà hoặc chi cho quan hệ làm thay đổi số ấy. Lương tăng chỉ khi có quyết định hiệu lực.
 
-**Ví dụ kiểm tra tay.** Từ 18 / 72 / 40 / 10, xếp HX sẽ còn 15 / 64 / 44 / 14. Dòng 1A đưa N lên 46 và làm Vân tín nhiệm bạn hơn một bậc. Cộng 6 triệu cuối kỳ sẽ ra 21 / 64 / 46 / 14.
+**Vốn đầu kỳ.** T đã gồm 18 triệu tiền tiết kiệm và 12 triệu dự phòng. Hiển thị dự phòng như một phần của T. Chi từ phần chưa dự phòng trước. Mỗi lần chi, dự phòng mới bằng số nhỏ hơn giữa dự phòng cũ và T còn lại. Lương làm tăng T, không tự bù lại dự phòng. Nếu còn 33 triệu với 12 triệu dự phòng thì không thể chi 36 triệu. Nếu còn 39 triệu, cần lấy 9 triệu dự phòng để chi 36, còn 3 triệu trước khi nhận lương. Không cho phép chi âm.
+
+**Ví dụ kiểm tra tay.** Từ 30 / 72 / 40 / 10, xếp HX sẽ còn 27 / 64 / 44 / 14. Dòng 1A đưa N lên 46 và làm Vân tín nhiệm bạn hơn một bậc. Cộng 6 triệu cuối kỳ sẽ ra 33 / 64 / 46 / 14.
 
 ## Khi thu nhập không nói hết câu chuyện
 

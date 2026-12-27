@@ -10,12 +10,16 @@ Tuổi và thâm niên dưới đây tính vào **ngày đầu lượt 1**. Vớ
 | Nhân vật | Tuổi | Chức vụ hoặc vai trò | Thâm niên |
 |---|---|---|---|
 | **Bạn** | 24 | Chuyên viên Phòng Xác minh | Ngày đầu nhận việc |
-| **Minh Khang** | 25 | Chuyên viên cùng phòng, cháu ruột ông Thạch | Vào làm cùng ngày với bạn |
+| **Minh Khang** | 22 | Chuyên viên cùng phòng, cháu ruột anh Thạch | Vừa tốt nghiệp, vào làm cùng ngày với bạn |
 | **Chị Vân** | 36 | Chuyên viên Phòng Xác minh, giữ sổ gốc | 13 năm công tác, 9 năm giữ sổ |
-| **Ông Lộc** | 49 | Trưởng phòng Xác minh, chủ trì Ban điều phối Bến Sậy | 26 năm công tác, 5 năm làm trưởng phòng |
-| **Bà Mai** | 43 | Trưởng phòng Kiểm tra | 20 năm công tác, 3 năm làm trưởng phòng |
-| **Ông Thạch** | 52 | Ủy viên hội đồng cấp trên, cậu ruột Khang | 29 năm công tác, 4 năm trong hội đồng |
-| **Bà Sáu** | 55 | Tiểu thương, đại diện các hộ dãy C ở Bến Sậy | 27 năm buôn bán ở chợ Bến Sậy |
+| **Anh Lộc** | 49 | Trưởng phòng Xác minh, chủ trì Ban điều phối Bến Sậy | 26 năm công tác, 5 năm làm trưởng phòng |
+| **Chị Mai** | 43 | Trưởng phòng Kiểm tra | 20 năm công tác, 3 năm làm trưởng phòng |
+| **Anh Thạch** | 52 | Ủy viên hội đồng cấp trên, cậu ruột Khang | 29 năm công tác, 4 năm trong hội đồng |
+| **Chị Sáu** | 55 | Tiểu thương, đại diện các hộ dãy C ở Bến Sậy | 27 năm buôn bán ở chợ Bến Sậy |
+| **Anh Hải** | 53 | Giám đốc Sở, mới nhận chức | 30 năm công tác |
+| **Anh Tâm** | 50 | Phó giám đốc, đã giữ chức 2,5 năm | 27 năm công tác |
+| **Chị Thu** | 46 | Đang ở đơn vị khác, về làm phó giám đốc sau 2,5 năm | 23 năm công tác |
+| **Chị Hạnh** | 39 | Tổ trưởng Đối chiếu, thuộc Phòng Xác minh | 16 năm công tác |
 | **Mẹ bạn** | 53 | Thợ may tại nhà, thường phải đi xa tái khám | 30 năm làm nghề |
 | **Chị gái bạn** | 29 | Chủ sạp hàng, thay bạn đưa mẹ đi khám khi cần | 7 năm đứng bán ở chợ |
 
@@ -28,13 +32,15 @@ Phòng Xác minh và Phòng Kiểm tra ngang cấp trong Sở Dân vụ. Ban đi
 | Người | Điều họ muốn hoặc lo ngại | Dấu hiệu trong câu chuyện |
 |---|---|---|
 | **Minh Khang** | Muốn có chức trước kỳ họp mặt gia đình. Sợ bị hỏi chi tiết về sản phẩm mang tên mình | Rủ bạn đứng chung khi có chuyện, thường để bạn giải quyết phần khó |
-| **Ông Lộc** | Muốn báo cáo đẹp trước khi bàn giao. Sợ một đơn thư phá hỏng kỳ cuối | Cho bạn dự giao ban và giao việc trực tiếp |
-| **Bà Mai** | Muốn chứng minh nhóm cũ quản lý lỏng lẻo. Sợ lỗi từ hồ sơ cũ chuyển thành trách nhiệm mới | Hỏi ý bạn trước khi lập biên bản, đưa tên bạn vào nhóm rà soát |
+| **Anh Lộc** | Muốn báo cáo đẹp trước khi bàn giao. Sợ một đơn thư phá hỏng kỳ cuối | Cho bạn dự giao ban và giao việc trực tiếp |
+| **Chị Mai** | Muốn chứng minh nhóm cũ quản lý lỏng lẻo. Sợ lỗi từ hồ sơ cũ chuyển thành trách nhiệm mới | Hỏi ý bạn trước khi lập biên bản, đưa tên bạn vào nhóm rà soát |
 | **Chị Vân** | Muốn bảo vệ người làm thật, cũng sợ một lỗi của mình làm chậm cả tổ | Sẵn sàng làm chứng bằng sổ trực và xác nhận phần việc |
-| **Ông Thạch** | Muốn một người nhà ở vị trí có tiếng nói | Không trực tiếp chấm điểm. Một cuộc điện thoại của ông đủ làm thay đổi cuộc họp |
-| **Bà Sáu** | Muốn giấy tờ được sửa một lần để không phải mất thêm ngày bán hàng | Nhớ người nào đã giữ lời. Mang giấy hẹn trở lại khi có sai lệch |
+| **Anh Thạch** | Muốn một người nhà ở vị trí có tiếng nói | Không trực tiếp chấm điểm. Một cuộc điện thoại của anh đủ làm thay đổi cuộc họp |
+| **Chị Sáu** | Muốn giấy tờ được sửa một lần để không phải mất thêm ngày bán hàng | Nhớ người nào đã giữ lời. Mang giấy hẹn trở lại khi có sai lệch |
 
-Bốn quan hệ được ghi số là **Lộc, Mai, Vân, Khang**, theo đúng thứ tự trên phiếu. Ông Thạch, bà Sáu và gia đình người chơi được ghi bằng sự kiện. Cách ghi này giữ phiếu gọn khi câu chuyện có thêm người.
+Trong lời thoại công sở, người chơi gọi đồng nghiệp lớn tuổi hơn là **anh** hoặc **chị**. Khang xưng **em** với người chơi cả sau khi được giao phụ trách tổ. Khi nói về quan hệ gia đình, Khang gọi anh Thạch là **cậu**.
+
+Bốn quan hệ được ghi số là **Lộc, Mai, Vân, Khang**, theo đúng thứ tự trên phiếu. Anh Thạch, chị Sáu và gia đình người chơi được ghi bằng sự kiện. Cách ghi này giữ phiếu gọn khi câu chuyện có thêm người.
 
 ## Nhóm Tiến độ và nhóm Đối soát
 
@@ -75,19 +81,20 @@ Khang có thể thuyết trình trôi chảy và nhớ tên từng người ng�
 Mỗi lần viết một lời hứa, ghi người nghe, lượt đối chiếu và việc sẽ xảy ra nếu thất hứa. Trong chương 1, lời hứa ở 4A được thử tại 7B. Hai dấu vết 2B và 5A chỉ có tác dụng tranh suất khi dùng ở 8B. Khoản chi 7C giữ nguyên trong sổ kể cả khi thua hoặc nghỉ. Thứ không có hạn xử lý trong chương này được ghi vào hồ sơ bàn giao ở cuối [kịch bản](chuong-1.md).
 
 <a id="nguoi-tiep-quan"></a>
-## Người tiếp quản ban qua sáu chương
+## Người tiếp quản ban qua bảy chương
 
 **Dành cho người viết kịch bản.** Mỗi dòng ghi tuổi, chức vụ và tổng thâm niên công vụ vào **đầu lượt nhận bàn giao**. Chỉ công bố tên người kế nhiệm ở lượt liền trước theo [lịch luân chuyển](su-nghiep.md).
 
 | Người tiếp quản | Lượt | Tuổi | Chức vụ khi nhận bàn giao | Thâm niên |
 |---|---|---|---|---|
-| Bà Mai | 8 | 48 | Trưởng phòng Kiểm tra | 25 năm |
-| Ông Duy | 16 | 46 | Trưởng phòng Kế hoạch | 22 năm |
-| Bà An | 24 | 44 | Trưởng phòng Kiểm tra | 21 năm |
-| Bà Hà | 32 | 47 | Trưởng phòng Điều phối, vừa chuyển về Sở | 24 năm |
-| Ông Lâm | 40 | 51 | Phó giám đốc Sở phụ trách nghiệp vụ | 28 năm |
-| Bà Quỳnh | 48 | 42 | Trưởng phòng Tổng hợp | 19 năm |
+| Chị Mai | 8 | 47 | Trưởng phòng Kiểm tra | 24 năm |
+| Anh Duy | 16 | 46 | Trưởng phòng Kế hoạch | 22 năm |
+| Chị An | 24 | 44 | Trưởng phòng Kiểm tra | 21 năm |
+| Chị Hà | 32 | 47 | Trưởng phòng Điều phối, vừa chuyển về Sở | 24 năm |
+| Anh Lâm | 40 | 51 | Phó giám đốc Sở phụ trách nghiệp vụ | 28 năm |
+| Chị Quỳnh | 48 | 42 | Trưởng phòng Tổng hợp | 19 năm |
+| Anh Phúc | 56 | 49 | Trưởng phòng Xác minh | 26 năm |
 
 Tính tuổi theo [số tháng đã qua](../core/cuoc-doi.md). Chỉ cộng thâm niên trong thời gian còn làm việc. Đổi chức thì bắt đầu đếm thời gian giữ chức mới, giữ nguyên tổng thâm niên. Những con số này giúp đọc bối cảnh và không cộng điểm xét chức.
 
-Ví dụ, Mai nhận bàn giao sau 60 tháng. Khi ấy bà đã làm trưởng phòng 8 năm nhưng mới bắt đầu chủ trì ban. Đến cuối lượt 8, bạn và Khang đều có 6 năm công tác, riêng Khang đã có 4 năm phụ trách tổ.
+Ví dụ, Mai nhận bàn giao sau 48 tháng. Khi ấy chị đã làm trưởng phòng 7 năm nhưng mới bắt đầu chủ trì ban. Cuối lượt 4, bạn 26 tuổi, Khang 24 tuổi. Đến cuối lượt 8, bạn 29 tuổi và Khang 27 tuổi. Cả hai đều có 5 năm công tác, riêng Khang đã có 3 năm phụ trách tổ.

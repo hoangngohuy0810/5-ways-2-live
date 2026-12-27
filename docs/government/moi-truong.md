@@ -6,15 +6,15 @@
 
 ## Từ con dấu đến bữa cơm
 
-**07 giờ 35.** Bà Sáu đứng đợi ở quầy. Địa chỉ trên giấy cũ ghi “dãy C, nhà 16”, danh sách mới ghi “căn 16C”. Nếu máy tính coi đây là hai nhà, hồ sơ sẽ bị treo do trùng người nhận. Chuyến xe cuối về Bến Sậy rời bến lúc 16 giờ.
+**07 giờ 35.** Chị Sáu đứng đợi ở quầy. Địa chỉ trên giấy cũ ghi “dãy C, nhà 16”, danh sách mới ghi “căn 16C”. Nếu máy tính coi đây là hai nhà, hồ sơ sẽ bị treo do trùng người nhận. Chuyến xe cuối về Bến Sậy rời bến lúc 16 giờ.
 
 **09 giờ.** Trưởng phòng muốn đủ số hồ sơ đã xử lý trước buổi giao ban. Người nhập dữ liệu để trống cột đối chiếu. Bạn có thể tra sổ nhưng không có quyền tự ký duyệt khoản hỗ trợ.
 
-**11 giờ 20.** Vân đã tìm được trang sổ cũ. Bản in vẫn phải trả về vì thiếu xác nhận của người phụ trách lô dữ liệu. Khang nhắn “Anh đang ở ngoài, em xử lý linh động nhé”.
+**11 giờ 20.** Vân đã tìm được trang sổ cũ. Bản in vẫn phải trả về vì thiếu xác nhận của người phụ trách lô dữ liệu. Khang nhắn “Em đang ở ngoài. Xử lý giúp em vụ này nhé”.
 
 **15 giờ 40.** Dòng trùng được sửa. Nếu phiếu sửa không ghi tên người thực hiện, báo cáo tự tổng hợp sẽ chỉ lấy tên chủ trì. Cuối ngày, quầy trả kết quả biết **hồ sơ đã xong**. Người xét thi đua chỉ biết **Khang hoàn thành đúng hạn**.
 
-Bà Sáu là một trong nhiều hộ của đề án kéo dài nhiều năm. Mỗi đợt có một danh sách mới. Khi hồ sơ cũ xuất hiện trở lại, đó là đối chiếu hoặc kiểm tra sau xử lý. Bà không phải đứng chờ suốt một chương.
+Gia đình chị Sáu là một trong nhiều hộ của đề án kéo dài nhiều năm. Mỗi đợt có một danh sách mới. Khi hồ sơ cũ xuất hiện trở lại, đó là đối chiếu hoặc kiểm tra sau xử lý. Chị không phải đứng chờ suốt một chương.
 
 ## Một hồ sơ đi qua những tay ai?
 

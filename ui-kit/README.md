@@ -1,0 +1,77 @@
+# 5 Ways 2 Live · Bộ giao diện 0.2
+
+Mở [index.html](index.html) trên máy sau khi tải thư mục `ui-kit`. Giữ các tệp và thư mục con cạnh nhau. Trang dùng HTML, CSS và JavaScript thuần, chạy ngoại tuyến trong trình duyệt hiện đại. GitHub chỉ hiển thị mã nguồn của tệp HTML.
+
+## Chơi và duyệt
+
+- **Màn hình** mở trang chủ Nam Vân. Chọn **Bắt đầu** để thử một nghề. Mỗi phần mở đầu có tranh, vai trò của bạn, đầu việc và hồ sơ những người sẽ gặp. Nhấn vào chân dung để xem thêm.
+- **Làm nhà nước** có đủ 8 lượt trong 5 năm. Mỗi lượt chọn hai hoạt động có thứ tự, chọn cách xử lý rồi xác nhận. Phím A–D chọn đáp án, Esc tạm dừng hoặc đóng hộp thoại. Mở **Sổ tay** để xem quyết định đã chốt, lịch nhân sự và mô hình tài chính. **Thử lại** thay quyết định của lượt hiện tại.
+- **Làm công ty, làm chủ, học nghề và freelance** có tình huống mở đầu riêng với hai lựa chọn và hai hệ quả mỗi nghề. Chọn nghề khác để so sánh. Đây là bốn bản thử độc lập, chưa có ván dài.
+- **Thành phần** cho đổi độ rộng nút, thử nhãn tiếng Việt, phím chữ, trạng thái, chỉ số, các loại giấy, điểm, sao, đồng hồ và hộp thoại. Các hình sao và đồng hồ là mẫu giao diện. Game không chấm sao độ phù hợp nghề hay giới hạn thời gian trả lời.
+- **Tài nguyên** lọc theo nhóm, mở hình để xem kích thước, thông số co giãn và tải WebP.
+- **Tự động** bám theo chiều rộng cửa sổ. Ba nút thiết bị cố định chiều rộng khung ở 1280, 820 hoặc 390 px. Nếu chọn khung rộng hơn máy, vuốt ngang để xem. Ở chế độ tự động, nội dung dài cuộn dọc.
+- Ván hiện tại ở trong bộ nhớ của trang. Tải lại, đổi nghề hoặc về trang chủ sẽ bắt đầu lại. Mục tổng kết trong bộ chọn màn hình dùng ván mẫu E cho tới khi đã chơi hết lượt 8. Cài đặt chữ lớn và giảm chuyển động dùng cho phiên này.
+
+Có thể thêm tham số vào địa chỉ của `index.html`.
+
+| Mục đích | Tham số |
+|---|---|
+| Ẩn thanh công cụ | `?solo=1` |
+| Mở bảng chọn nghề | `?screen=paths` |
+| Mở đầu một nhánh | `?career=office`, `company`, `business`, `trade`, `freelance` |
+| Tình huống lượt 1 sau lịch học và xử lý hồ sơ | `?screen=story&solo=1` |
+| Xem mô hình tích lũy, hoàn vốn | `?screen=finance` |
+| Xem hai lịch điều chuyển | `?screen=rotation` |
+| Thử thành phần hoặc tải ảnh | `?tab=catalog`, `?tab=library` |
+
+## Từ ảnh tham chiếu đến tài nguyên dùng trong game
+
+Các hình được tạo mới theo ngôn ngữ thị giác của mẫu, sau đó cắt từ các bảng hình thành tệp riêng. Nền giấy ngả vàng, mực đậm, bóng cứng, băng dính, sổ lò xo và nút nổi giúp thống nhất năm bối cảnh. Nhãn, số, lời thoại nằm ngoài hình. Logo là một ảnh riêng.
+
+| Nhóm trong `assets/` | Số hình | Sử dụng |
+|---|---:|---|
+| `control` | 10 | Nút dài và phím vuông, mỗi loại có 5 màu |
+| `icon` | 16 | Tiền, tim, sách, cúp, sao, lịch, đồng hồ, thao tác, ghim và dấu |
+| `sheet` | 4 | Giấy sổ, bìa hồ sơ, chồng giấy và giấy dán góc |
+| `trim` | 6 | Logo, ruy băng, băng dính, kẹp, thư và nhãn xé |
+| `portrait` | 14 | Sáu nhân vật ở Nam Vân và tám nhân vật ở bốn nghề khác |
+| `scene` | 15 | Thành phố, nền bàn, năm nơi làm việc, bảy lượt sau và cảnh kết |
+| **Tổng** | **65** | Bản chạy dùng WebP. Gói đồ họa tải riêng có PNG và tọa độ cắt |
+
+Bản PNG đi kèm bản phân phối có `artwork/atlas.json`. Gốc tọa độ ở góc trên trái của từng bảng trong `artwork/sheets`. Dùng `x`, `y`, `width`, `height` để lấy khung hoặc dùng luôn ảnh đã cắt trong `artwork/png`. Bảng mô tả WebP của repo là [manifest.json](manifest.json). `assets.js` chứa bản sao cho phép chạy cục bộ không cần máy chủ.
+
+## Gắn thành phần vào màn hình khác
+
+```html
+<link rel="stylesheet" href="./ui-kit/kit.css">
+<section class="kit">
+  <article class="paper memo">
+    <h2>Nhận hồ sơ</h2>
+    <p>Kiểm tra địa chỉ và tên người thực hiện trước khi ký.</p>
+    <button class="btn jade" style="--height:64px; --type:1.12rem">
+      Xác nhận
+      <img class="icon" src="./ui-kit/assets/icon/check.webp" alt="">
+    </button>
+  </article>
+</section>
+```
+
+- `.kit` giới hạn kiểu thành phần. `.btn` và `.key` có nền kem mặc định. Đổi bằng `.jade`, `.gold`, `.red`, `.purple`. Dùng `disabled` và `aria-pressed` trên nút chọn. Giữ thao tác có nhãn chữ hoặc `aria-label`.
+- `.paper` có các biến thể `.memo`, `.dossier` và `.stack`. Năm mặt nút dài, bốn tờ giấy và một nhãn xé dùng kỹ thuật chín vùng. Mảng `slice` là độ dày theo pixel gốc, lần lượt **trên, phải, dưới, trái**. Ví dụ mặt nút có bốn biên `55 72 65 72`. Giữ góc, kéo cạnh theo một trục, kéo lòng theo hai trục. `--edge` điều khiển độ dày hiển thị của viền giấy.
+- Điều chỉnh `--height`, `--type` cho nút, `--size` cho ảnh và `--value:65%` cho thanh chỉ số. Màu cơ bản, phông và cỡ chạm tối thiểu 48 px ở [kit.css](kit.css). Logo, biểu tượng, chân dung dùng tỉ lệ ảnh gốc. Cảnh toàn màn hình dùng `object-fit:cover` với điểm lấy nét theo bố cục.
+- [showcase.css](showcase.css) và [openings.css](openings.css) dùng truy vấn kích thước khung `.surface`. Cảnh chơi từ 940 px chia hai cột, dưới 940 px xếp dọc, dưới 620 px thu gọn chỉ số và lề giấy. Bảng nghề có năm cột, xuống ba rồi thành danh sách. Tách phần chữ khỏi tranh giúp thay nội dung mà không phải tạo lại ảnh.
+- [content.js](content.js) chứa nội dung từng cảnh. [game.js](game.js) xử lý lịch, thời gian, thu chi, quan hệ, xét chức, dự phòng và chuỗi bổ nhiệm. [preview.js](preview.js) ghép màn hình và xử lý thao tác.
+
+## Kiểm tra và đóng gói
+
+Chỉ cần Node.js 18 trở lên để kiểm tra và xuất bản HTML độc lập. Chạy từ gốc repo.
+
+```sh
+node ui-kit/verify.cjs
+node ui-kit/export.cjs ./5-ways-2-live-ui.html
+node ui-kit/export.cjs ./5-ways-2-live-game.html --solo
+```
+
+Bộ kiểm tra đối chiếu tài nguyên, lộ trình nghề, các mốc tiền và tuổi, 5 ván mẫu, 23.328 chuỗi quyết định ở hai lịch cố định, lịch lãnh đạo, thứ tự xét và thời gian hoàn vốn. Xem [luật thăng tiến](../docs/government/cong-danh.md) và [ván đối chứng](../docs/government/kiem-thu.md).
+
+Phông chữ [Bungee](assets/fonts/bungee-LICENSE.txt) và [Be Vietnam Pro](assets/fonts/be-vietnam-pro-LICENSE.txt) lấy từ Fontsource, kèm giấy phép SIL Open Font License 1.1 trong thư mục `assets/fonts` và bản HTML độc lập.

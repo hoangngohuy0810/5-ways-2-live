@@ -8,17 +8,17 @@
 
 Người mới đi làm có thể biết tên một nghề mà chưa hình dung một ngày làm việc, một kỳ xét chức hoặc một lần bị đồng nghiệp đẩy trách nhiệm. Game dành cho họ một cuộc đời để thử các lựa chọn khó rút lại ngoài đời. Mỗi quyết định cần cho thấy ai được lợi, ai gánh phần việc còn lại và khi nào cái giá xuất hiện.
 
-Ví dụ, giúp Khang hoàn tất danh sách tối nay có thể giúp bà Sáu kịp nhận hỗ trợ. Hai năm sau, chính danh sách ấy trở thành bằng chứng cho “năng lực điều phối” của Khang. Nếu chọn ghi nhận công việc cho cả hai, bạn giữ được dấu vết nhưng phải đối mặt với người sắp phân việc cho mình.
+Ví dụ, giúp Khang hoàn tất danh sách tối nay có thể giúp chị Sáu kịp nhận hỗ trợ. Hai năm sau, chính danh sách ấy trở thành bằng chứng cho “năng lực điều phối” của Khang. Nếu chọn ghi nhận công việc cho cả hai, bạn giữ được dấu vết nhưng phải đối mặt với người sắp phân việc cho mình.
 
 ## Năm cách mưu sinh
 
 | Con đường | Tình trạng thiết kế |
 |---|---|
-| Làm nhà nước | Công chức hành chính. Hồ sơ đầy đủ cho việc thử chương 1, khung toàn sự nghiệp cho sáu chương |
-| Làm công ty | Để trống |
-| Làm chủ | Để trống. Khi mở sẽ cần xét vốn và kinh nghiệm |
-| Học nghề rồi làm nghề | Để trống |
-| Làm freelance | Để trống |
+| Làm nhà nước | Công chức hành chính. Hồ sơ đầy đủ cho việc thử chương 1, khung bảy chương và đoạn kết |
+| Làm công ty | Thử việc ở đội kinh doanh. Chọn giữa gọi khách ngay và học cách lọc dữ liệu |
+| Làm chủ | Mở quầy ăn sáng. Đã phụ bếp, có 30 triệu, phải tính tiền cọc, giá nhập và hàng tồn |
+| Học nghề rồi làm nghề | Tiệm sửa xe. Chọn học tìm lỗi hay phụ ca có thêm tiền công |
+| Làm freelance | Thiết kế bao bì. Cân nhắc phạm vi hợp đồng, đặt cọc và giờ làm |
 
 Một nhân vật có thể đổi cách mưu sinh nhiều lần. Mỗi đường sở hữu luật vận hành, hình thức đánh giá và bộ chỉ số phù hợp với môi trường đó. Chẳng hạn, một lời hứa của trưởng phòng có thể giải thích lý do nghỉ việc nhưng không tự biến thành vốn kinh doanh.
 
@@ -42,7 +42,7 @@ Ngôi thứ hai, lời thoại ngắn, có sắc thái công sở Việt Nam. Đ
 | Sau khi chọn | Phản ứng của người khác, hệ quả thấy được, thay đổi trên phiếu cá nhân |
 | Cuối chương | Biên bản kết quả, câu chuyện phía sau những lần đánh đổi và đối chiếu ưu tiên |
 
-Trong bản duyệt, cột hậu trường mở để tác giả kiểm tra nguyên nhân. Khi diễn thử, chỉ đọc phần dành cho người chơi trước khi chọn. Chưa cần tài khoản, đồ họa, âm thanh hay giao diện phần mềm.
+Trong bản duyệt, cột hậu trường mở để tác giả kiểm tra nguyên nhân. Khi diễn thử, chỉ đọc phần dành cho người chơi trước khi chọn. Bản thử trên trình duyệt mở bằng trang chủ chung. Mỗi hướng đều giới thiệu nơi làm việc, nhiệm vụ và người liên quan trước lựa chọn. Bốn hướng ngoài cơ quan nhà nước dừng sau cảnh mở đầu.
 
 ## Thế nào là một chương đạt yêu cầu?
 

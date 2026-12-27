@@ -12,21 +12,21 @@ Khoanh hai điều trong sáu điều sau. Ổn định · Thu nhập · Quyền
 
 **Điều tôi không muốn đánh đổi** ............................................................................................................................
 
-**Mở ván.** 24 tuổi, chuyên viên, 9 triệu mỗi tháng, chi phí sống 8 triệu. Lịch đổi người hiện từ đầu. Được chọn **Nghỉ việc** trước mỗi lượt và sau lượt 8. Mốc còn lại 0 là lúc chủ trì vừa đổi.
+**Mở ván.** 24 tuổi, chuyên viên, 9 triệu mỗi tháng, chi phí sống 8 triệu. 30 triệu gồm 12 triệu dự phòng. Chỉ giám đốc và phó giám đốc đến hạn mới điều chuyển. Cột “Còn” đếm tới bàn giao Ban điều phối. Được chọn **Nghỉ việc** trước mỗi lượt và sau lượt 8. Mốc còn lại 0 là lúc chủ trì vừa đổi.
 
 | Lượt | Còn | Lịch | Chọn | Tiền T | Sức S | Năng lực N | Ghi nhận G | Tháng đã làm | Ai chịu hậu quả? |
 |---|---|---|---|---|---|---|---|---|---|
-| Gốc | 7 | — | — | 18 | 72 | 40 | 10 | 0 | |
+| Gốc | 7 | — | — | 30 | 72 | 40 | 10 | 0 | |
 | [1](chuong-1.md#luot-1) | 7 | | | | | | | 6 | |
 | [2](chuong-1.md#luot-2) | 6 | | | | | | | 12 | |
 | [3](chuong-1.md#luot-3) | 5 | | | | | | | 18 | |
 | [4](chuong-1.md#luot-4) | 4 | | | | | | | 24 | |
-| [5](chuong-1.md#luot-5) | 3 | | | | | | | 36 | |
-| [6](chuong-1.md#luot-6) | 2 | | | | | | | 48 | |
-| [7](chuong-1.md#luot-7) | 1 | | | | | | | 60 | |
-| [8](chuong-1.md#luot-8) | 0 | | | | | | | 72 | |
+| [5](chuong-1.md#luot-5) | 3 | | | | | | | 30 | |
+| [6](chuong-1.md#luot-6) | 2 | | | | | | | 36 | |
+| [7](chuong-1.md#luot-7) | 1 | | | | | | | 48 | |
+| [8](chuong-1.md#luot-8) | 0 | | | | | | | 60 | |
 
-**Trình tự.** Xem tin đến hạn → hai ô lịch khác nhau → chọn một cách ứng xử → đọc phản hồi → cộng tiền ròng cuối kỳ → ghi số cuối lượt. Bốn lượt đầu cộng 6 T mỗi lượt. Bốn lượt sau cộng 12 T mỗi lượt. Ghi số tháng ở dòng cuối đã chơi nếu nghỉ sớm.
+**Trình tự.** Xem tin đến hạn → hai ô lịch khác nhau → chọn một cách ứng xử → đọc phản hồi → cộng tiền ròng cuối kỳ → ghi số cuối lượt. Sáu lượt đầu cộng 6 T mỗi lượt. Hai lượt cuối cộng 12 T mỗi lượt. Sau khi chi, hạ dự phòng xuống bằng số dư nếu số dư nhỏ hơn dự phòng. Ghi số tháng ở dòng cuối đã chơi nếu nghỉ sớm.
 
 | Ô | Tác động | Ô | Tác động |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Khoanh hai điều trong sáu điều sau. Ổn định · Thu nhập · Quyền
 
 Nếu S dưới 30 sau tin đầu lượt, ô trái phải là R. Cấm ghép L và M. Lượt 8 đóng cả L và M. T không âm, S/N/G trong 0–100. Kiểm tra giới hạn sau từng ô hoặc dòng. Nếu phân vân, RX luôn dùng được.
 
-**Ví dụ một lượt.** Lượt 1 chọn HX rồi 1A. Sau H có 15/69/44/10. Sau X có 15/64/44/14. Học với Vân đưa N lên 46 và quan hệ Vân lên 1. Cộng 6 T rồi điền 21/64/46/14 vào phiếu.
+**Ví dụ một lượt.** Lượt 1 chọn HX rồi 1A. Sau H có 27/69/44/10. Sau X có 27/64/44/14. Học với Vân đưa N lên 46 và quan hệ Vân lên 1. Cộng 6 T rồi điền 33/64/46/14 vào phiếu.
 
 ## Mặt tác giả
 
@@ -60,10 +60,13 @@ L hoặc M tăng 1 tín nhiệm của người tương ứng. Chặn từng quan
 - [ ] **Đầu 2.** 1A giúp S+2.
 - [ ] **Cuối 4.** Khang được giao tổ dù dưới ngưỡng. Ghi nếu có lời hứa 4A.
 - [ ] **Đầu 5.** 2A trừ 4 G, 2B cộng 2 G, 2C trừ 3 S. Giữ giấy 2B và 5A riêng.
+- [ ] **Cuối 5.** Anh Tâm bàn giao cho chị Thu từ đơn vị khác. Các phòng không đổi chức.
 - [ ] **Đầu 6.** Nếu 3B thì G−4, Mai−1.
 - [ ] **Đầu 7.** 6C làm S−4 và G−3, có thêm 3B thì dừng xét. 6D làm Lộc−1. Nếu 5B và Khang từ 2 thì S+2. Công bố Mai.
-- [ ] **Trong 7.** 4A gặp 7B trừ Lộc tổng cộng 2. 7C cần đủ 48 T ngay sau lịch, đánh dấu khoản chi cần giải trình.
+- [ ] **Trong 7.** 4A gặp 7B trừ Lộc tổng cộng 2. 7C cần đủ 36 T ngay sau lịch, đánh dấu khoản chi cần giải trình.
 - [ ] **Đầu 8.** Đổi chủ trì, khóa L và M, xếp lịch và chụp hồ sơ. Đếm chứng cứ. Sau phán quyết áp dụng hậu quả một lần.
+
+- [ ] **Cuối 8.** Anh Hải điều chuyển. Chị Thu, anh Lộc và chị Hạnh lần lượt lên chức. Xét người nhận tổ.
 
 ### Biên bản xét giao tổ
 
@@ -82,7 +85,7 @@ Tra [bảng trọng số](cong-danh.md). Chia N cho 20 và G cho 15, lấy phầ
 ## Chốt ván hoặc tạm dừng
 
 - **Trạng thái**　Đang công tác / Đã nghỉ · chờ chọn đường. Lượt cuối đã nhận lương …　Lượt tiếp theo nếu còn ở cơ quan …
-- **Cuộc đời**　Tuổi …　Kinh nghiệm … tháng　T …　S …　S thấp nhất cuối kỳ …　Kỳ dành cho gia đình …　Dự phòng trọn … tháng
+- **Cuộc đời**　Tuổi …　Kinh nghiệm … tháng　T … (gồm dự phòng …)　S …　S thấp nhất cuối kỳ …　Kỳ dành cho gia đình …　Dự phòng trọn … tháng
 - **Cơ quan**　Chức vụ và thời gian đã giữ …　N …　G …　Lương kỳ tới nếu còn làm …　Người đang chủ trì …
 - **Lịch sử**　Đính kèm hai bảng trên. Kỹ năng đã thể hiện …　Biên bản giữ được …　Lời hứa / trách nhiệm / khoản chi chưa giải quyết …
 - **Ưu tiên thứ nhất**　Tôi từng muốn …　Ở lượt … tôi đã …　Kết quả …

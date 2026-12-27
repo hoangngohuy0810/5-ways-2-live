@@ -8,40 +8,61 @@
 
 Đó là phần người chơi được đọc. Các bảng điểm bên dưới là công cụ để tác giả kiểm tra logic của một cuộc xét **có thiên vị** ở Nam Vân. Không dùng như bảng điểm hay quy trình nhân sự ngoài đời.
 
-## Lịch có thể tính trước
+## Ba sự kiện khác nhau trên lịch
 
-Mỗi tám lượt có một kỳ bàn giao bắt buộc, cách nhau sáu năm game. Đổi người chủ trì ban điều phối, không đồng loạt thay mọi trưởng phòng. Trong thế giới truyện, một người có thể đổi vị trí nhưng vẫn làm việc trong Sở.
+**Điều chuyển lãnh đạo.** Chỉ giám đốc và từng phó giám đốc có nhiệm kỳ 5 năm trong mô hình. Mỗi người có mốc nhận chức riêng. Hạn kế tiếp bằng ngày nhận chức cộng 5 năm. Khi một người được bổ nhiệm sang ghế mới, bỏ hạn cũ và tính lại từ ngày quyết định có hiệu lực. Gặp hai hạn cùng ngày thì xử lý ghế cao trước, kiểm tra lại người còn tại vị trước khi xét hạn tiếp theo.
 
-| Giai đoạn mỗi chương | Việc phải làm | Ví dụ ở chương 1 |
+**Bàn giao ban.** Ban điều phối Bến Sậy là nhiệm vụ kiêm nhiệm. Đổi người chủ trì thay đổi quyền đánh giá hồ sơ. Người giao và người nhận vẫn làm trong Sở. Lịch này giúp người chơi dự báo ai có ảnh hưởng, không tự tạo ra ghế trống. Ở mỗi chương, niêm yết thời điểm ngay từ đầu, mở sổ chuẩn bị ở lượt 6, công bố người nhận ở lượt 7 và bàn giao trước khi xếp lịch lượt 8. Cột “Còn” trên phiếu đếm 7 đến 0. Các lượt bàn giao là 8, 16, 24, 32, 40, 48 và 56.
+
+**Thăng chức nội bộ.** Tổ trưởng, trưởng phòng và chuyên viên không bị điều đi chỉ vì đã làm đủ 5 năm. Khi có vị trí trống, xét những người đủ chuẩn ở bậc ngay dưới trong cùng đơn vị. Ai được chọn thì vị trí cũ của người đó mở ra, mỗi người chỉ lên một bậc trong cùng đợt. Dừng khi nhận người ngoài, hoãn bổ nhiệm, hết ứng viên hoặc đã đến chuyên viên. Thâm niên chung vẫn chạy, thâm niên giữ chức mới bắt đầu lại. Người chơi có thể tranh một ghế vừa mở, kể cả khi chưa tròn năm năm.
+
+### Lịch mẫu của chương đầu
+
+| Mốc | Việc xảy ra | Cơ hội |
 |---|---|---|
-| Lượt 1–5 | Niêm yết ngày và số lượt còn lại. Mọi sự ủng hộ đều có thể thay đổi | Từ lượt 1 biết ngày đổi người. Quyết định riêng cho Khang ở lượt 4 không làm lùi lịch |
-| Lượt 6 | Mở sổ bàn giao, nhắc còn hai lượt | Dấu vết hồ sơ được kiểm tra |
-| Lượt 7 | Công bố bên nhận bàn giao và số suất. Đây là lần cuối có thể chọn L hoặc M | Trước khi xếp lịch, biết Mai thay Lộc và chỉ còn một suất |
-| Đầu lượt 8 | Bàn giao trước lịch, khóa L và M, giữ nguyên điểm quan hệ | Phiếu của Mai có trọng lượng chính, Lộc chỉ còn ảnh hưởng gián tiếp |
-| Cuối lượt 8 | Xét chỗ trống, thông báo người được giao việc và lý do có thể công khai | Quyết định có hiệu lực về lương từ lượt 9 |
+| Ngày vào làm | Anh Hải vừa nhận chức giám đốc. Anh Tâm đã làm phó giám đốc 2,5 năm | Sổ tay báo còn 5 năm và 2,5 năm cho hai vị trí |
+| Cuối năm 2 | Sở lập tổ tạm, Khang được giao phụ trách | Quyết định đặc cách, không có lãnh đạo nào đến hạn |
+| Sau 2,5 năm | Anh Tâm điều chuyển, chị Thu từ ngoài Sở nhận chức phó giám đốc | Chuỗi dừng, các phòng không có ghế trống |
+| Sau 4 năm | Chị Mai thay anh Lộc chủ trì Ban điều phối | Cả hai vẫn là trưởng phòng. Tín nhiệm giữ nguyên, trọng số đổi |
+| Hết năm 5 | Anh Hải điều chuyển, chị Thu lên giám đốc, anh Lộc lên phó giám đốc, chị Hạnh lên trưởng phòng | Tổ Đối chiếu của chị Hạnh nhập với Tổ Nhập liệu. Bạn và Khang tranh một ghế tổ trưởng |
 
-Trên phiếu ghi số lượt còn lại **tính từ lượt đang chơi đến mốc gần nhất, không tính lượt hiện tại**. Ở lượt 1 là 7, lượt 7 là 1, lượt 8 là 0. Các lượt bàn giao là **8, 16, 24, 32, 40, 48**. Cảnh cuối dùng kết quả để bàn giao cho người kế nhiệm khi về hưu. Không trì hoãn chu kỳ vì đã theo phe đang mạnh.
+Chị Thu lên chức sau 2,5 năm làm phó giám đốc. Hạn cũ ở năm 7,5 hết hiệu lực. Chị và anh Lộc cùng được bổ nhiệm năm 5 nên hai hạn mới cùng ở năm 10. Đây là hệ quả của ngày bổ nhiệm trùng nhau. Các vị trí khác vẫn có lịch riêng. Người chủ trì cũ giữ tín nhiệm đã tích lũy và các lời hứa còn hiệu lực.
 
-Lịch đổi người cố định giúp người chơi dự tính thời điểm. Danh tính người mới chỉ được xác nhận trước một lượt. Ví dụ, trước bàn giao một quan hệ tốt với Lộc có thể đem lại 4 điểm. Sau bàn giao, vẫn mối quan hệ đó chỉ còn được 1 điểm. Người chơi biết thời điểm đổi quyền nhưng phải tự cân nhắc liệu có nên thất hứa với người cũ. Từ chương 2, dùng đại diện kế tiếp của hai nhóm theo [khung sự nghiệp](su-nghiep.md). Ghế chủ trì đổi người, quan hệ của hai cá nhân khác nhau không tự chuyển nguyên điểm cho nhau.
+## Thu nhập và thời gian tích lũy
 
-## Chức vụ và cơ hội
+Số liệu dưới đây tính bằng **triệu đồng mỗi năm** theo mô hình hư cấu. Thu ngoài lương là thu nhập bổ sung tiềm năng từ kinh nghiệm và cơ hội nghề nghiệp, chẳng hạn nhuận bút hay giảng dạy. Đây là biến để thử độ nhạy của game. Không coi khoản chi để được ưu ái là nguồn thu thường xuyên.
 
-Đây là lộ trình trong truyện. Phụ trách tổ là nhiệm vụ có thời hạn. Các mức lương gồm cả phụ cấp được mô phỏng, đơn vị triệu đồng mỗi tháng.
+| Bậc | Lương năm | Thu thêm tối đa | Dư sau sinh hoạt ở mức tối đa | Vốn tham chiếu lên bậc kế | Năm tích lũy | Năm hoàn vốn sau bổ nhiệm |
+|---|---|---|---|---|---|---|
+| Chuyên viên | 108 | 0 | 12 | 36 | 3 | 1,29 |
+| Tổ trưởng | 132 | 4 | 40 | 100 | 2,5 | 1,09 |
+| Trưởng phòng | 216 | 12 | 132 | 264 | 2 | 0,92 |
+| Phó giám đốc | 480 | 36 | 420 | 420 | 1 | 0,54 |
+| Giám đốc | 1.188 | 108 | 1.200 | — | — | — |
 
-| Nấc | Lương | N tối thiểu | G tối thiểu | Điều kiện thường và quyền được giao |
-|---|---|---|---|---|
-| Chuyên viên | 9 | — | — | Vị trí khởi đầu. Đối chiếu hồ sơ, kiến nghị, không ký thay cấp duyệt |
-| Phụ trách tổ | 11 | 48 | 25 | Đã qua một đợt đánh giá. Phân công, rà kết quả và đứng tên báo cáo nhóm |
-| Phó phòng | 14 | 60 | 35 | Đã hoàn thành một nhiệm vụ phụ trách tổ. Điều phối giữa các tổ, chịu trách nhiệm phần được giao |
-| Trưởng phòng | 18 | 70 | 45 | Có kỳ đánh giá ở vai trò phó phòng. Phân bổ nhân lực, đề xuất nhân sự |
-| Phó giám đốc | 23 | 80 | 55 | Từng chịu trách nhiệm cả phòng và chủ trì việc liên phòng. Giải quyết xung đột giữa đơn vị |
-| Giám đốc | 30 | 90 | 65 | Từng làm phó giám đốc và có người tiếp quản được công việc cũ. Chịu trách nhiệm chung và chọn hướng ưu tiên |
+Lương giám đốc bằng **11 lần** lương chuyên viên. Tỷ số lương so với nấc liền trước tăng dần qua 1,22 → 1,64 → 2,22 → 2,48. Khi nhận đủ thu bổ sung, tổng thu của giám đốc đạt 12 lần chuyên viên.
 
-Lượt 4 là đợt đánh giá đầu. Quyết định giao tổ cuối lượt 8 có hiệu lực trọn chương 2 nếu người nhận vẫn ở lại. Hết nhiệm vụ tạm mà chưa có quyết định mới thì trở về chuyên viên, giữ kinh nghiệm. Các chức vụ khác được giữ trừ khi có sự kiện điều chuyển, miễn nhiệm, thôi việc hoặc nghỉ hưu. Mỗi đợt thông thường chỉ tiến tối đa một nấc. Khi không có vị trí, hồ sơ tốt giúp có cơ hội nhận dự án hoặc chờ đợt sau.
+- **Dư năm** bằng lương cộng tỷ lệ thu thêm nhân thu thêm tối đa, trừ 96 triệu sinh hoạt. Trong bảng, tỷ lệ bằng 100%. Đổi tỷ lệ ở màn Thu nhập để thử các trường hợp 0%, 50%, 100%.
+- **Năm tích lũy** bằng vốn tham chiếu chia dư năm của bậc hiện tại, tính từ 0 và chưa chi tự chọn. Tiền có sẵn rút ngắn quãng chờ. Có đủ vốn không tự sinh ra ghế.
+- **Năm hoàn vốn** bằng số thật sự đã chi chia chênh lệch tổng thu năm giữa bậc mới và bậc cũ ở cùng tỷ lệ. 36 triệu chia chênh lệch 28 triệu/năm là 1,29 năm. Chỉ tính lương thì bốn mốc hoàn vốn lần lượt là 1,5 / 1,19 / 1 / 0,59 năm.
+- **Giới hạn chi** bằng mức nhỏ hơn giữa vốn tham chiếu và 90% phần tăng lương chính trong thời gian giữ chức còn lại, làm tròn xuống đến triệu. Áp dụng trước khi đưa ra đề nghị ngắn hạn. Khoản này để người đã nhận chức luôn có lãi nếu giữ đến hết hạn kể cả khi thu ngoài lương bằng 0. Tự nghỉ sớm làm thay đổi bài toán.
+- **Đường không tốn vốn** vẫn có thể thắng nhờ nghiệp vụ, uy tín và chứng cứ. Nếu không chi thì thời gian hoàn vốn bằng 0. Ở chương 1, 7C là một khoản chi rủi ro, có thể mất trắng nếu không được bổ nhiệm. Không tự trừ thêm tiền lúc nhận chức. Vốn bậc cao dùng để cân bằng các chương sau.
+
+## Điều kiện xét thông thường
+
+| Bậc | N tối thiểu | G tối thiểu | Điều kiện và trách nhiệm |
+|---|---|---|---|
+| Chuyên viên | — | — | Đối chiếu hồ sơ, kiến nghị, không ký thay cấp duyệt |
+| Tổ trưởng | 48 | 25 | Đã qua một kỳ đánh giá. Phân công, rà kết quả và ký báo cáo tổ |
+| Trưởng phòng | 70 | 45 | Đã phụ trách tổ. Phân bổ nhân lực và đề xuất nhân sự |
+| Phó giám đốc | 80 | 55 | Từng chịu trách nhiệm cả phòng và chủ trì việc liên phòng |
+| Giám đốc | 90 | 65 | Từng làm phó giám đốc, đã chuẩn bị người tiếp quản việc cũ |
+
+Lượt 4 là đợt đánh giá đầu. Quyết định giao tổ cuối lượt 8 có hiệu lực từ lượt 9. Tổ tạm giải thể thì người phụ trách về bậc gốc nếu chưa có quyết định mới, giữ kinh nghiệm đã có. Nếu chưa có ghế trống, có thể nhận dự án hoặc chờ đợt sau.
 
 ## Hai cuộc xét khác nhau
 
-**Lượt 4 · Quyết định đã ký.** Sở lập Tổ Nhập liệu tạm thời cho đợt số hóa. Người chơi vào họp sau khi quyết định đã được ký. Khang có N 32, G 18, chưa đạt cả hai ngưỡng. Lộc đọc ngoại lệ “yêu cầu tiến độ”, có thư giới thiệu từ ông Thạch và nguồn chi hậu thuẫn của gia đình Khang. Không so điểm người chơi ở bước này. Khang được phân việc cho đồng nghiệp và hưởng 11 triệu từ lượt 5 đến hết lượt 8. Bạn vẫn nhận 9 triệu mỗi tháng. Trong 48 tháng chênh lệch thu nhập là **96 triệu**.
+**Lượt 4 · Quyết định đã ký.** Sở lập Tổ Nhập liệu tạm thời cho đợt số hóa. Người chơi vào họp sau khi quyết định đã được ký. Khang có N 32, G 18, chưa đạt cả hai ngưỡng. Lộc đọc ngoại lệ “yêu cầu tiến độ”, có thư giới thiệu từ anh Thạch và nguồn chi hậu thuẫn của gia đình Khang. Không so điểm người chơi ở bước này. Khang được phân việc cho đồng nghiệp và hưởng 11 triệu từ lượt 5 đến hết lượt 8. Bạn vẫn nhận 9 triệu mỗi tháng. Trong 3 năm, chênh lệch lương chính là **72 triệu**, có thể lên đến 84 triệu khi tính cả thu bổ sung.
 
 **Lượt 8 · Một ghế có thể tranh.** Hai nhiệm vụ cũ kết thúc. Khang mất quyền đương nhiên giữ tổ nhưng được phép dự xét theo ngoại lệ của người đang phụ trách. Hồ sơ Khang được chốt trước phiên phản hồi ở N 36, G 34. G gồm cả thành tích tập thể mà người chủ trì hưởng. Việc bạn đòi ghi thêm tên mình chưa xóa tên Khang. Bằng chứng chỉ làm mất ưu thế khi trình ra ở cuộc họp.
 
