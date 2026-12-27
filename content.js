@@ -69,9 +69,9 @@ const chapter = [
     scene:'Anh Thạch vừa gọi nhờ dìu dắt cháu. Khang vào cùng ngày, cùng bậc lương với bạn. Cậu chưa mở được tệp đã đứng tên chủ trì lô hồ sơ đầu tiên.',
     question:'Cuối giờ, bạn sẽ theo ai học việc?',
     options:[
-      ['Học việc cùng chị Vân','Đối chiếu sổ gốc tại quầy','Chị Vân đánh dấu dòng địa chỉ cũ. Ngày cuối kỳ, Khang gửi hai địa chỉ khác chữ nhưng cùng số điện thoại. Bạn biết phải tìm ở trang nào.','van'],
+      ['Học việc cùng chị Vân','Tra theo các bước trong sổ cũ','Chị Vân đánh dấu dòng địa chỉ cũ. Ngày cuối kỳ, Khang gửi hai địa chỉ khác chữ nhưng cùng số điện thoại. Bạn biết phải tìm ở trang nào.','van'],
       ['Đi họp cùng anh Lộc','Ghi biên bản buổi giao ban','Bạn có tên trong biên bản đầu tiên của phòng. Khang lưu số điện thoại của bạn dưới cái tên “cứu hộ”.','loc'],
-      ['Hỏi chị Mai về hồ sơ','Tìm hiểu vì sao hồ sơ bị trả lại','Chị Mai chỉ vào ô chữ ký. “Trống chỗ này là mai người ta lại gọi em.” Bạn ở lại muộn để kiểm tra một lượt.','mai']]},
+      ['Hỏi chị Mai về hồ sơ','Thử dò ngược từ phiếu bị trả','Chị Mai chỉ vào ô chữ ký. “Trống chỗ này là mai người ta lại gọi em.” Bạn ở lại muộn để kiểm tra một lượt.','mai']]},
   {
     title:'Làm nốt giúp em nhé',people:['khang','van','sau'],
     intro:'Quầy trả lại tệp số 16C. Hai cách viết địa chỉ đã biến một người thành hai hộ. Chị Sáu đóng sạp cả ngày để đến đây.',
@@ -88,13 +88,13 @@ const chapter = [
     intro:'Đợt hỗ trợ mới vừa mở. Chị bán cá cầm số 41 đã đóng sạp hai buổi. Chị Oanh, người quen của anh Thạch, mang hồ sơ đến muộn.',
     job:'Sắp thứ tự gọi theo giấy hẹn và kiểm tra xem còn chỗ cho một hồ sơ phát sinh không.',
     speaker:'loc',quote:'Chỗ người quen của anh Thạch. Cũng đủ điều kiện cả. Chỉ đổi một ngày thôi.',
-    scene:'Chị Oanh đặt 3 triệu dưới bìa hồ sơ. “Cho chị về kịp chuyến xe hàng.” Nếu chị được gọi ngay, người số 41 phải về tay trắng.',
+    scene:'Chị Oanh đặt tập hồ sơ trước mặt bạn. “Cho chị về kịp chuyến xe hàng.” Nếu chị được gọi ngay, người số 41 phải về tay trắng.',
     question:'Bạn sắp lại hàng chờ thế nào?',
     options:[
       ['Giữ đúng lượt','Tự giải thích với anh Lộc','Người số 41 nhận kết quả. Anh Lộc nhắc chuyện “thiếu linh hoạt” ở buổi giao ban.','loc'],
-      ['Ưu tiên người quen','Chuyển số 41 sang ngày mai','Người số 41 gấp tờ giấy hẹn cho vào túi. Ngày trên giấy đã khác ngày trong sổ.','thach'],
+      ['Gọi chị Oanh trước, trả lại tiền','Chuyển số 41 sang ngày mai','Bạn trả lại phong bì. Chị Oanh kịp chuyến xe. Người số 41 gấp giấy hẹn bỏ vào túi. Ngày trên giấy đã khác ngày trong sổ.','loc'],
       ['Xin mở thêm ca','Giải quyết cả hai tối nay','Cả hai hộ đều được gọi. Chị Vân ở lại với bạn, bữa cơm ở nhà đã nguội.','van'],
-      ['Nhận 3 triệu của chị Oanh','Số 41 mất lượt, sổ còn ngày hẹn','Chị Oanh kịp chuyến xe. Người số 41 xin bản sao phiếu hẹn trước khi về. Chị Vân nhìn thấy bạn cất tiền.','oanh']]},
+      ['Gọi chị Oanh trước, nhận 3 triệu','Số 41 mất lượt, sổ còn ngày hẹn','Chị Oanh kịp chuyến xe. Người số 41 xin bản sao phiếu hẹn trước khi về. Chị Vân nhìn thấy bạn cất tiền.','oanh']]},
   {
     title:'Quyết định đã ký',people:['loc','khang','van','mai'],
     intro:'Cuối năm thứ hai, phòng họp xét người phụ trách Tổ Nhập liệu. Hồ sơ đề cử còn trống. Tấm biển tên Khang đã in xong.',
@@ -103,9 +103,9 @@ const chapter = [
     scene:'Khang mới 24 tuổi, năng lực 32, thành tích 18. Anh Lộc đọc quyết định giao tổ cho Khang. Cậu sẽ nhận 132 triệu/năm, bạn vẫn nhận 108 triệu.',
     question:'Bạn nhận phần việc nào sau cuộc họp?',
     options:[
-      ['Hứa chốt báo cáo','Cùng nhóm anh Lộc','Anh Lộc ghi tên bạn vào tổ soạn báo cáo và đánh dấu lịch bàn giao.','loc'],
-      ['Rà lại số liệu','Theo nhóm chị Mai','Chị Mai giao chìa khóa phòng lưu. Tên bạn biến mất khỏi lịch tiếp khách của anh Lộc.','mai'],
-      ['Ở lại quầy','Yêu cầu phân việc qua sổ','Đồng nghiệp biết ai làm việc nào. Khang khó nhờ bạn làm hộ bằng tin nhắn hơn.','khang']]},
+      ['Chốt báo cáo theo mẫu cũ','Đứng ra trình bày cùng anh Lộc','Anh Lộc giao bạn trình bày. Mẫu báo cáo vẫn chỉ có một dòng cho người chủ trì.','loc'],
+      ['Thử ghép hai sổ để tìm lỗi','Cùng chị Mai rà lại số liệu','Chị Mai giao chìa khóa phòng lưu. Ghép hai sổ, bạn thấy một hộ có hai ngày hẹn. Tên bạn biến mất khỏi lịch tiếp khách của anh Lộc.','mai'],
+      ['Ở lại quầy, giữ sổ trực cũ','Ghi rõ phần việc để tổ phân ca','Đồng nghiệp biết ai làm việc nào. Khang khó nhờ bạn làm hộ bằng tin nhắn hơn.','khang']]},
   {
     title:'Báo cáo một người',people:['khang','van','loc'],
     intro:'Khang vừa lên làm tổ trưởng. Buổi tổng kết bắt đầu với bản trình bày về cách lọc địa chỉ trùng của cả nhóm.',

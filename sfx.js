@@ -65,7 +65,7 @@ const KeySound=(()=>{
         hit(5,0,.96);
       }else if(/^(advance|life-next|life-resume|paths|route-|home|life-new)/.test(action)){
         hit(4,0,.84);
-      }else if(/^(notes|life-log|summary|finance|life-funds|life-path)$/.test(action)){
+      }else if(/^(notes|summary|finance|life-funds|life-path)$/.test(action)){
         hit(6,0,.66);
       }else if(action==='preview'){
         hit(null,0,.85);hit(5,.148,.78);

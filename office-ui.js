@@ -33,7 +33,7 @@ const Table=(()=>{
       ${Object.entries(Office.weights).map(([k,limit])=>`<div><span>${Office.labels[k]}</span>${meter(b.parts[k]*100/limit,k==='work'?'#35668e':'#147758')}<b>${b.parts[k]}/${limit}</b></div>`).join('')}
       ${b.penalty?`<p>Trừ ${b.penalty} điểm do phản ánh, rủi ro hoặc việc đổi hướng.</p>`:''}</details>`;
   }
-  function network(sheet,x=null){
+  function network(sheet){
     const n=sheet.net;
     if(!n)return '';
     return `<div class="network-log">
@@ -42,9 +42,7 @@ const Table=(()=>{
       <p>${n.rounds} bữa uống theo bàn · Sức ${sheet.s}/${100-n.wear}. ${n.wear?'Mất '+n.wear+' điểm trần sức trong ván này.':'Chưa hao trần sức.'}</p>
       <div class="ties">${Object.entries(n.ties).map(([id,v])=>`<span>${art(id,'portrait')}<b>${Office.name(id)}</b> ${v}/4</span>`).join('')||'Chưa có người quen còn liên lạc.'}</div>
       <small>Từ lượt 17, mỗi đầu chương bớt 1 điểm ở từng mối. Đi cơ sở, theo ban, gặp riêng hoặc giúp người sẽ giữ mối.</small>
-      ${x?`<h3>Người ký, người lỡ ghế</h3>
-      ${x.nominations.map(n=>`<p>Lượt ${n.t} · ${Office.name(n.boss)} đề cử bạn làm ${Service.ranks[n.seat].toLowerCase()}. ${n.won?'Người mất suất là '+Office.name(n.rival)+'.':'Không trúng.'} Chữ ký này đã dùng.</p>`).join('')||'Chưa được đề cử.'}
-      ${x.breaks.map(b=>`<p>Lượt ${b.t} · ${Office.name(b.boss)} phải giải trình. ${Office.name(b.rival)} ${b.settlement==='repair'?'đã rút kiến nghị.':'vẫn giữ kiến nghị.'} Kỳ mở lại sớm nhất là lượt ${b.next}.</p>`).join('')}`:''}</div>`;
+      </div>`;
   }
   function pivot(b){
     if(!b)return '';

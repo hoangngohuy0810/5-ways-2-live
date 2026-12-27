@@ -25,7 +25,7 @@
 .kit .power-choices .key {--height:46px; font:400 1em var(--display)}
 .power-report details {font-size:.9em; border-top:1px dashed #86634b}
 .power-report summary {cursor:pointer; font-weight:800; color:#125646; padding:10px 2px}
-.power-note,.money-log>div {padding:5px 0; border-bottom:1px solid #4b30172e}
+.money-log>div {padding:5px 0; border-bottom:1px solid #4b30172e}
 .money-log>div:last-child {color:#084f3b; font-weight:800; margin-bottom:8px}
 @container modal (width<520px){
   .power-report {font-size:.92em}

@@ -2,6 +2,9 @@
 // Each scene is evaluated against the actual decisions of this run.
 function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
   const t=s.turn,a=s.answers,r=s.rank,first=s.first,old=i=>first[i-1];
+  // The district truck needs one manifest. A shared register makes that possible in time.
+  const shared=a[27]==='own';
+  const lostBox=a[34]==='office'||(a[34]==='truck'&&!shared);
   const by=(craft,lead,bloc,local)=>({craft,lead,bloc,local})[s.path];
   const bid=(person,request,ending,n=0)=>offer(s,'take',person,request,ending,
     r?investment(r-1):3,n?{risk:n}:undefined);
@@ -50,9 +53,9 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
      old(8)==='B'&&file&&p('witness','Nhờ chị Vân đọc hai bản','Biên bản mới có cả chữ ký nhân chứng. Khang im lặng rời phòng.',{proof:2,chair:1,ally:-1})]);
   case 11:return c('Ca trực khó xếp','queue','khang','Em có hẹn trên tỉnh. Hôm nay anh chị xoay giúp nhé.',
     (r?'Bạn là người ký lịch.':'Lịch Khang ký lại có tên bạn ở cả hai ca.')+(s.sheet.k<0?' Khang đã chặn tin nhắn riêng của bạn.':' Tin nhắn chuyển đến trước giờ mở cửa năm phút.'),
-    [p('post',r?'Niêm yết lịch có tên Khang':'Xin công khai số ca từng người','Cả phòng nhận ra chị Phương đã trực thay sáu lần. Khang không mời bạn đi họp cùng.',{proof:1,trust:1,ally:-1}),
-     p('cover','Làm cả hai ca','Không ai phải về tay không. Bạn đứng ăn trưa ở cầu thang.',{s:-8,trust:2,ally:1}),
-     s.sheet.k>=0&&p('swap','Đổi lấy một ca cho mẹ','Khang nhận ca tuần sau nhưng yêu cầu bạn bỏ tên cậu khỏi sổ vắng.',{family:2,risk:1,ally:1})]);
+    [p('post','Đề nghị ban chia lại ca công khai','Cả phòng nhận ra chị Phương đã trực thay sáu lần. Khang không mời bạn đi họp cùng.',{proof:1,trust:1,ally:-1}),
+     p('cover','Tự thu xếp để trực cả hai ca','Không ai phải về tay không. Bạn đứng ăn trưa ở cầu thang.',{s:-8,trust:2,ally:1}),
+     s.sheet.k>=0&&p('swap','Tự đổi với Khang lấy một ca cho mẹ','Khang nhận ca tuần sau nhưng yêu cầu bạn bỏ tên cậu khỏi sổ vắng.',{family:2,risk:1,ally:1})]);
   case 12:return c('Học xa nhà','hospital','sister','Hộp thuốc xanh uống sau cơm. Em nhớ chưa?',
     'Khóa bồi dưỡng duy nhất trong năm trùng lịch tái khám. '+(s.sheet.d?'Những lần bạn đã thay ca giúp chị giữ được mối hàng.':'Cả năm đầu chị phải tự xoay. Chị không thể nghỉ bán thêm.'),
     [p('learn','Đi học, thuê người đưa mẹ','Bạn trở về với chứng chỉ. Mẹ đã học thuộc tên người lái xe.',{t:-8,n:9,family:-2}),
@@ -65,10 +68,10 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
      p('protect','Xác nhận theo nhóm','Mọi người thở phào. Người soạn giữ bản xác nhận mang tên bạn.',{ally:3,risk:2,g:3}),
      (s.risk||s.received>s.returned)?vet():null]);
   case 15:return c('Hạn mới của anh Duy','handover','duy','Tôi sẽ nhận ban năm tới. Mười ngày có kịp không?',
-    by('Mục lục có mười bảy địa chỉ trùng.','Bảng tiến độ còn thiếu người trực đêm.','Nhóm đỡ đầu muốn có một báo cáo đẹp trước ngày bàn giao.','Đò qua bãi còn nghỉ ba ngày vì lũ.')+' Chị Mai trao bạn bản dự thảo cuối.',
-    [p('real','Giữ hạn hai tuần','Chị Mai ký kèm giải thích. Anh Duy khoanh đỏ tên bạn.',{proof:1,trust:1,g:-3}),
-     p('rush','Nhận hạn mười ngày','Cả tổ ở lại đến khuya. Phòng kế hoạch nhớ tên bạn.',{s:-7,g:5,ally:1,family:-1}),
-     s.path==='local'&&p('boat','Bố trí bàn nhận ở bến đò','Hai xóm nộp đơn ngay khi nước rút. Bạn tự trả tiền thuê bạt.',{t:-4,trust:3,n:3})]);
+    by('Mục lục có mười bảy địa chỉ trùng.','Bảng tiến độ còn thiếu người trực đêm.','Nhóm đỡ đầu muốn có một báo cáo đẹp trước ngày bàn giao.','Đò qua bãi còn nghỉ ba ngày vì lũ.')+' Chị Mai đã bố trí đủ người cho hai tuần. Nếu hứa sớm hơn mà lỡ hạn, tên bạn sẽ đứng đầu bản giải trình.',
+    [p('real','Giữ hạn hai tuần đã được bảo đảm','Chị Mai ký kèm giải thích. Anh Duy khoanh đỏ tên bạn.',{proof:1,trust:1,g:-3}),
+     p('rush','Cam kết xong trong mười ngày','Cả tổ ở lại đến khuya. Phòng kế hoạch nhớ tên bạn.',{s:-7,g:5,ally:1,family:-1}),
+     s.path==='local'&&p('boat','Ứng tiền dựng bàn, chờ đò chạy lại','Hai xóm nộp đơn ngay khi nước rút. Bạn tự trả tiền thuê bạt.',{t:-4,trust:3,n:3})]);
   case 16:return review('Phòng mới, người cũ','promotion','duy','Chị Mai đã giao sổ. Tổ lưu động cần người nhận việc.',
     r?'Tổ bạn vẫn còn. Cuộc tách tổ cho phép bạn giới thiệu một người khác.':'Khang giữ tổ cũ. Bạn còn một cơ hội dẫn tổ mới.',
     [p('mentor','Đề cử chị Phương','Chị Phương nhận lịch đào tạo. Bạn nhường buổi trình bày cho chị.',{pupil:1,g:-3,trust:2}),
@@ -82,13 +85,14 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
      s.path==='lead'&&p('joint','Xin đứng tên hai phòng','Bạn tự gánh cả hai báo cáo, được giao chủ trì chung.',{s:-7,g:4},cross)]);
   case 18:return c('Chữ ký thay','mistake','duy','Tôi vừa lên xe. Bản này không thể đợi đến thứ Hai.',
     (r?'Bạn có quyền ký phần của tổ.':'Bạn chỉ được soạn ý kiến trình ký.')+' Con dấu địa chỉ cũ lệch đúng một số nhà. Anh Duy đang đi công tác.',
-    [p('reserve','Ghi ý kiến bảo lưu','Bạn bị nhắc về tiến độ. Bản sao thứ hai nằm trong kho của chị An.',{proof:2,g:-3,chair:-1}),
+    [p('reserve','Bảo lưu, chờ anh Duy duyệt lại','Bạn bị nhắc về tiến độ. Bản sao thứ hai nằm trong kho của chị An.',{proof:2,g:-3,chair:-1}),
      p('pass',r?'Ký phần việc chưa đối chiếu':'Chuyển bản thảo không chú thích','Lô đi đúng giờ. Tên bạn là tên duy nhất ở dòng soát xét.',{g:5,risk:2,chair:2}),
+     p('separate','Tự tách hai hồ sơ trùng số nhà','Bạn tự lập phiếu hẹn riêng. Phần còn lại được chuyển đúng hạn. Hai hộ chờ thêm một tuần, còn bạn phải giải thích vì sao tách lô.',{s:-4,g:2,trust:-1,proof:1,chair:-1}),
      s.path==='craft'&&p('find','Tra lại bản đồ ngoài giờ','Tìm ra hai nhà cùng số ở hai bờ kênh. Chuyến xe về nhà đã hết.',{n:5,s:-7,proof:2})]);
   case 19:return c('Buổi cơm có ghế trống','favor','khang','Cậu em chỉ nhờ thêm một chỗ. Ngày trước phòng cũng kê bàn cho em đấy.',
     'Ghế cạnh bạn để một hồ sơ xin việc. Người ngồi đối diện muốn bạn kể rằng ứng viên đã từng đi cơ sở.',
     [p('test','Mời đến buổi thi chung','Ứng viên xin về sớm khi nghe có bài thực hành. Khang đẩy hóa đơn về phía bạn.',{t:-3,proof:1,ally:-1}),
-     p('favor','Nhận xét có lợi','Một suất thực tập biến mất khỏi thông báo ngày mai.',{ally:2,risk:1,trust:-1}),
+     p('favor','Giới thiệu và trả lại tiền','Một suất thực tập biến mất khỏi thông báo ngày mai.',{ally:2,risk:1,trust:-1}),
      bid('Gia đình ứng viên gửi tiền','Nhận tiền, đứng tên giới thiệu','Người ngồi ghế trống đến nhận việc mà chưa từng mở sổ.')]);
   case 21:return c('Người kế cận biết quá nhiều','office','phuong','Cho em làm thử một bộ, sai đâu anh chị sửa ở đó.',
     by('Bạn đang giữ cách tra hai hệ địa chỉ.','Đoàn cần phó nhóm có thể ký thay lúc bạn đi xa.','Nhóm bảo trợ muốn một đầu mối duy nhất.','Chợ cần người trực khi bạn đưa mẹ đi khám.')+' Có một cam kết dài hạn bên dưới tờ phân công.',
@@ -103,19 +107,19 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
      p('accuse','Đưa thẳng ra giao ban','Đối thủ bị rút khỏi buổi trình bày. Đoàn hỏi ai chịu trách nhiệm về bản sao.',{g:5,risk:a[17]==='her'?1:3,trust:-2}),
      s.risk>0&&vet('Khai phần mình trước đoàn')]);
   case 23:return c('Đổi dấu, đổi người','handover','an','Tôi xin cả phụ lục. Nhất là những dòng không được chấp nhận.',
-    (a[18]==='pass'?'Hồ sơ lượt 18 không có bảo lưu. Người ở bờ bên kia vừa đến nhận nhà.':'Bản đối chiếu từ lượt 18 vẫn nằm trong kho.')+' Tháng tới chị An tiếp quản ban.',
-    [p('open','Mở toàn bộ phụ lục','Người ở bờ bên kia được đối chiếu lại. Phòng mất một chỉ tiêu.',{g:-4,trust:2,risk:a[18]==='pass'?1:-2,proof:1}),
-     p('brief','Gửi mỗi bảng tóm tắt','Báo cáo kịp in. Chị An ghi tên bạn vào danh sách phải đối chiếu.',{g:5,risk:2,ally:1})]);
+    (a[18]==='separate'?'Hai hộ đưa chị An hai phiếu hẹn do bạn tự lập. Chị hỏi ai đã cho phép tách lô.':a[18]==='pass'?'Hồ sơ lượt 18 không có bảo lưu. Người ở bờ bên kia vừa đến nhận nhà.':'Bản đối chiếu từ lượt 18 vẫn nằm trong kho.')+' Tháng tới chị An tiếp quản ban. Trước nay phòng chỉ gửi bản tóm tắt, chưa từng mời người nộp đơn cùng rà phụ lục.',
+    [p('open','Thử mở phụ lục cho dân đối chiếu','Người ở bờ bên kia chỉ ra đúng dòng ghi nhầm ngày. Phòng mất một chỉ tiêu.',{g:-4,trust:2,risk:a[18]==='pass'?1:-2,proof:1}),
+     p('brief','Gửi bảng tóm tắt như mọi kỳ','Báo cáo kịp in. Chị An ghi tên bạn vào danh sách phải đối chiếu.',{g:5,risk:2,ally:1})]);
   case 24:return review('Hai phòng, một trưởng','promotion','an','Tôi cần biết người bị bỏ lại sẽ làm việc ở đâu.',
     (a[17]==='her'?'Chị Phương đến cùng bản danh sách gốc. ':'Người giữ bản danh sách đã xin vắng. ')+'Chị An nhận ban. Hai phòng sáp nhập, một trưởng phòng chuyển lên khối nghiệp vụ.',
-    [p('train','Giữ nhóm hướng dẫn','Bạn đổi cơ hội đứng đầu lấy quyền chọn người học việc.',{n:4,pupil:2,g:-3}),
-     p('bridge','Nhận hồ sơ liên phòng','Ngày đầu đã có hai phòng gọi cùng lúc. Bạn đứng tên chung.',{g:4,s:-6},cross)]);
+    [p('train','Giữ phạm vi hiện tại, kèm người mới','Bạn đổi cơ hội đứng đầu lấy quyền chọn người học việc.',{n:4,pupil:2,g:-3}),
+     p('bridge','Nhận thêm hồ sơ liên phòng','Ngày đầu đã có hai phòng gọi cùng lúc. Bạn đứng tên chung.',{g:4,s:-6},cross)]);
 
   case 25:return c('Đứa cháu thứ hai','office','khang','Giờ em mới hiểu vì sao hồi đó chị Vân cứ bắt em tự tra.',
     'Khang dẫn một người cháu đến đúng cái bàn kê thêm ngày trước. '+(r?'Bạn có quyền giao việc.':'Bạn được nhờ kèm cậu ấy.')+' Phía sau là một xấp hồ sơ chưa bóc.',
-    [p('coach','Giao một hộ, bắt đi tận nơi','Cậu ấy về muộn, đôi giày dính bùn. Lần đầu cậu tự sửa được số nhà.',{pupil:2,s:-6,trust:1}),
+    [p('coach','Tự lên bài tập, cho cậu đi từng hộ','Cậu ấy về muộn, đôi giày dính bùn. Lần đầu cậu tự sửa được số nhà.',{pupil:2,s:-6,trust:1}),
      p('name','Ghi tên cậu vào lô đã xong','Họ hàng Khang gọi cảm ơn. Người làm thật xin rút tên khỏi tổ.',{ally:3,risk:2,pupil:-1}),
-     p('refuse','Đòi phiếu phân công','Bạn tránh được ca làm thay. Khang giữ lại một suất học của nhóm.',{proof:1,ally:-2,g:-2})]);
+     p('refuse','Chờ phòng giao việc bằng văn bản','Bạn tránh được ca làm thay. Khang giữ lại một suất học của nhóm.',{proof:1,ally:-2,g:-2})]);
   case 26:return by(
     c('Mực trên giấy than','archive','phuong','Tờ thứ ba còn in hằn hai cái tên.', 'Bạn phát hiện hai người nhập liệu bị xóa khỏi hồ sơ khen thưởng. Chỉ bản than trong kho chứng minh được.',
       [p('trace','Phục hồi cả năm tên','Bản khen phải in lại. Hai đồng nghiệp hứa ra làm chứng.',{proof:2,s:-5,g:-2}),p('seal','Giữ bản than làm bằng chứng riêng','Bạn giữ được đòn bẩy. Hai người kia không nhận được giấy khen.',{ally:2,trust:-2})]),
@@ -126,10 +130,10 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
     c('Năm người dưới mưa','market','oanh','Lúc kéo mái bạt có năm người. Giờ chỉ còn ba à?', 'Hai người khuân đồ ở chợ không thuộc biên chế. Ban tổ chức không cho ghi tên họ.',
       [p('letter','Xin cả chợ ký thư ghi nhận','Hai người nhận thư tại sạp. Bạn vắng buổi báo cáo.',{trust:4,g:-4,proof:1}),p('tea','Tự chi một bữa cơm','Mọi người ngồi chung một bàn. Danh sách trên giấy vẫn thiếu hai tên.',{t:-5,family:2,trust:1})]));
   case 27:return c('Phần việc không ai ký','hearing','an','Hộ 16C đã có hai biên nhận mà chưa có người xử lý.',
-    'Hai phòng đều nói đã chuyển hồ sơ. '+(r>=2?'Bạn đủ quyền triệu tập cuộc họp.':'Bạn có thể xin làm đầu mối đối chiếu.'),
-    [p('own','Nhận chủ trì đối chiếu','Hai phòng giao bản gốc cho bạn. Sai sót từ đây cũng do bạn trả lời.',{g:5,s:-8,n:4},cross),
-     p('minutes','Xin lập biên bản, chờ phân việc','Hộ dân đợi thêm một tuần. Bạn có chứng cứ mình đã chuyển đúng nơi.',{proof:2,trust:-2,s:3}),
-     s.path==='lead'&&p('force','Chia hạn ngay tại cuộc họp','Hai phòng giải quyết trong ngày. Một tổ trưởng từ chối dự họp lần tới.',{ally:-2,g:7,trust:2},cross)]);
+    'Hai phòng dùng hai sổ riêng. Cả hai đều ghi “đã chuyển”. '+(r>=2?'Bạn đủ quyền triệu tập cuộc họp.':'Bạn có thể xin làm đầu mối đối chiếu.'),
+    [p('own','Mở sổ chung và chủ trì đối chiếu','Hai phòng lần đầu ghi ngày giao nhận trên cùng một trang. Sai sót từ đây cũng do bạn trả lời.',{g:5,s:-8,n:4},cross),
+     p('minutes','Giữ hai sổ, lập biên bản chờ phân việc','Hộ dân đợi thêm một tuần. Bạn có chứng cứ mình đã chuyển đúng nơi.',{proof:2,trust:-2,s:3}),
+     s.path==='lead'&&p('force','Giữ hai sổ, chốt hạn ngay tại cuộc họp','Hai phòng giải quyết trong ngày. Một tổ trưởng từ chối dự họp lần tới.',{ally:-2,g:7,trust:2},cross)]);
   case 29:return c('Một lần bỏ qua','mistake','phuong','Hồi chị Vân sai, mọi người đã làm gì?',
     (a[25]==='coach'?'Người cháu tự mang đến bản kê thiếu một hộ.':'Tin báo lỗi đến từ quầy, sau khi người cháu đã ra về.')+
     (old(6)==='C'?' Bạn vẫn nhớ cái giá của lần gác đơn ấy lại.':' Chữ ký của bạn nằm ngay dưới chữ ký người soạn.'),
@@ -147,21 +151,29 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
      p('limit','Chỉ mời tổ đại diện','Báo cáo xong trước trưa. Người đến sớm nhất không được vào.',{g:5,trust:-2,risk:a[30]==='defer'?3:1}),
      s.risk>0&&vet()]);
   case 32:return review('Một khối công việc','promotion','ha','Anh chị nhận chức hay nhận phần việc khó nhất?',
-    'Chị Hà nhận ban. Một phó giám đốc đến hạn và các phòng chờ chuỗi bổ nhiệm.',
-    [p('joint','Xin điều phối hai phòng','Chức vụ giữ nguyên. Từ nay bạn đứng tên mọi ca liên phòng.',{n:5,s:-6,g:2},cross),
-     p('desk','Nhận bàn hướng dẫn','Không có phụ cấp. Ba người mới biết tự trả lời dân.',{pupil:2,trust:2,g:-3})]);
+    'Chị Hà nhận ban. Một phó giám đốc đến hạn. Cùng ngày, tỉnh mở kỳ thi xử lý hồ sơ khó. Chỉ được chọn một việc để theo đến cùng.',
+    [p('joint','Xin điều phối thêm một phòng','Chức vụ giữ nguyên. Từ nay bạn đứng tên mọi ca liên phòng.',{n:5,s:-6,g:2},cross),
+     p('desk','Giữ một bàn hướng dẫn, không nhận thêm','Không có phụ cấp. Ba người mới biết tự trả lời dân.',{pupil:2,trust:2,g:-3}),
+     p('contest','Thi nghiệp vụ cấp tỉnh','Bạn lọt vào danh sách được mời thi toàn ngành. Tổ có người mới để hỏi việc khó. Ở nhà, bộ đề chiếm nguyên bàn ăn.',{n:5,g:3,s:-6,t:-4,family:-1},{note:'Tự chi 4 triệu. Có thể dự vòng toàn ngành ở lượt 40.'})]);
   case 33:return c('Người từng gọi điện','office','khang','Cậu em nghỉ rồi. Giờ chỉ có anh chị biết năm ấy em đã làm gì.',
     'Người cuối cùng từng làm với anh Thạch đã rời hội đồng. Khang xin xác nhận mình chủ trì lô đầu. '+(file?'Bạn vẫn giữ đủ hai chứng cứ.':'Hồ sơ cũ chỉ còn vài dòng bút chì.'),
     [p('truth','Ghi rõ ai làm từng phần','Khang lặng đi rồi ký vào phần việc của mình. Một chỗ dựa cũ mất hẳn.',{proof:2,ally:-2,risk:-1}),
      p('friend','Ký theo phân công năm đầu','Khang hứa giúp khi tới kỳ xét. Bản phụ lục có chữ ký bạn.',{ally:3,risk:file?3:1}),
      p('silent','Trả lại hồ sơ chưa ký','Bạn tránh cuộc đối đầu. Khang rút tên bạn khỏi nhóm liên lạc.',{s:3,ally:-1,proof:-1})]);
-  case 34:return c('Kho lưu trữ ngập nước','archive','vy','Còn đúng một chuyến xe. Thùng nào lên trước?',
-    'Nước sắp chạm kệ dưới. Hồ sơ hỗ trợ dân ở bên trái, hồ sơ thành tích và chữ ký liên quan đến bạn ở bên phải.',
+  case 34:return c('Kho lưu trữ ngập nước','archive','vy','Xe nhỏ sắp đi. Chị hỏi lần cuối, mình có chờ xe huyện không?',
+    'Xe nhỏ chỉ chở được một thùng. Xe huyện có thể chở cả hai nhưng chỉ nhận một phiếu kê chung. Nếu chờ đến khi nước dâng, bạn có thể mất cả hai thùng.',
     [p('people','Cứu thùng quyền lợi dãy C','Phiếu 16C được phơi trên mái. Bìa thành tích của bạn tan trong nước.',{trust:4,g:-5,proof:1}),
      p('office','Cứu hồ sơ của phòng','Bản nhận xét còn nguyên. Dãy C phải nộp lại những tờ giấy đã xin mười năm trước.',{g:6,trust:-4,proof:1}),
+     p('truck','Bỏ chuyến này, chờ xe huyện',
+       shared?'Bạn xé bản kê từ sổ chung lập ở lượt 27. Xe huyện nhận cả hai thùng. Khi đóng cửa xe, nước đã tới đầu gối.':
+         'Hai phòng kê hai phiếu. Đến lúc xin xong chữ ký thứ hai, nước đã ngập cả hai thùng. Chỉ tờ biên nhận xe đến đúng giờ là còn khô.',
+       shared?{s:-8,proof:2,trust:3,g:4}:{s:-8,proof:-2,trust:-3,g:-5},
+       {note:shared?'Sổ chung của hai phòng vẫn còn.':'Hai phòng vẫn dùng sổ riêng.'}),
      (s.path==='local'||s.pupil>=3)&&p('boats','Gọi đội thuyền đến giúp','Những người bạn từng giúp kéo được cả hai thùng. Bạn chịu tiền sửa thuyền.',{t:-18,s:-6,trust:2,proof:2})]);
   case 35:return c('Rút một chữ ký','hearing','ngoc','Người ta có thể đổi lời. Còn anh chị có đổi bản gốc không?',
-    (a[18]==='pass'?'Bản chuyển thiếu chú thích ở lượt 18 xuất hiện lại.':'Ý kiến của bạn ở lượt 18 còn nguyên.')+' Một đồng nghiệp xin rút chữ ký sau khi nước làm nhòe ngày nhận.',
+    (a[18]==='pass'?'Bản chuyển thiếu chú thích ở lượt 18 xuất hiện lại.':'Ý kiến của bạn ở lượt 18 còn nguyên.')+
+    (a[34]==='truck'?(shared?' Tờ kê đã khô, ngày nhận còn rõ. Một đồng nghiệp nói mình ký vội lúc nước lên và xin rút tên.':
+      ' Chỉ còn bản chụp ở huyện. Một đồng nghiệp xin bỏ tên mình khi lập lại hồ sơ.'):' Một đồng nghiệp xin rút chữ ký sau khi nước làm nhòe ngày nhận.'),
     [p('keep','Giữ nguyên kèm lời giải thích','Biên bản giữ cả hai lời kể. Đồng nghiệp không còn gọi bạn là người nhà.',{proof:2,ally:-2,risk:-1}),
      p('withdraw','Đồng ý thay bản mới','Một lời hứa hỗ trợ được đưa ra. Trang bị thay có bản chụp ở huyện.',{ally:3,risk:3}),
      s.risk>0&&vet('Nộp bản khai trách nhiệm riêng')]);
@@ -197,9 +209,10 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
      s.proof>=4&&p('paired','Trình hai nguồn độc lập','Đoàn kiểm tra chấp nhận bản đối chứng. Bạn giao đi ba chứng cứ.',{proof:-3,risk:-4,trust:2}),
      s.risk>0&&vet()]);
   case 40:return review('Ghế cao nhất của Sở','promotion','lam','Đừng chỉ kể mình đã làm gì. Nếu đi, anh chị để ai ở lại?',
-    'Anh Lâm nhận ban. Giám đốc đến hạn. '+by('Kho cần người chịu trách nhiệm bản gốc.','Ban liên ngành chờ lệnh phân công.','Đã có người hỏi bạn về lời hứa cũ.','Đại diện chợ xin giữ lịch trực cuối tuần.'),
-    [p('teach','Ở lại chuẩn bị người thay','Bạn giao cho học trò một phần quyền ký nháy. Tên bạn lùi xuống dòng thứ hai.',{pupil:3,g:-3,trust:1}),
-     p('link','Đứng đầu đoàn liên phòng','Bạn tiếp nhận cả đơn của đơn vị bạn. Hai buổi tối mỗi tuần dành cho họp.',{g:4,family:-2,n:4},cross)]);
+    'Anh Lâm nhận ban. Giám đốc đến hạn. '+(a[32]==='contest'?'Thư dự thi toàn ngành đến cùng ngày với phiếu ứng cử. Cả hai đều cần có mặt sáng thứ Hai. ':'')+by('Kho cần người chịu trách nhiệm bản gốc.','Ban liên ngành chờ lệnh phân công.','Đã có người hỏi bạn về lời hứa cũ.','Đại diện chợ xin giữ lịch trực cuối tuần.'),
+    [p('teach','Giữ phần việc hiện tại để bàn giao','Bạn giao cho học trò một phần quyền ký nháy. Tên bạn lùi xuống dòng thứ hai.',{pupil:3,g:-3,trust:1}),
+     p('link','Đứng đầu đoàn liên phòng','Bạn tiếp nhận cả đơn của đơn vị bạn. Hai buổi tối mỗi tuần dành cho họp.',{g:4,family:-2,n:4},cross),
+     a[32]==='contest'&&p('finals','Dự vòng thi toàn ngành','Đề thi lại là một địa chỉ có hai tên. Bạn để lại cách giải cho lớp sau. Phòng treo bằng khen ngay trên chiếc ghế người khác vừa nhận.',{g:6,pupil:2,s:-7,family:-2},{note:'Dành cả kỳ này cho vòng thi. Người vào sau có thể học từ bài giải.'})]);
   case 41:return c('Cuốn sổ của chị Vân','office','van','Chị về hưu rồi. Chỗ nào cần sửa thì em cứ viết đè lên.',
     'Chị Vân gửi lại cuốn sổ chèn chân bàn năm ấy. '+by('Bạn có quyền cho sao chụp.','Cấp dưới muốn dùng nó làm quy trình chung.','Một trang có số điện thoại của nhóm bảo trợ.','Mặt sau là sơ đồ từng sạp.'),
     [p('book','Soạn thành sổ hướng dẫn','Người mới có thể tự xử lý. Bạn mất lợi thế của người biết cách duy nhất.',{pupil:3,s:-6,ally:-1}),
@@ -217,7 +230,7 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
   }
   case 43:{
     const memory=old(3)==='A'?'Số 41 được gọi đúng ngày.':old(3)==='C'?'Số 41 nhớ bạn mở thêm ca.':'Số 41 vẫn giữ giấy hẹn sai ngày.';
-    const harm=a[41]==='contract'?'Mỗi cửa dãy C có hai can nước mua ngoài. Chị Vy đang giữ ảnh ngày nghiệm thu.':a[34]==='office'?'Dãy C vẫn phải đi xin lại giấy sau lũ.':'Thùng quyền lợi được cứu sau lũ.';
+    const harm=a[41]==='contract'?'Mỗi cửa dãy C có hai can nước mua ngoài. Chị Vy đang giữ ảnh ngày nghiệm thu.':lostBox?'Dãy C vẫn phải đi xin lại giấy sau lũ.':'Thùng quyền lợi được cứu sau lũ.';
     return c('Về Bến Sậy','market','oanh','Chúng tôi nhớ từng buổi phải kéo cửa sạp xuống.',
       memory+' '+harm+' '+by('Họ muốn đọc trang phục hồi.','Họ đòi biết ai ký quyết định.','Họ nhận ra người được ưu tiên.','Họ để sẵn cho bạn một ghế giữa chợ.'),
       [p('listen','Ở đến khi hộ cuối cùng nói xong','Trời tối lúc bạn về. Một người trả lại tờ biên nhận bị thiếu.',{family:-2,trust:3,proof:1,s:-4}),
@@ -247,20 +260,20 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
      p('quiet','Dành diễn đàn cho người làm trực tiếp','Bạn mất cơ hội xuất hiện. Những cái tên ở trang cuối được đọc lớn.',{ally:-1,pupil:2,proof:1})]);
   case 48:return review('Lại kê thêm một cái bàn','office','quynh','Ba mươi năm rồi. Lần này anh chị đặt bàn mới ở đâu?',
     'Chị Quỳnh nhận ban. Đợt điều chuyển mở ghế mới. '+(a[46]==='client'?'Nhóm giới thiệu Yến.':'Yến đến xin học việc ở tổ bàn giao.'),
-    [p('near','Đặt sát bàn mình','Yến nhìn được từng trang bạn lật. Bạn phải đọc chậm lại.',{pupil:2,s:-4,n:3}),
-     p('front','Đặt ở quầy nhìn ra chợ','Yến thuộc mặt dân rất nhanh. Bạn phải tự xử lý việc tồn.',{trust:3,g:-3,pupil:1})]);
+    [p('near','Kèm tại bàn như hồi bạn mới vào','Yến nhìn được từng trang bạn lật. Bạn phải đọc chậm lại.',{pupil:2,s:-4,n:3}),
+     p('front','Thử để Yến học việc ngay ở quầy','Yến thuộc mặt dân rất nhanh. Bạn phải tự xử lý việc tồn.',{trust:3,g:-3,pupil:1})]);
 
   case 49:{
     const plan={student:['Người học việc do bạn chọn xin trực tiếp kèm Yến.','Giao Yến cho học trò cũ',{pupil:3,g:-2}],
       client:['Nhóm đỡ đầu gửi sẵn lịch đưa đón khách cho Yến.','Nhận lịch tiếp khách',{ally:3,pupil:-2,risk:1}],
       public:['Chợ cử hai hộ kèm Yến qua từng sạp.','Giao ca thực địa cho chợ',{trust:3,s:-5,pupil:1}]}[a[46]];
     return c('Đơn xin học việc','office','yen','Em muốn biết tại sao có người phải đến tận ba lần.',
-      plan[0]+' Bạn không thể đổi đầu mối đã chọn. Chỉ còn quyết định có tự mình dạy thêm hay không.',
-      [p('follow',plan[1],'Yến ghi tên người phụ trách lên bìa. Bạn không còn là người đầu tiên em gọi.',plan[2]),
-       p('evening','Tự kèm thêm buổi tối','Yến đọc được những dòng chữ mờ trong sổ cũ. Bạn lỡ bữa cơm nhà.',{s:-6,family:-2,pupil:3,proof:1})]);
+      plan[0]+' Đầu mối đã chốt. Bạn có thể theo giáo án được giao hoặc tự soạn buổi học riêng.',
+      [p('follow','Theo giáo án được giao · '+plan[1],'Yến ghi tên người phụ trách lên bìa. Bạn không còn là người đầu tiên em gọi.',plan[2]),
+       p('evening','Tự soạn bài, kèm thêm buổi tối','Yến đọc được những dòng chữ mờ trong sổ cũ. Bạn lỡ bữa cơm nhà.',{s:-6,family:-2,pupil:3,proof:1})]);
   }
   case 50:{
-    const original=a[34]!=='office'&&(a[41]==='book'||s.proof>=4);
+    const original=!lostBox&&(a[41]==='book'||s.proof>=4);
     const brief=original?'Phiếu gốc đã được cứu và có thể tra đúng mục.':'Bản gốc không đọc được. Phải dựng lại từ chứng từ của hai bên.';
     const role={inside:['Mở sổ hội đồng','Dấu tiếp nhận xác định được ngày sai. Bạn phải giải trình phiếu nội bộ.',{proof:2,g:-3}],
       outside:['Yêu cầu đối chất thay dãy C','Cả hai bên phải trình bản sao. Bạn bị rút một phần hỗ trợ.',{trust:3,proof:1,ally:-2}],
@@ -291,7 +304,7 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
     (a[33]==='truth'?'Khang mang theo bản hai người đã ký.':a[33]==='friend'?'Khang đòi bạn giữ lời xác nhận năm cũ.':'Khang chưa quên lần bạn trả lại hồ sơ.')+
     ' Cả hai chỉ còn vài năm công tác. Người yêu cầu xem lại năm đầu là Yến.',
     [p('both','Đọc lại cùng cả tổ','Khang nhận phần việc mình bỏ. Bạn cũng phải nhận phần mình từng im lặng.',{proof:2,g:-4,risk:a[33]==='truth'?-2:-1}),
-     p('shield','Xin Khang xác nhận riêng','Bạn có thêm một chữ ký. Yến cất bản tường trình riêng chưa đọc.',{ally:2,risk:2,pupil:-1}),
+     p('shield','Xin Khang ký nhanh, không dò sổ','Bạn có thêm một chữ ký. Yến cất bản tường trình riêng chưa đọc.',{ally:2,risk:2,pupil:-1}),
      (s.proof>=5||a[10]==='witness')&&p('file','Dùng tập chứng cứ gốc','Những cái tên được trả về đúng chỗ. Tình đồng nghiệp cũ đứt hẳn.',{proof:-3,trust:3,ally:-3,risk:-3})]);
   case 54:return c('Buổi họp mở','hearing','ngoc','Phần nào được công bố hôm nay sẽ nằm trong hồ sơ vĩnh viễn.',
     (a[41]==='contract'?'Chị Vy trình ảnh đường nước chưa đấu nối. ':'')+(a[50]==='close'?'Gia đình 16C ngồi ngay hàng đầu.':'Yến đã ghim bản đối chiếu 16C lên bảng.')+
@@ -310,13 +323,15 @@ function CareerScenes(s,{pick:p,card:c,fork,offer,hearing,paths,investment}){
     [p('joint','Ký cùng đầu mối đã chọn','Một bản ở Sở, một bản về tổ. Cả hai phải trả lời nếu dân hỏi.',{pupil:2,proof:1,s:-4}),
      p('solo','Tự nhận trách nhiệm cuối','Người mới tránh được một lần giải trình. Bạn phải có mặt đến ngày chót.',{trust:3,s:-5,risk:1})]);
   case 57:return c('Nửa năm dạy việc','office','yen','Sáng mai nếu anh chị không tới, em có tự mở cửa được không?',
-    (a[41]==='book'?'Cuốn hướng dẫn nằm ngay trên bàn.':'Yến chỉ có mấy số điện thoại.')+
+    (a[40]==='finals'?'Yến mang bài giải của bạn từ kỳ thi toàn ngành.':a[41]==='book'?'Cuốn hướng dẫn nằm ngay trên bàn.':'Yến chỉ có mấy số điện thoại.')+
     (a[46]==='public'?' Đại diện chợ đã tới giữ chìa thứ hai.':a[46]==='client'?' Người được nhóm cử còn bận tiếp khách.':' Người học trò cũ ngồi quan sát.')+
-    (a[49]==='evening'?' Những tối bạn kèm riêng đã giúp em đọc được bản gốc.':' Yến vẫn quen chờ người khác quyết thay.'),
-    [p('alone','Để Yến tự xử lý ca cuối',s.pupil>=5||a[41]==='book'?'Yến tìm đúng trang rồi tự gọi số tiếp theo.':'Yến phải xin hẹn lại. Hôm sau em tự đến mở cửa từ sớm.',{pupil:2,g:-3,trust:s.pupil>=5||a[41]==='book'?2:-2}),
+    (a[49]==='evening'?' Những tối bạn kèm riêng đã giúp em đọc được bản gốc.':' Yến vẫn quen chờ người khác quyết thay.')+
+    ' Còn mười phút trước chuyến đò cuối. Bạn làm thì chắc kịp. Nếu để Yến tự chốt sổ mà em tra không ra, người đang đợi phải đi thêm một chuyến.',
+    [p('alone','Để Yến tự xử lý ca cuối',s.pupil>=5||a[41]==='book'||a[40]==='finals'?'Yến tìm đúng trang rồi tự gọi số tiếp theo.':'Yến phải xin hẹn lại. Hôm sau em tự đến mở cửa từ sớm.',{pupil:2,g:-3,trust:s.pupil>=5||a[41]==='book'||a[40]==='finals'?2:-2}),
      p('do','Làm nốt cho kịp giờ','Hộ cuối nhận giấy. Yến vẫn chưa một lần tự chốt sổ.',{trust:2,pupil:-3,s:-4}),
      s.family>2&&p('rest','Dùng nốt ngày nghỉ với mẹ','Cả nhà ăn sáng mà không có tiếng chuông điện thoại. Người trực thay giữ bản hướng dẫn.',{family:3,pupil:-1,g:-3})]);
   case 58:return c('Ngày cuối ở phòng','sunset','yen','Cái bàn lại kênh rồi. Mình kê bằng gì bây giờ?',
+    (a[57]==='alone'?'Yến đã mở cửa từ sớm. Lần này em tự kéo chiếc bàn ra gần quầy. ':a[57]==='do'?'Yến đặt sổ trước mặt bạn, ngón tay vẫn chỉ vào chỗ cần ký. ':'')+
     'Buổi chiều cuối cùng. '+by('Tủ bản gốc còn một chìa.','Con dấu nằm cạnh quyết định nghỉ.','Máy điện thoại hiện một cuộc gọi của nhóm cũ.','Chợ đã dọn một chỗ ngồi bên cửa sổ.')+
     ' Sau hôm nay, bạn không còn quyền ký. Hồ sơ còn treo sẽ theo kết luận cuối.',
     [p('ledger','Để lại một trang viết tay','Bạn viết cách tra số nhà và cả tên người đã chỉ cho mình.',{pupil:2,s:-3}),

@@ -58,8 +58,6 @@
 .month-list li {display:grid;grid-template-columns:auto 1fr;gap:10px;padding:9px 0;border-top:1px dashed #ae8b64}
 .month-list li>span {font-size:.86em;font-weight:700;color:#865126}
 .month-list li b {color:#0c5847}
-.yearbook.archived {margin:5px 0 0 0;font-size:.95em}
-.yearbook.archived .month-list {padding:0}
 .effect-flags {display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
 .flag-change {font-size:.92em;border-radius:5px;padding:3px 6px;font-weight:600}
 .preview-delta,.alignments {padding:9px 11px;background:#fff8e7b8;border:1px dashed #886a48;border-radius:8px}
@@ -114,3 +112,7 @@
   .month-list li {display:block}
   .month-list li>span {display:block}
 }
+
+.terms-box .life-options {margin:10px 0}
+.terms-box .effect-flags {font-size:.89em}
+.terms-box .life-options .key {--height:38px;--touch:38px}

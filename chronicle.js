@@ -92,13 +92,15 @@ const Chronicle=(()=>{
         'Trong thùng tài liệu sáp nhập có một chứng nhận mang tên chị Phương. Lần này thư ký mời đúng người đi thực địa.') :
         a[17]==='me'?'Tổ thực địa nhờ người đứng tên chỉ đường tới dãy C. Họ gửi tin nhắn thẳng cho bạn.':
         'Hai phòng đều giữ bản báo cáo. Đến lúc sửa, hai điện thoại trên bàn bạn cùng reo.'];
-      case 22:return [18,a[18]==='reserve'?'Có người xin bản bảo lưu cũ. Ở mép giấy còn nét bút ghi giờ xe của anh Duy lăn bánh.':
+      case 22:return [18,a[18]==='separate'?'Hai gia đình ở hai bờ mang tới hai tờ hẹn. Tên bạn nằm trên cả hai phiếu.':a[18]==='reserve'?'Có người xin bản bảo lưu cũ. Ở mép giấy còn nét bút ghi giờ xe của anh Duy lăn bánh.':
         'Dấu địa chỉ cũ lại xuất hiện. Người đến hỏi lần này có mang cả máy ghi âm.'];
       case 26:case 29:return [25,a[25]==='coach'?'Người cháu của Khang mang theo sổ tay. Trang đầu em ghi bằng mực đỏ “đếm lại số hộ”.':
         'Hộ 16C gọi lên phòng. Người mới nhận máy lại chuyển cho người đã từng sửa việc của Khang.'];
       case 31:case 34:return [30,a[30]==='defer'?'Một người mang phiếu hẹn tới so ngày. Báo cáo hôm ấy ghi đã xong, phiếu hẹn thì chưa hết hạn.':
         a[30]==='count'?'Bốn mươi số tra cứu được chép lên bảng ở chợ. Người bán hàng lần lượt lấy bút gạch tên nhà mình.':
         'Nhóm chuyên trách xin lịch họp. Chỗ ký bảo lãnh trên danh sách bốn mươi hộ vẫn là tên bạn.'];
+      case 35:if(a[34]==='truck')return [34,a[27]==='own'?'Tờ kê chung đã khô. Người từng chê bạn bày thêm sổ hỏi xin mẫu để thi đua.':'Bản kê hoàn thành sau trận lũ được xếp loại đúng mẫu. Hai thùng giấy thì phải cân theo ký.'];break;
+      case 38:if(a[32]==='contest')return [32,'Bộ đề tỉnh năm ấy giờ nằm trên bàn người học việc. Em đã đánh dấu cả những cách giải mà đáp án bỏ sót.'];break;
       case 39:case 44:return [38,a[38]==='inside'?'Bảo vệ mở cửa phòng hội đồng cho bạn. Một hộ dân ngoài hành lang cất tờ giấy định nhờ bạn đứng đơn.':
         a[38]==='outside'?'Trong sổ khách, bạn được ghi là đại diện dãy C. Thẻ cơ quan không mở được cửa buổi chấm hồ sơ.':
         'Thư ký gọi tên bạn ở mục nhân chứng. Phiếu biểu quyết được chuyền thẳng sang người bên cạnh.'];
@@ -110,6 +112,7 @@ const Chronicle=(()=>{
       case 47:case 50:case 56:return [46,a[46]==='public'?'Người trực chợ tới mở kho. Cả phòng đợi một chữ ký của người không có tên trong biên chế.':
         a[46]==='student'?'Người được giao chìa khóa đã tới trước bạn. Trên bàn, sổ mở đúng trang cần tra.':
         'Nhóm bảo trợ gọi người giữ chìa khóa đi từ sáng. Cả tổ xếp hàng đợi một người.'];
+      case 49:if(a[40]==='finals')return [40,'Yến chép bài giải đạt giải toàn ngành, rồi hỏi tại sao trong đề thi người dân được nhận giấy nhanh thế.'];break;
       case 54:case 57:return [47,a[47]==='error'?'Yến gạch chân lời cảnh báo trong bài phát biểu. Em chép lại tên hộ từng bị bỏ sót.':
         'Bài phát biểu ngày ấy được in lại. Người mới đọc tới đoạn khen thành tích, hỏi xin bản phân công.'];
     }
@@ -220,7 +223,7 @@ const Chronicle=(()=>{
     }
     if(meal)table();else ties();
     if(meal&&group)ties();
-    else if(r.echo)put('Từ lượt '+r.echo[0],r.echo[1]);
+    else if(r.echo)put('Dư âm trong kỳ',r.echo[1]);
     else if(r.path&&t%3===1)track();
     else if(span===12)put('Ngoại giao '+a.talk+'/15',a.talk>=10?
       pick('Bạn chưa kịp giới thiệu, người xếp chỗ đã nhớ bạn ngồi bàn nào.','Cả phòng nhờ bạn gọi cuộc điện thoại mà không ai muốn nhận là của mình.'):
@@ -250,7 +253,7 @@ const Chronicle=(()=>{
         'Ở dãy C, người ta truyền tay nhau mẫu đơn đã điền sẵn. Chỉ để trống ngày hẹn lần sau.',
         'Một người cầm giấy hẹn hỏi bảo vệ xem hôm nay quầy có làm việc đúng giờ ghi ở cổng không.'));
     }
-    if(r.echo&&meal&&group)put('Từ lượt '+r.echo[0],r.echo[1]);
+    if(r.echo&&meal&&group)put('Dư âm trong kỳ',r.echo[1]);
     else if(half)put('Liên hệ trong phòng',t<=8?
       (a.k>=1?'Khang gọi thẳng cho bạn thay vì nhắn vào nhóm. Chuyện cần nhờ vẫn là phần việc của cậu.':'Khang chuyển lời qua thư ký. Cùng một phòng, tờ giấy phải đi qua ba bàn.'):
       boss+' nhận bản tổng hợp. '+(a.chair>0?'Tên bạn được đọc trước khi cuộc họp chuyển mục.':'Thư ký chỉ đọc tên đơn vị, phần người làm để trong phụ lục.'));

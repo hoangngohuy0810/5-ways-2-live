@@ -64,16 +64,16 @@ const Insights=(()=>{
       <p class="carry">Chị Mai đã nhận quyền chủ trì Ban điều phối từ đầu năm. Chị chủ trì phiên xét tổ. Việc bàn giao ban và việc bổ nhiệm phó giám đốc là hai quyết định riêng.</p>
       <div class="popup-actions">${btn('Đã rõ','close','jade','check')}</div></div>`,'wide');
   }
-  function list(r,archive=false){
+  function list(r){
     const events=Chronicle.months(r);
     const first=events[0];
-    return `<div class="yearbook ${archive?'archived':''}">
-      ${archive?ledger(r):`<div class="monthly-card">
+    return `<div class="yearbook">
+      <div class="monthly-card">
         <div class="month-top">${art('calendar')}<b>Năm ${first.year} · Tháng <span>${pad(first.month)}</span></b><small>1 / ${events.length}</small></div>
         <div class="month-copy"><strong>${first.why}</strong><p>${first.text}</p></div>
         <div class="month-path" aria-hidden="true">${events.map((e,i)=>`<i class="${!i?'read':''}"></i>`).join('')}</div>
-      </div>`}
-      <details class="month-list"><summary>${archive?'Năm '+first.year+' · ':''}Đọc lại ${r.span} tháng</summary>
+      </div>
+      <details class="month-list"><summary>Diễn biến ${r.span} tháng trong kỳ</summary>
         <ol>${events.map(e=>`<li data-month="${pad(e.month)}"><span>Tháng ${pad(e.month)}</span><div><b>${e.why}</b><p>${e.text}</p></div></li>`).join('')}</ol>
       </details></div>`;
   }
@@ -190,16 +190,13 @@ const Insights=(()=>{
       return `<tr><th scope="row">${art(id,'portrait')}<div><b>${p.name}</b><small>${p.age} tuổi · ${p.role}</small>${marks.map(m=>`<em>${m}</em>`).join('')}</div></th>
         <td class="${tone('trust',trust||0)}">${bond}</td><td>${n}/4<span class="bond-bar">${[1,2,3,4].map(v=>`<i class="${n>=v?'on':''}"></i>`).join('')}</span></td></tr>`;
     };
-    const selected=history.at(-1);
-    const group=selected&&side(selected.keys);
     const order=[camp,...blocks.map((_,i)=>i).filter(i=>i!==camp)];
     showDialog('Quan hệ và phe phái',`<div class="factions">
       <div class="chair-info">${art(active,'portrait')}<div><small>${end?'Kết kỳ':'Lượt'} ${t} · Chủ trì ban</small><b>${officeName(active)}</b>
         <span>${t<8?'Chị Mai nhận ban ở lượt 8.':t>=56?'Nhiệm kỳ cuối trước khi bạn nghỉ.':'Đổi chủ trì ở lượt '+(8*(1+Math.floor(t/8)))+'.'}</span></div></div>
       <p>${Object.keys(sheet.net.ties).length} mối còn liên lạc · Ngoại giao ${sheet.net.talk}/15 · Phán đoán ${sheet.net.read}/10</p>
-      <p>${group?'Lịch gần nhất theo '+faction(group,selected.t||selected.turn).name+'. ':''}${s?'Tín nhiệm ban '+signed(s.chair)+' · Dân tin '+signed(s.trust)+' · Hậu thuẫn '+s.ally+'.':''}</p>
+      ${s?`<p>Tín nhiệm ban ${signed(s.chair)} · Dân tin ${signed(s.trust)} · Hậu thuẫn ${s.ally}.</p>`:''}
       <p class="legend"><b>Tín nhiệm</b> từ −3 đến +3 với bốn đồng nghiệp đầu đời${s?' (chốt cuối năm 5)':''}. Dấu “—” nghĩa là không chấm riêng. <b>Liên lạc</b> đo độ gần gũi, từ 0 tới 4. Từ lượt 17, mỗi mối giảm 1 vào đầu mỗi chương.</p>
-      ${late?`<button class="notice-link" data-act="loc-order">Xem quyết định bổ nhiệm anh Lộc ↗</button>`:''}
       ${order.map(i=>{
         const [group,note,ids]=blocks[i];
         const members=ids.filter(id=>known.has(id));
