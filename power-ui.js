@@ -24,7 +24,9 @@ function powerAct(value){
   }
   const run=activeRun==='trial'?trial:continuation;
   if(value==='meal')return Table.open({base:run.game.sheet,invite:Power.invite(run.game)},id=>{
-    run.game=Power.dine(run.game,id);powerView(run.game);
+    const before=run.game,now=Power.dine(before,id);run.game=now;
+    const snap=s=>Chronicle.snap(s.sheet,{ally:s.backing,risk:s.risk});
+    Insights.meal(now.dinner,snap(before),snap(now));
   },true);
   if(value.startsWith('pick-'))run.game=Power.choose(run.game,value.slice(5));
   powerView(run.game);
@@ -108,7 +110,6 @@ function powerView(s){
     ${last?`<div class="power-last"><b>${last.label}</b> · ${last.message}</div>`:''}
     ${powerScene(s)}
     ${Table.badge({invite:Power.invite(s)},'power-meal')}
-    ${s.dinner&&!s.index&&s.phase==='offer'?`<p class="dispatch">${s.dinner.result}</p>`:''}
     <div class="power-choices">${decisions.map(([key,label,hint],i)=>`<button data-act="power-pick-${key}">
       <span class="key ${['accept','pay'].includes(key)?'red':i===0?'jade':'gold'}">${stepCode(i)}</span>
       <span><b>${label}</b><small>${hint}</small></span></button>`).join('')}</div>

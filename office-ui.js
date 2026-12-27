@@ -20,7 +20,7 @@ const Table=(()=>{
       <div class="life-options">${invite.options.map((o,i)=>`<button data-act="table-${o.id}" ${o.cost>base.t?'disabled':''}>
         <span class="key ${o.wear||o.favor?'red':i===1?'jade':'gold'}">${stepCode(i)}</span><span><b>${o.label}</b>
         <small>${o.cost>base.t?'Thiếu '+(o.cost-base.t)+' triệu':o.hint}</small></span></button>`).join('')}</div>
-      <small>${invite.options.some(o=>o.wear)?'Ngủ bù chỉ hồi đến trần sức. ':''}${trial?'Chỉ chọn một lần trong nhiệm kỳ thử.':'Chọn lại được trước khi chốt lượt. Đóng cửa sổ để giữ phương án đang hiện.'}</small></div>`,'wide social-modal');
+      <small>${invite.options.some(o=>o.wear)?'Ngủ bù chỉ hồi đến trần sức. ':''}${trial?'Chỉ chọn một lần trong nhiệm kỳ thử.':'Chọn lại được trước khi chốt lượt. Đóng cửa sổ để giữ “'+q.receipt.label+'”.'}</small></div>`,'wide social-modal');
   }
   function act(id){
     if(!accept)return;

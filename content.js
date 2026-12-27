@@ -146,7 +146,7 @@ const chapter = [
     intro:'Chị Mai đã nhận sổ bàn giao. Cuối năm thứ năm, giám đốc đến hạn điều chuyển. Nếu Sở bổ nhiệm người trong đơn vị, các ghế dưới sẽ lần lượt mở ra.',
     job:'Hoàn tất hồ sơ dự xét. Cần 20 sức và không bị đình xét. Chuyên môn chiếm tối đa 30 điểm, các yếu tố khác 70 điểm.',
     speaker:'mai',quote:'Hôm nay có một chùm chìa khóa, hai người có tên. Mời anh chị bổ sung cho hồ sơ của mình.',
-    scene:'Chị Thu lên giám đốc, anh Lộc lên phó giám đốc, chị Hạnh lên trưởng phòng. Còn ghế tổ trưởng. Bạn và Khang cùng làm 5 năm. Cậu đã có 3 năm quản lý.',
+    scene:'Tờ trình đề nghị chị Thu lên giám đốc, anh Lộc lên phó giám đốc, chị Hạnh lên trưởng phòng. Ghế tổ trưởng sắp trống. Bạn và Khang cùng làm 5 năm. Cậu đã có 3 năm quản lý.',
     question:'Bạn sẽ phát biểu thế nào?',
     options:[
       ['Xét hồ sơ cá nhân','Để hội đồng so hai hồ sơ','Hội đồng dùng hồ sơ đã nộp.','folder'],
