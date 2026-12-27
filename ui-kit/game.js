@@ -3,6 +3,7 @@
 // Months are elapsed months. The initial post is held until the effective date.
 const Service = (() => {
   const office=typeof module==='undefined'?Office:require('./office.js');
+  const {snap}=typeof module==='undefined'?Chronicle:require('./chronicle.js');
   const months = [6,6,6,6,6,6,12,12];
   const elapsed = n => months.slice(0,n).reduce((a,b)=>a+b,0);
   const term = 60;
@@ -116,13 +117,21 @@ const Service = (() => {
   function settle(history,keys,choice,night,legacy=false){
     const turn=history.length+1;
     if(!changes[turn-1]?.[choice])throw new Error('Lựa chọn không hợp lệ');
-    const {sheet}=opening(history),{sheet:before,receipt}=evening(history,keys,night,legacy);
+    const {sheet}=opening(history),{sheet:before,receipt,base}=evening(history,keys,night,legacy);
     const delta={...changes[turn-1][choice]};
     if(turn===7 && choice===1 && history[3].choice===0)delta.l=-2;
     const verdict=turn===8?review(before,history,choice,legacy):null;
     // Pay only after checking that the expense can be paid immediately.
-    const after=office.first(add(add(before,delta),{t:months[turn-1]*savings(0)/12}),turn,choice);
-    return {turn,keys:[...keys],choice,before,after,verdict,receipt,legacy,draw:sheet.reserve-after.reserve};
+    const action=office.first(add(before,delta),turn,choice);
+    const after=add(action,{t:months[turn-1]*savings(0)/12});
+    const report={t:turn,at:elapsed(turn-1),span:months[turn-1],rank:0,wage:pay[0],living,
+      choice,keys:[...keys],meal:receipt,start:snap(history.at(-1)?.after||initial()),open:snap(sheet),
+      plan:snap(base),before:snap(before),action:snap(action),settled:snap(action),end:snap(after),
+      outcome:turn===4?'Khang được giao Tổ Nhập liệu. Từ kỳ tới, mỗi tháng cậu nhận hơn bạn 2 triệu.':
+        turn===5?'Anh Tâm rời Sở. Chị Thu từ đơn vị khác về nhận ghế phó, nên không có ghế trống bên dưới.':
+        turn===7?'Thông báo treo ở phòng họp. Đầu năm tới chị Mai nhận ban, anh Lộc vẫn giữ Phòng Xác minh.':
+        turn===8?'Anh Lộc lên phó giám đốc, chị Hạnh nhận phòng. '+(verdict.result==='won'?'Bạn nhận chìa khóa tổ.':'Khang nhận chìa khóa tổ.') :''};
+    return {turn,keys:[...keys],choice,before,after,verdict,receipt,report,legacy,draw:sheet.reserve-after.reserve};
   }
 
   // An internal promotion opens up the former position. Outside hires end the chain.

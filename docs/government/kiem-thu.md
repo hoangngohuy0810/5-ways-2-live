@@ -115,6 +115,12 @@ Chạy `node ui-kit/verify.cjs`. Phần đường dài chạy 512 ván theo dãy
 - Một ván lên giám đốc có cả hai khoản 450 và 420 triệu. Một ván không tranh ghế vẫn kết thúc đúng 60 tuổi với 36 × 108 triệu lương trước sinh hoạt.
 - Phát hiện sai phạm lúc tiền mặt không đủ phải thu dần, khóa dự xét và giữ lại dư nợ. Kết thúc lượt 58 không được chốt thêm lượt.
 
+### Kết quả và chuyện từng tháng
+
+Chạy `node ui-kit/verify.cjs` từ thư mục gốc. Kiểm tra đủ 432 tháng liên tiếp, 27 lựa chọn đầu, phép đối chiếu chỉ số qua từng bước, lịch đổi ban, tác động riêng của hai cách uống và khả năng dựng lại đúng cùng diễn biến từ bản lưu. Mỗi ván trong 512 ván mẫu còn được kiểm tra số tháng, nội dung và tổng tiền thực nhận từng kỳ.
+
+Khi thử trên trình duyệt, đổi từ uống rượu sang uống trà rồi chọn lại rượu. Kết quả đầu và cuối phải giống nhau. Mở bảng quan hệ từ lịch, quay lại và kiểm tra hai ô đã chọn. Ở lượt 8, xem quyết định bổ nhiệm trong tình huống thắng lẫn khi rút tên. Sau khi nghỉ hưu, tải lại trang và kiểm tra nhật ký có đủ 58 lượt.
+
 ## Việc cần quan sát khi có người chơi thật
 
 1. Đọc tới lượt 4, chưa tiết lộ điểm ẩn. Hỏi họ biết vì sao Khang lên trước và còn quyết định nào trong tầm tay mình. Nếu họ chỉ thấy “game bắt thua”, làm rõ dấu vết ở lượt 2 và quyền sử dụng chúng.

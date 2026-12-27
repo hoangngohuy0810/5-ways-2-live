@@ -16,17 +16,21 @@ const longGame=(()=>{
     dung:['Anh Dũng',40,'Cán bộ Hậu kiểm',15,15],
     vy:['Chị Vy',37,'Kế toán dự án',14,20],
     nam:['Nam',25,'Chuyên viên nhập liệu',2,10],
+    tuan:['Anh Tuấn',43,'Chủ nhà thầu xây dựng',17,25],
     duc:['Anh Đức',45,'Lãnh đạo đơn vị bạn',22,25]
   };
   function profileFor(who,year,x){
     let [name,age,role,years,start]=names[who]||[...cast[who].slice(0,4),0];
-    if(who==='loc')role='Phó giám đốc';
+    if(who==='loc')role=year<10?'Phó giám đốc':'Đã điều chuyển khỏi Sở';
+    if(who==='hanh')role='Trưởng phòng Xác minh';
+    if(who==='thu')role=year<10?'Giám đốc Sở':'Đã điều chuyển khỏi Sở';
+    if(['hai','tam'].includes(who))role='Đã điều chuyển khỏi Sở';
     if(who==='khang')role=year>=32?'Đồng nghiệp cũ':x.firstRank?'Chuyên viên':'Tổ trưởng Xác minh';
     if(who==='ngoc'&&year>13)role='Trưởng đoàn thanh tra';
     if(who==='duc'&&x.rank===4)role='Phó giám đốc đơn vị bạn';
     if(who==='yen'&&year>=31)role='Chuyên viên';
     const now=age+year-start;
-    const retired=now>=60&&!['sister','oanh'].includes(who);
+    const retired=now>=60&&!['sister','oanh','sau','tuan'].includes(who);
     return {name,age:fmt(now),role:retired?'Đã nghỉ hưu':role,
       length:fmt(years+(retired?60-age:year-start))};
   }
@@ -101,8 +105,9 @@ const longGame=(()=>{
     return btn(n===58?'Xem kết đời':'Tiếp tục · '+(data.long?n+1:n)+'/58','life-resume','gold');
   }
   function goalBox(){
-    showDialog('Hai ưu tiên đầu đời',`<div class="report"><p>Chọn hai điều bạn muốn giữ, theo thứ tự. Khi bạn nghỉ hưu, sổ tay sẽ đối chiếu với những việc đã xảy ra.</p>
-      <div class="slot-grid">${Saga.priorities.map((v,i)=>`<button class="slot" data-act="life-goal-${i}" aria-pressed="${choosing.includes(i)}">${v}${choosing.includes(i)?'<b>'+(choosing.indexOf(i)+1)+'</b>':''}</button>`).join('')}</div>
+    const measures=['Tiền dự phòng và số lần bị kỷ luật','Lương và khoản ngoài luồng còn giữ','Chức vụ cao nhất và các lần điều chuyển','Thành tích và cách ghi công cho đồng nghiệp','Rủi ro và số tiền phải nộp lại','Thời gian lo việc nhà và mức gắn bó'];
+    showDialog('Hai ưu tiên đầu đời',`<div class="report"><p>Chọn hai điều bạn muốn giữ, theo thứ tự. Sổ tay dùng hai ưu tiên để nhìn lại lúc nghỉ hưu. Bạn vẫn có thể chọn phe khác mỗi khi xếp lịch.</p>
+      <div class="slot-grid">${Saga.priorities.map((v,i)=>`<button class="slot" data-act="life-goal-${i}" aria-pressed="${choosing.includes(i)}"><span>${v}<small>${measures[i]}</small></span>${choosing.includes(i)?'<b>'+(choosing.indexOf(i)+1)+'</b>':''}</button>`).join('')}</div>
       ${choosing.length===2?btn('Giữ lựa chọn','life-goalsave','jade'):'Chọn đủ hai ưu tiên để lưu.'}</div>`,'wide');
   }
   const goalLabel=()=>goals.map(i=>Saga.priorities[i]).join(' · ');
@@ -155,15 +160,14 @@ const longGame=(()=>{
       <button class="balance" data-act="life-calendar">${art('calendar')}<span><b>${keys.map(k=>Saga.activities[k]).join(' → ')}</b><br>Đổi lịch · ${fmt(Saga.duration(t)/12)} năm</span>${art('next')}</button>
       ${Table.badge(q,'life-dinner')+Table.ballot(q.review)}
       ${options(q)}
+      <div id="decision-delta" aria-live="polite"></div>
       <div class="card-actions"><button class="btn jade" data-act="life-commit" ${index===null?'disabled':''}>${t===58?'Chốt và nghỉ hưu':'Xác nhận'}${art('next')}</button></div>`;
   }
   function result(row){
     return `<h1 tabindex="-1" class="life-title">${row.label}</h1>${row.notes.map(n=>`<p class="blurb">${n}</p>`).join('')}
-      ${row.receipt?`<p class="dispatch"><b>${row.receipt.title} ·</b> ${row.receipt.result}</p>`:''}
       ${Table.ballot(row.ballot)}
-      <div class="life-ticket"><b>${fx(row.effects)||'Không đổi chỉ số'}</b>
-      <p>Lương ${row.wage} · Sinh hoạt ${Service.living*Saga.duration(row.t)/12} · Ngoài luồng +${row.take} · Nộp lại ${row.returned} triệu</p>
-      <p>Số dư ${fmt(x.sheet.t)} triệu · ${yearsOld(x.time)}</p></div>
+      ${Insights.summary(row.report)}${Insights.list(row.report)}
+      <p class="caption">Còn ${fmt(x.sheet.t)} triệu · ${yearsOld(x.time)}</p>
       <div class="card-actions">${btn(row.t===58?'Nhìn lại 36 năm':'Lượt '+x.turn,'life-next','jade','next')}</div>`;
   }
   function finalView(){
@@ -198,21 +202,22 @@ const longGame=(()=>{
       </section></div>`;
     return `<div class="stage-inner"><div class="hud">
       <button class="brand" data-act="home" aria-label="Trang đầu">${art('logo','logo','5 Ways 2 Live')}</button>
-      ${hud(Service.publicStats(q?.planned.sheet||x.sheet))}
+      ${hud(Service.publicStats(q?.planned.sheet||x.sheet),feedback?['t','s','n','g'].map(k=>row.report.start[k]):Service.publicStats(x.sheet),100-(q?.planned.sheet||x.sheet).net.wear)}
       <div class="overhead">${key('book','life-log','Nhật ký','gold')+key('pause','life-pause','Tạm dừng','purple')}</div>
       </div>${content}
-      ${finished?'':`<nav class="shortcuts">${btn('Hồ sơ','life-path','','folder')+btn('Sổ tiền','life-funds','','money')+btn('Nhật ký','life-log','','book')}</nav>`}
+      ${finished?'':`<nav class="shortcuts">${btn('Hồ sơ','life-path','','folder')+btn('Sổ tiền','life-funds','','money')+btn('Quan hệ','life-relations','','book')}</nav>`}
       <p class="life-save">${local?'Tự lưu trên trình duyệt sau mỗi lượt.':'Trình duyệt chặn lưu. Giữ trang này mở để giữ ván.'}
-      ${q?'Chỉ số trên cùng đã tính lịch dự kiến.':''}</p></div>`;
+      ${q?'Chênh lệch trên cùng tính từ đầu kỳ, gồm lịch và bữa gặp.':''}</p></div>`;
   }
 
   function journal(){
     const extra=r=>r.receipt?`<p><b>${r.receipt.title} · ${r.receipt.label}</b> · ${r.receipt.result}</p>`:'';
-    const recent=x.log.map(row=>`<div class="power-note"><b>${row.t}. ${row.title} · ${row.label}</b><p>${row.notes.join(' ')}</p>${extra(row)}${Table.ballot(row.ballot)}
+    const recent=x.log.map(row=>`<div class="power-note"><b>${row.t}. ${row.title} · ${row.label}</b><p>${row.notes.join(' ')}</p>${extra(row)}${Table.ballot(row.ballot)}${Insights.list(row.report,true)}
       <small>${row.keys.map(k=>Saga.activities[k]).join(' → ')} · ${fx(row.effects)} · Còn ${fmt(row.balance)} triệu</small></div>`);
     const old=first.map(r=>`<div class="power-note"><b>${r.turn}${stepCode(r.choice)}. ${chapter[r.turn-1].title}</b>
-      <p>${chapter[r.turn-1].options[r.choice][0]}</p>${extra(r)}<small>${r.after.t} triệu</small></div>`);
+      <p>${chapter[r.turn-1].options[r.choice][0]}</p>${extra(r)}${Insights.list(r.report,true)}<small>${r.after.t} triệu</small></div>`);
     showDialog('Sổ tay · '+(first.length+recent.length)+'/58',`<div class="report"><p>${goalLabel()}</p>
+      ${btn('Quan hệ và phe phái','life-relations','gold')}
       ${[...old,...recent].reverse().join('')}</div>`,'wide');
   }
   function funds(){
@@ -236,6 +241,7 @@ const longGame=(()=>{
       <b>${pathName()} · Đã đổi ${x.changes} lần</b>
       <p>${x.locked?'Hướng đã khóa từ lượt '+x.locked+'.':(x.path?'':'Chọn hướng ở lượt 13. ')+next.map(n=>'Lượt '+n+' · '+Office.pivot({...x,turn:n}).cash+' triệu').join(' / ')}</p>
       <p>Giá ước tính theo chức và số lần đổi hiện tại. Trả một bậc nếu đang giữ chức.</p>
+      ${btn('Quan hệ và phe phái','life-relations','gold')}
       ${Table.network(x.sheet,x)}
       <p>${project()}</p>
       <p>${[38,46,54].map(n=>x.log.find(r=>r.t===n)).filter(Boolean).map(r=>'Lượt '+r.t+' · '+r.label).join(' / ')}</p>
@@ -245,20 +251,28 @@ const longGame=(()=>{
       <p>Chuyên môn 30 điểm. Ngoại giao, mở và giữ mối, phán đoán, hậu thuẫn và tiền 70 điểm. Cùng sếp chỉ ký một lần cho mỗi ghế.</p>
       ${btn('Sổ tiền','life-funds','gold')}</div>`,'wide');
   }
+  function relations(draft=false){
+    const current=phase(),view=draft||feedback||x.turn===59?x:Saga.prepare(x,keys,night).planned;
+    Insights.people({t:current,sheet:view.sheet,s:view,
+      profile:id=>profileFor(id,x.time/12,x),history:[...first,...x.log],end:feedback||x.turn===59,
+      returnAction:draft?'life-back':''});
+  }
   function calendar(){
     const possible=pair=>{try{return Saga.schedule(x,pair)}catch{return null}};
     const locked=x.sheet.s<30;
     const available=Object.keys(Saga.activities);
     const valid=possible(draft);
+    const plan=valid?Saga.evening(x,draft).plan:null;
     const hints={R:'+9 sức',H:'−3 triệu · −3 sức · +4 nghiệp vụ',X:'−5 sức · +4 hoặc 5 thành tích',
-      D:'−2 triệu · +4 sức · +1 gia đình',B:'−3 sức · +1 tín nhiệm ban · giữ mối với sếp',V:'−4 sức · +1 nghiệp vụ · +1 dân tin · giữ mối ở cơ sở'};
+      D:'−2 triệu · +4 sức · +1 gia đình',B:'−3 sức · +1 tín nhiệm ban · +2 liên lạc với '+Saga.chair(x.turn)+' · +1 ngoại giao',V:'−4 sức · +1 nghiệp vụ · +1 dân tin · +1 liên lạc, ngoại giao và phán đoán'};
     showDialog('Xếp lịch · '+x.turn,`<p>Chạm để bỏ rồi chọn lại. ${locked?'Ô đầu bắt buộc nghỉ. ':''}Theo ban trùng lịch đi cơ sở. ${x.turn%8===0?'Ban đang bàn giao.':''}</p>
       <div class="slot-grid">${available.map(k=>{
         const pos=draft.indexOf(k),pair=[...draft,k];
         const off=pos>=0?locked&&k==='R':pair.length===1?!available.some(j=>possible([k,j])):!possible(pair);
         return `<button class="slot" data-act="life-slot-${k}" aria-pressed="${pos>=0}" ${off?'disabled':''}><span>${Saga.activities[k]}<small>${hints[k]}</small></span>${pos>=0?'<b>'+(pos+1)+'</b>':''}</button>`
       }).join('')}</div>
-      <p class="tip">${valid?'Sau lịch · '+Service.publicStats(valid.sheet).join(' / '):'Chọn đủ hai hoạt động'}</p>
+      <p class="tip">${valid?'Thay đổi sau lịch, trước bữa gặp':'Chọn đủ hai hoạt động'}</p>
+      ${Insights.comparison(draft,x.turn,Chronicle.snap(x.sheet,x),plan)}
       <div class="popup-actions"><button data-act="life-apply" class="btn jade" ${valid?'':'disabled'}>Áp dụng</button></div>`,'wide');
   }
   function commit(confirmed){
@@ -275,11 +289,15 @@ const longGame=(()=>{
         ${x.turn===58?'Chốt đủ 36 năm. Không thể sửa lại quyết định.':''}</p>
         ${btn('Cân nhắc lại','close')+btn('Chốt quyết định','life-seal','red')}</div>`);
     }
-    x=Saga.choose(x,o.id,keys,night);save();feedback=x.turn!==59;index=null;show();
+    x=Saga.choose(x,o.id,keys,night);save();feedback=true;index=null;show();
   }
   function dinner(){
     if(x.turn>58||feedback)return;
-    Table.open(Saga.evening(x,keys,night),id=>{night=id;index=null;show()});
+    Table.open(Saga.evening(x,keys,night),id=>{
+      night=id;index=null;show();
+      const q=Saga.evening(x,keys,night);
+      Insights.meal(q.receipt,q.plan,Chronicle.snap(q.planned.sheet,q.planned),'life-dinner');
+    });
   }
   function pause(){
     showDialog('Tạm dừng',`<div class="pause-menu">${btn('Tiếp tục','close','jade')+btn('Hồ sơ','life-path')+btn('Cài đặt','settings','gold')+
@@ -290,6 +308,10 @@ const longGame=(()=>{
     switch(op){
       case 'new':return startOver();
       case 'resume':return resume();
+      case 'relations':return relations();
+      case 'contacts':return relations(true);
+      case 'back':return calendar();
+      case 'order':return Insights.loc(first[7].verdict);
       case 'goals':choosing=[...goals];return goalBox();
       case 'goal':choosing=choosing.includes(+arg)?choosing.filter(k=>k!==+arg):[...choosing.slice(-1),+arg];return goalBox();
       case 'goalsave':goals=[...choosing];closeDialog();return draw();
@@ -301,10 +323,16 @@ const longGame=(()=>{
       case 'opt':
         index=+arg;
         $$('[data-act^="life-opt-"]',preview).forEach((el,i)=>el.setAttribute('aria-pressed',index===i));
+        {
+          const choice=Saga.prepare(x,keys,night).options[index];
+          if(!choice||choice.disabled){index=null;break}
+          const r=Saga.choose(x,choice.id,keys,night).log.at(-1).report;
+          $('#decision-delta',preview).innerHTML=`<div class="preview-delta"><b>Ước tính riêng lựa chọn</b>${Insights.forecast(r.before,r.action)}</div>`;
+        }
         $('[data-act="life-commit"]',preview).disabled=false;break;
       case 'commit':return commit(false);
       case 'seal':return commit(true);
-      case 'next':feedback=false;keys=['R','X'];index=null;night=null;show();return dinner();
+      case 'next':if(!feedback)return;feedback=false;keys=['R','X'];index=null;night=null;show();return dinner();
       case 'dinner':return dinner();
       case 'calendar':draft=[...keys];return calendar();
       case 'slot':draft=draft.includes(arg)?draft.filter(k=>k!==arg):[...draft,arg];return calendar();

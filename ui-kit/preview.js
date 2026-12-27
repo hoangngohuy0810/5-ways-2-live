@@ -12,27 +12,27 @@ const picker = $('#which');
 const stats = [
   ['money','Tài chính','#ffbd42','Số tiền dành dụm, tính bằng triệu đồng. Lương 108 triệu, chi phí sống 96 triệu mỗi năm.'],
   ['heart','Sức khỏe','#fa6051','Dưới 30 điểm khi mở lịch, ô đầu tiên phải dành cho nghỉ ngơi.'],
-  ['book','Năng lực','#6bcbf6','Nghiệp vụ trong cơ quan. Từ 55 điểm, mỗi lô hồ sơ khó được ghi nhận thêm một điểm.'],
+  ['book','Nghiệp vụ','#6bcbf6','Nghiệp vụ trong cơ quan. Từ 55 điểm, mỗi lô hồ sơ khó được ghi nhận thêm một điểm.'],
   ['cup','Thành tích','#ffc25b','Phần việc được ghi nhận trong báo cáo. Bạn có thể làm giỏi hơn mà vẫn bị người khác nhận công.']
 ];
 const slots = {
-  H:['Học nghiệp vụ','book','−3 triệu · −3 sức · +4 năng lực',[-3,-3,4,0]],
+  H:['Học nghiệp vụ','book','−3 triệu · −3 sức · +4 nghiệp vụ',[-3,-3,4,0]],
   X:['Xử lý hồ sơ','folder','−5 sức · +4 thành tích',[0,-5,0,4]],
-  L:['Theo nhóm Lộc','loc','−2 sức · họp giao ban',[0,-2,0,0]],
-  M:['Theo nhóm Mai','mai','−2 sức · rà sổ gốc',[0,-2,0,0]],
+  L:['Tiến độ · anh Lộc','loc','−2 sức · +1 tín nhiệm Lộc · +2 liên lạc · +1 ngoại giao',[0,-2,0,0]],
+  M:['Đối soát · chị Mai','mai','−2 sức · +1 tín nhiệm Mai · +2 liên lạc · +1 ngoại giao',[0,-2,0,0]],
   D:['Lo việc nhà','calendar','−2 triệu · +4 sức',[-2,4,0,0]],
   R:['Nghỉ ngơi','heart','+9 sức khỏe',[0,9,0,0]]
 };
 function meter(v,color){
   return `<span class="meter" aria-hidden="true" style="--bar:${color};--value:${v}%"><i></i></span>`
 }
-function hud(values){
-  return `<div class="stats">${stats.map(([img,name,color],i)=>`<button data-act="stat-${i}" class="stat" aria-label="${name} ${values[i]} ${i?'trên 100':'triệu đồng'}">${art(img)}<span><span class="word">${name}</span><b>${values[i]}${!i?'<em>tr</em>':''}</b>${i?meter(values[i],color):''}</span></button>`).join('')}</div>`
+function hud(values,baseline,limit=100){
+  return `<div class="stats">${stats.map(([img,name,color],i)=>`<button data-act="stat-${i}" class="stat" aria-label="${name} ${values[i]} ${i?'trên '+(i===1?limit:100):'triệu đồng'}">${art(img)}<span><span class="word">${name}</span><b>${values[i]}${!i?'<em>tr</em>':''}${i===1&&limit<100?'<em>/'+limit+'</em>':''}</b>${baseline&&baseline[i]!==values[i]?`<small class="hud-diff ${values[i]>baseline[i]?'gain':'loss'}">${Insights.signed(values[i]-baseline[i])}</small>`:''}${i?meter(values[i],color):''}</span></button>`).join('')}</div>`
 }
 function topBar(){
   return `<div class="hud">
     <button class="brand" data-act="home" aria-label="Trang đầu">${art('logo','logo','5 Ways 2 Live')}</button>
-    ${hud(indicators())}
+    ${hud(indicators(),Service.publicStats(state.log.at(-1)?.after||Service.initial()),100-displayed().net.wear)}
     <div class="overhead">${key('gear','settings','Cài đặt','gold')}${key('pause','pause','Tạm dừng','purple')}</div>
   </div>`;
 }
@@ -69,6 +69,8 @@ function dinner(){
     state.night=id;
     if(turn()===7&&state.choice===2&&planned().t<36)state.choice=0;
     closeDialog();draw();
+    const q=upcoming();
+    Insights.meal(q.receipt,Chronicle.snap(q.base),Chronicle.snap(q.sheet),'dinner');
   });
 }
 const booked=()=>state.log.length+(sceneDone()&&isGov()?1:0);
@@ -161,7 +163,7 @@ function intro(){
         ${isGov()&&n===1?`<button class="life-priorities" data-act="life-goals">Ưu tiên · ${longGame.goalLabel()} ✎</button>`:''}
         ${isGov()?`<button class="balance" data-act="finance">${art('money')}<span><b>${current().t} triệu</b> · gồm ${current().reserve} triệu dự phòng</span>${art('next')}</button>`:''}
         <div class="card-actions">${isGov()?btn('Xếp lịch','schedule','jade','calendar'):btn('Nhận việc','story','jade','next')}</div>
-        ${isGov()?'<div class="text-nav"><button data-act="rotation">Lịch nhân sự</button><button data-act="notes">Sổ tay</button><button data-act="power">Thử chức vụ</button><button data-act="resign">Nghỉ việc</button></div>':''}
+        ${isGov()?'<div class="text-nav"><button data-act="relations">Quan hệ &amp; phe phái</button><button data-act="rotation">Lịch nhân sự</button><button data-act="notes">Sổ tay</button><button data-act="power">Thử chức vụ</button><button data-act="resign">Nghỉ việc</button></div>':''}
       </section>
     </div></div>`;
 }
@@ -183,21 +185,20 @@ function decision(){
     ${isGov()?Table.badge(upcoming(),'dinner'):''}
     <div class="pick" id="pick">${e.question}</div>
     <div class="options" role="group" aria-labelledby="pick">${e.options.map((c,i)=>option(i,c,i===state.choice)).join('')}</div>
+    ${isGov()?`<div class="preview-delta" aria-live="polite"><b>Ước tính riêng lựa chọn</b><div id="pick-delta">${Insights.choice(record().report)}</div></div>`:''}
     <div class="card-actions">${btn('Xác nhận','confirm','jade','next')}</div>
   </section>`;
 }
 function outcome(){
   const e=episode(),c=e.options[state.choice],r=isGov()?record():null,v=r?.verdict;
   const [title,story]=v?endings[v.result]:[c[0],c[2]];
-  const delta=r?Service.publicStats(r.after).map((n,i)=>n-Service.publicStats(r.before)[i]):[];
   const more=isGov()?(v?btn('Tổng kết','summary','gold'):btn('Lượt tiếp','advance','jade')):btn('Đổi nghề','paths','gold');
   return `<section class="story paper">${folio()}<div class="outcome">
     ${art(v?(v.result==='won'?'cup':'folder'):c[3]||path().people[state.choice],'portrait')}
     <h1>${title}</h1><p class="blurb">${story}</p>
-    ${r?.receipt?`<p class="dispatch"><b>${r.receipt.title} ·</b> ${r.receipt.result} Sức tối đa ${100-r.after.net.wear}.</p>`:''}
+    ${v?'<button class="notice-link" data-act="loc-order">Anh Lộc lên Phó giám đốc · Xem quyết định ↗</button>':''}
     ${v?.ballot?`<p>Hồ sơ của bạn ${v.score} · Khang ${v.rival}</p>${Table.ballot(v.ballot)}`:''}
-    ${r?`<div class="impact">${delta.map((n,i)=>n?`<b>${art(stats[i][0])}${n>0?'+':''}${n} ${i?stats[i][1].toLowerCase():'triệu'}</b>`:'').join('')}</div>
-    ${r.turn===3&&r.choice===3?'<p>6 triệu dư từ lương và 3 triệu nhận của chị Oanh.</p>':''}
+    ${r?`${Insights.summary(r.report)}${Insights.list(r.report)}
     <p class="caption">Đã chốt ${years(elapsed())} · Tuổi ${fmt(24+elapsed()/12)}</p>
     ${r.draw?`<p>Đã dùng ${r.draw} triệu vốn dự phòng.</p>`:''}`:'<span class="stamp">Hết cảnh mở đầu</span>'}</div>
     <div class="card-actions">${btn('Thử lại','story')+more}</div>
@@ -209,7 +210,7 @@ function draw(){
   picker.disabled=state.page==='life';
   if(state.page==='life'){
     preview.className='desk stage view-life';
-    preview.innerHTML=longGame.screen();
+    preview.innerHTML=longGame.screen();Insights.run();
     return;
   }
   for(const opt of picker.options){
@@ -224,9 +225,10 @@ function draw(){
      <div class="board">${scenePhoto()}${sceneDone()?outcome():decision()}</div>
      <nav class="shortcuts" aria-label="Công cụ">
       ${isGov()&&!sceneDone()?btn('Xếp lịch','schedule','','calendar'):btn('Bối cảnh','intro','','folder')}
-      ${btn('Nhân vật','cast','','folder')}
+      ${isGov()?btn('Quan hệ','relations','','folder'):btn('Nhân vật','cast','','folder')}
       ${isGov()?btn('Sổ tay','notes','','book'):btn('Đổi nghề','paths','','next')}
      </nav></div>`;
+  Insights.run();
 }
 function toPage(page) {
   closeDialog();
@@ -248,17 +250,17 @@ function advance(){
   toPage('intro');
 }
 let tempSlots=[];
-function schedule(){
+function schedule(keep=false){
   if(!isGov())choosePath(0);
   const base=Service.opening(state.log).sheet;
-  tempSlots=state.page==='intro'?(base.s<30?['R']:[]):[...state.slots];
+  if(!keep)tempSlots=state.page==='intro'?(base.s<30?['R']:[]):[...state.slots];
   showDialog('Xếp lịch',`<p>${base.s<30?'Sức khỏe dưới 30. Ô đầu dành cho nghỉ ngơi.':'Chọn hai hoạt động theo thứ tự.'} ${turn()===8?'Hai nhóm đang bàn giao.':'Lịch của anh Lộc và chị Mai trùng nhau.'}</p>
     <div id="slots"></div><div class="popup-actions">${btn('Áp dụng','apply','jade','check')}</div>`,'wide','schedule');
   slotList();
 }
 function slotList(){
   const base=Service.opening(state.log).sheet;
-  const estimate=tempSlots.length===2?Service.plan(base,turn(),tempSlots):base;
+  const estimate=tempSlots.length===2?Office.open(Service.plan(base,turn(),tempSlots),turn(),tempSlots):base;
   $('#slots').innerHTML=`<div class="plan">${[0,1].map(i=>`<span>${i+1}. ${slots[tempSlots[i]]?.[0]||'Chưa chọn'}</span>`).join('')}</div>
   <div class="forecast" aria-label="${tempSlots.length===2?'Sau hai hoạt động':'Trước khi xếp lịch'}">${Service.publicStats(estimate).map((n,i)=>`<span>${art(stats[i][0],'icon',stats[i][1])}${n}${i?'':' tr'}</span>`).join('')}</div>
   <div class="slot-grid">${Object.entries(slots).map(([id,[label,ico,hint]])=>{
@@ -267,8 +269,14 @@ function slotList(){
     const beforeX=base.n+(tempSlots[0]==='H'?4:0);
     return `<button class="slot" data-act="slot-${id}" aria-pressed="${pos>=0}" ${disabled?'disabled':''}>
      ${art(ico)}<span>${label}<small>${id==='X'&&beforeX>=55?hint.replace('+4','+5'):hint}</small></span>${pos>=0?`<b>${pos+1}</b>`:''}</button>`;
-  }).join('')}</div><p class="tip" aria-live="polite">${tempSlots.length===2?'Đã tính thử hai hoạt động. Chạm lại để đổi.':'Đã chọn '+tempSlots.length+' / 2. Chỉ số đang ở đầu lượt.'}</p>`;
+  }).join('')}</div><p class="tip" aria-live="polite">${tempSlots.length===2?'Thay đổi sau lịch, trước bữa gặp':'Đã chọn '+tempSlots.length+' / 2. Chỉ số đang ở đầu lượt.'}</p>
+    ${Insights.comparison(tempSlots,turn(),Chronicle.snap(base),tempSlots.length===2?Chronicle.snap(estimate):null)}`;
   $('[data-act="apply"]',cover).disabled=tempSlots.length!==2;
+}
+function relations(draft=false){
+  const history=sceneDone()?[...state.log,record()]:state.log;
+  Insights.people({t:turn(),sheet:draft||state.page==='intro'?Service.opening(state.log).sheet:displayed(),
+    profile:person,end:sceneDone(),history,returnAction:draft?'draft-back':''});
 }
 function showCast(){
   const people=[...path().people];
@@ -291,9 +299,10 @@ function notes(){
     ${line('folder',currentRole()+' · Phòng Xác minh')}
     <div class="track" aria-label="Lượt ${turn()} trong 8">${chapter.map((_,i)=>`<b class="${i<turn()?'on':''}"></b>`).join('')} ${turn()} / 8</div>
     <p>${fmt(24+elapsed()/12)} tuổi · ${years(elapsed())} công tác · ${displayed().t} triệu.</p>
+    ${btn('Quan hệ và phe phái','relations','gold')}
     ${Table.network(displayed())}
     ${rows.map(r=>`<div><b>${r.turn}${stepCode(r.choice)} · ${chapter[r.turn-1].options[r.choice][0]}</b>
-    <p>${r.keys.map(k=>slots[k][0]).join(' → ')} · ${r.after.t} triệu</p>${r.receipt?`<p>${r.receipt.label} · ${r.receipt.result}</p>`:''}</div>`).join('')||'<p>Chưa chốt quyết định. Bạn có thể sửa lịch trước khi chọn.</p>'}
+    <p>${r.keys.map(k=>slots[k][0]).join(' → ')} · ${r.after.t} triệu</p>${r.receipt?`<p>${r.receipt.label} · ${r.receipt.result}</p>`:''}${Insights.list(r.report,true)}</div>`).join('')||'<p>Chưa chốt quyết định. Bạn có thể sửa lịch trước khi chọn.</p>'}
     <hr><p>${turn()<7?'Lượt 7 công bố người chủ trì. Lượt 8 bàn giao và xét giao tổ.':'Chị Mai nhận quyền chủ trì từ đầu lượt 8. Cuối năm thứ năm xét tổ trưởng.'}</p>
     ${btn('Thu nhập và vốn','finance','gold','money')+btn('Lịch nhân sự','rotation','','calendar')}
     ${sceneDone()?btn(turn()===8?'Tổng kết':'Nghỉ việc',turn()===8?'summary':'resign'):''}
@@ -309,6 +318,7 @@ function summary(){
     <h3>${endings[verdict.result][0]}</h3><p>${won?'Bạn nhận tổ, thu nhập chính từ năm sau là 132 triệu.':'Khang giữ tổ. Bạn tiếp tục làm chuyên viên với 108 triệu/năm.'}</p>
     ${hud(Service.publicStats(x))}<p>29 tuổi · 5 năm công tác · Khang 27 tuổi, đã quản lý 3 năm.</p>
     ${real&&verdict.ballot?Table.ballot(verdict.ballot):''}
+    ${real?'<button class="notice-link" data-act="loc-order">Xem quyết định của anh Lộc ↗</button>':''}
     ${real?`<p>${state.log[2].choice===3?"Khoản 3 triệu của chị Oanh còn trong hồ sơ. ":""}Bạn đã dành ${x.d} kỳ cho gia đình. Còn đủ trang trải ${Math.floor(x.t/8)} tháng.${state.log[6].choice===2?' Khoản chi 36 triệu vẫn cần giải trình.':''}</p>`:''}
     ${real?btn('Chơi tiếp · Lượt 9','life-start','jade','next'):btn('Thử chức vụ','power','jade')}
     ${real?btn('Thử bản rút gọn','power-continue'):''}
@@ -352,6 +362,7 @@ function help(){
   showDialog('Cách chơi',`<div class="report"><p>Chọn một trong năm con đường. Đọc nhiệm vụ và chạm vào chân dung để biết mình sẽ làm việc với ai.</p>
     <p>Ở Phòng Xác minh, bạn xếp hai hoạt động mỗi lượt, chọn cách xử lý rồi xem hệ quả. Qua tám lượt, bạn sẽ đi từ 24 đến 29 tuổi. Chọn Chơi tiếp để đi tới lượt 58, khi bạn 60 tuổi. Từ lượt 9 có sẵn lịch nghỉ và xử lý hồ sơ. Chạm vào lịch để thay đổi.</p>
     <p>Từ lượt 2 có lời mời sau giờ làm. Chạm vào thẻ bữa gặp để đổi ý trước khi xác nhận. Uống làm giảm cả sức hiện tại và mức hồi tối đa. Mở Sổ tay để xem ai còn giữ liên lạc.</p>
+    <p>Chạm Quan hệ để xem ai thuộc phe nào. Kết quả bữa gặp hiện ngay. Số màu trên thanh chỉ số là chênh lệch so với đầu kỳ. Sau khi chốt, lịch kể một chuyện mỗi tháng. Mở Sổ tay hoặc Nhật ký để đọc lại.</p>
     <p>Nhấn A–D để chọn, Esc để tạm dừng. Thử bốn nghề còn lại bằng một tình huống mở đầu cho mỗi nghề.</p>
     <p>Ván nhà nước tự lưu trên trình duyệt. Hãy chọn Tiếp tục ở trang chủ. Các bản thử khác chỉ giữ trong phiên.</p>${btn('Chọn nghề','paths','jade')}</div>`);
 }
@@ -465,6 +476,10 @@ function resign(){
    <div class="popup-actions">${btn('Ở lại','close','jade')+btn('Nghỉ việc','leave','red')}</div>`,'','resign')
 }
 function act(id){
+  if(id==='loc-order')return state.page==='life'?longGame.act('order'):Insights.loc(record().verdict);
+  if(id==='draft-relations')return relations(true);
+  if(id==='draft-back')return schedule(true);
+  if(id==='relations')return relations();
   if(id.startsWith('table-'))return Table.act(id.slice(6));
   if(id==='dinner')return dinner();
   if(id.startsWith('life-'))return longGame.act(id.slice(5));
@@ -486,12 +501,17 @@ function act(id){
       else {
         if(isGov())longGame.saveFirst([...state.log,record()]);
         toPage('outcome');
+        if(isGov()&&turn()===8)Insights.loc(record().verdict);
       }
       break;
     case 'advance':advance();break;
     case 'opt':
     case 'sample':
-      if(action==='opt')state.choice=+value;
+      if(action==='opt'){
+        state.choice=+value;
+        const delta=$('#pick-delta');
+        if(delta&&isGov())delta.innerHTML=Insights.choice(record().report);
+      }
       $$('[data-act^="'+action+'-"]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.act===id));
       break;
     case 'person':profile(value);break;

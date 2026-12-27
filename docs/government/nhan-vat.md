@@ -65,9 +65,20 @@ Bốn quan hệ được ghi số là **Lộc, Mai, Vân, Khang**, theo đúng t
 
 Vân có thể đứng về phía bạn mà không gia nhập phe nào. Khang đi cùng người đang cầm quyền, đồng thời giữ đường bảo trợ riêng. Sau bàn giao, Lộc còn ở Sở và nhớ bạn từng làm gì. Chỉ quyền quyết định đổi tay.
 
+## Đọc bảng quan hệ
+
+Trong **Xếp lịch**, mở **Bảng quan hệ** rồi dùng **Trở lại lịch** để giữ hai ô đang xếp. Nhóm của người chủ trì nằm trên cùng. Từ cuối năm thứ 5, bảng giữ điểm tín nhiệm cuối chương đầu của bốn đồng nghiệp. Liên lạc tiếp tục thay đổi. Từ lượt 17, đầu mỗi chương, từng mối liên lạc giảm một bậc trước khi tính lịch và bữa gặp mới.
+
+- **Tiến độ** giúp bạn gần anh Lộc. Đạt +2 tín nhiệm với anh góp một điểm hậu thuẫn ở kỳ xét tổ. Bạn bỏ lỡ buổi đối chiếu của chị Mai.
+- **Đối soát** giúp bạn gần chị Mai. Mỗi điểm tín nhiệm của chị góp hai điểm trước khi giới hạn tổng hậu thuẫn. Anh Lộc vẫn giao việc trong phòng. Hai lịch cùng đóng ở lượt 8.
+- **Theo ban** từ lượt 9 giúp gặp người ký đề cử. Đến kỳ bàn giao, tín nhiệm ban giảm còn một nửa, làm tròn về 0. Trong kỳ đó không thể xếp lịch theo ban.
+- **Đi cơ sở** trùng lịch gặp ban và hao thêm một sức. Bạn được thêm nghiệp vụ, phán đoán và lòng tin của dân. Khi dân tin trên 2, hồ sơ được thêm một điểm hậu thuẫn trước khi áp trần.
+
+Các ưu tiên cá nhân chọn ở đầu ván chỉ quyết định những điều được nhìn lại khi nghỉ hưu. Từng lượt có thể xếp lịch theo phe hoặc dành cả hai ô cho việc khác.
+
 ## Tín nhiệm ở hậu trường
 
-Cả bốn bắt đầu bằng 0. Mỗi dòng nhật ký cộng hoặc trừ rồi chặn trong khoảng −3 đến +3. Đọc một dấu hiệu khi một người chuyển sang dải khác. Nếu cảnh đã có lời thoại cụ thể, dùng lời thoại của cảnh. Không đọc số cho người chơi.
+Cả bốn bắt đầu bằng 0. Mỗi dòng nhật ký cộng hoặc trừ rồi chặn trong khoảng −3 đến +3. Đọc một dấu hiệu khi một người chuyển sang dải khác. Nếu cảnh đã có lời thoại cụ thể, dùng lời thoại của cảnh. Trong lời thoại, kể bằng hành động. Trên bảng quan hệ, hiển thị cả số và dấu hiệu.
 
 | Giá trị | Lộc | Mai | Vân | Khang |
 |---|---|---|---|---|

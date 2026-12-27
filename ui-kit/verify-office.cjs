@@ -3,6 +3,7 @@ const assert=require('node:assert/strict');
 const Service=require('./game.js');
 const Saga=require('./saga.js');
 const Power=require('./power.js');
+const Chronicle=require('./chronicle.js');
 const O=Service.office;
 const initial=Service.initial();
 const max={...initial,n:100,g:100,net:{...initial.net,talk:15,read:10,ties:{van:4,mai:4,loc:4,khang:4,phuong:4}}};
@@ -91,3 +92,56 @@ assert(old.history.every(m=>m.legacy&&!m.receipt));
 assert(!old.x.log.some(m=>m.receipt));
 assert(Saga.prepare(reach(old.x,15)).invite);
 console.log('OK · 30/70 · 5 dinner settings · petitions, new signers, current and previous saves');
+
+// A month is narrative only. Reloading, rereading or changing an uncommitted invitation
+// cannot add calendar time, debit the sheet twice, or rewrite earlier results.
+const story=Saga.replay(open,goals,moves);
+const rows=story.history.concat(story.x.log);
+let month=0;
+for(const {report:r} of rows){
+  const copy=JSON.stringify(r);
+  const events=Chronicle.months(r);
+  assert.deepEqual(events,Chronicle.months(JSON.parse(copy)));
+  assert.equal(JSON.stringify(r),copy);
+  assert.equal(month,r.at);
+  assert.equal(events.length,r.span);
+  assert.equal(new Set(events.map(e=>e.text)).size,r.span);
+  for(const e of events){
+    assert.equal(e.month,month%12+1);
+    assert.equal(e.year,Math.floor(month++/12)+1);
+    assert(e.text&&e.why&&!/undefined|NaN/.test(e.text+e.why));
+  }
+  if(r.echo)assert(events.some(e=>e.why==='Từ lượt '+r.echo[0]&&r.echo[0]<r.t));
+  const total={...r.start};
+  for(const [,a,b] of Chronicle.phases(r))for(const d of Chronicle.diff(a,b)){
+    assert(Chronicle.title(d.key)&&!Chronicle.title(d.key).includes('undefined'));
+    total[d.key]=(total[d.key]||0)+d.change;
+  }
+  assert.deepEqual(Chronicle.diff(total,r.end),[]);
+  assert.equal(r.settled.t+(r.wage-r.living)*r.span/12-(r.returned||0),r.end.t);
+}
+assert.equal(month,432);
+for(let i=0;i<8;i++){
+  const previous=story.history.slice(0,i),keys=story.history[i].keys;
+  for(let opt=0;opt<([3,3,4,3,3,4,4,3][i]);opt++){
+    const r=Service.settle(previous,keys,opt).report;
+    assert(Chronicle.months(r)[0].text);
+  }
+}
+const testMeal=id=>Service.settle(story.history.slice(0,1),['X','R'],0,id).report;
+const toast=testMeal('toast'),tea=testMeal('tea');
+assert.deepEqual(toast,testMeal('toast'));
+assert.deepEqual(toast.plan,tea.plan);
+assert.equal(toast.plan.t-toast.before.t,1);
+assert.equal(toast.plan.s-toast.before.s,4);
+assert.equal(toast.before.s-toast.action.s,9);
+assert.equal(toast.plan.limit-toast.before.limit,1);
+assert.equal(tea.before.limit,tea.plan.limit);
+assert.notEqual(Chronicle.months(tea)[1].text,Chronicle.months(toast)[1].text);
+assert.notEqual(Chronicle.echo(24,'',{17:'her'})[1],Chronicle.echo(24,'',{17:'me'})[1]);
+assert.equal(Chronicle.faction('L',8).closed,true);
+assert.equal(Chronicle.faction('B',16).closed,true);
+assert.equal(Chronicle.faction('V',16).closed,false);
+assert.equal(Chronicle.faction('B',17).who,'duy');
+assert.equal(Chronicle.faction('V',49).who,'yen');
+console.log('OK · 432 consecutive months · 27 openings · immediate dinner effects · history and ledger');

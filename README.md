@@ -1,6 +1,6 @@
 # 5 Ways 2 Live
 
-**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.5 · Tiếng Việt**
+**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.6 · Tiếng Việt**
 
 > “Anh kê thêm cái bàn nhé. Cháu anh Thạch về phòng mình từ hôm nay.”
 >
@@ -14,8 +14,11 @@
 
 ## Chơi trên trình duyệt
 
-Tải repo và mở `ui-kit/index.html`. Chọn **Bắt đầu → Làm nhà nước** để đi từ chuyên viên 24 tuổi đến ngày nghỉ hưu 60 tuổi. Có thể chọn hai ưu tiên trước lượt đầu. Tại tổng kết lượt 8, chọn **Chơi tiếp · Lượt 9**. Đến lượt 13, bạn phải chọn công việc sẽ gắn với tên mình.
+[Chơi ngay trên GitHub Pages](https://hoangngohuy0810.github.io/5-ways-2-live/) hoặc tải repo và mở `ui-kit/index.html`. Chọn **Bắt đầu → Làm nhà nước** để đi từ chuyên viên 24 tuổi đến ngày nghỉ hưu 60 tuổi. Có thể chọn hai ưu tiên trước lượt đầu. Tại tổng kết lượt 8, chọn **Chơi tiếp · Lượt 9**. Đến lượt 13, bạn phải chọn công việc sẽ gắn với tên mình.
 
+- **Xếp lịch → So sánh lợi và hại** cho biết ai có thể giúp bạn, bạn bỏ lỡ việc gì và khi nào đổi người chủ trì. Mở **Bảng quan hệ** ngay trong lịch để đối chiếu các phe, tín nhiệm và liên lạc.
+- Khi chọn cách ứng xử ở bàn nhậu, bạn thấy ngay số tiền, sức, trần hồi sức và những mối quan hệ vừa thay đổi. **Đối chiếu từng bước** tách riêng cả lương, sinh hoạt và thanh tra.
+- [Chuyện từng tháng](docs/government/chi-so.md#dien-bien) kể lại 6 hoặc 12 tháng sau mỗi quyết định. Cuối năm thứ 5 có thông báo về quyết định bổ nhiệm anh Lộc và người nhận ghế tổ trưởng.
 - **Cài đặt → Âm thanh văn phòng** cho phép tắt tiếng hoặc đổi âm lượng. Chọn đáp án gõ một phím, xếp xong lịch nghe một nhịp gõ ngắn, mở sổ có tiếng giấy. Game chạy cả khi không có mạng.
 - [Chuyện ngoài giờ](docs/government/su-nghiep.md#ban-nhau) bắt đầu ở lượt 2. Ai còn nghe máy khi bạn cần người ký? [Phiếu xét chức](docs/government/cong-danh.md) dành 30 điểm cho chuyên môn và 70 điểm cho ngoại giao, quan hệ, phán đoán, hậu thuẫn và tiền.
 - [Đường rẽ và cái giá để đổi hướng](docs/government/su-nghiep.md#nga-re) giải thích bốn hướng chuyên môn, điều hành, bảo trợ và địa bàn. Quay đầu phải trả nhiệm vụ, lùi một bậc nếu đã lên chức và chờ người chủ trì mới. Sau lượt 36 không thể đổi. Có thể khóa sớm bằng chữ ký ở lượt 21 hay 30.

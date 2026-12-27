@@ -8,12 +8,23 @@
 |---|---|---|---|
 | T · Tài chính | 30 triệu đồng | Từ 0, tính bằng triệu nguyên | Trả chi phí lịch, tạo dư địa nghỉ việc, có thể đánh đổi 36 triệu ở lượt 7 |
 | S · Sức khỏe | 72 | 0–100 | Dưới 30 khi mở lịch buộc dành một ô để nghỉ. S bằng 0 vẫn tiếp tục với quy tắc này |
-| N · Năng lực | 40 | 0–100 | Từ 55 xử lý được việc khó hiệu quả hơn. Đóng góp tối đa 18 điểm vào hồ sơ xét chức |
+| N · Nghiệp vụ | 40 | 0–100 | Từ 55 xử lý được việc khó hiệu quả hơn. Đóng góp tối đa 18 điểm vào hồ sơ xét chức |
 | G · Thành tích ghi nhận | 10 | 0–100 | Là phần việc được ghi vào báo cáo. Có thể giảm dù chính bạn đã làm xong việc |
 
 Dùng chữ G để phân biệt **ghi nhận** với tiền T. Điểm N là nghiệp vụ trong cơ quan. Sự nhanh nhạy chính trị thể hiện qua quyết định của người chơi. Không có thanh “đạo đức” hoặc “may mắn”.
 
-Ngoài bốn số, phiếu ghi tuổi, chức vụ, lương, số tháng kinh nghiệm, số lượt dành cho gia đình và nhật ký. Phía tác giả theo dõi tín nhiệm của Lộc, Mai, Vân, Khang cùng các sự kiện đã xảy ra. Các con số ẩn không xuất hiện trong lời thoại.
+Ngoài bốn số, phiếu ghi tuổi, chức vụ, lương, số tháng kinh nghiệm, số lượt dành cho gia đình và nhật ký. Bảng **Quan hệ** cho biết anh Lộc, chị Mai, chị Vân và Khang tin bạn đến đâu. Từng dòng có điểm tín nhiệm và mức liên lạc riêng. Một người có thể vẫn nghe máy dù không tin bạn.
+
+<a id="dien-bien"></a>
+## Đọc một kỳ làm việc
+
+Chạm một lựa chọn chính để xem trước thay đổi. **Riêng lựa chọn này** lấy mốc ngay trước khi xử lý việc chính, sau khi đã tính hai ô lịch và bữa gặp. **Cả kỳ** lấy mốc từ kết thúc lượt trước tới lúc nhận lương. Số trên thanh đầu màn hình tính từ cùng mốc đầu kỳ. Mở **Đối chiếu từng bước** để tìm chỗ chênh nhau, kể cả khi các khoản cộng và trừ triệt tiêu.
+
+Ví dụ, một chuyên viên đầu lượt 2 có 68 sức sau lịch. Uống hết vòng chào phòng mất 1 triệu, sức còn 64, trần sức từ 100 xuống 99. Tự sửa lô hồ sơ làm sức từ 64 xuống 55. Nếu đầu kỳ có 64 sức và lịch đã hồi ròng 4 sức, cả kỳ giảm 9 sức. Chọn lại cách ứng xử ở bàn nhậu sẽ thay kết quả bữa trước, không cộng thêm một bữa.
+
+Sau khi chốt, mỗi tháng có một chuyện kèm chỉ số, quyết định hoặc mốc cũ đã gợi ra chuyện ấy. Một lượt nửa năm kể tháng 1–6 hoặc tháng 7–12. Lượt cả năm kể tháng 1–12. Bảy chương năm năm và một năm cuối có 432 tháng. Kể chuyện không mở thêm lựa chọn, thu tiền hay thay đổi hồ sơ. Có thể sang lượt kế tiếp ngay và đọc lại trong **Sổ tay** hoặc **Nhật ký**. Khi bật giảm chuyển động, game mở sẵn danh sách.
+
+Cuối lượt 8, quyết định bổ nhiệm ghi rõ anh Hải điều chuyển, chị Thu lên giám đốc, anh Lộc lên phó giám đốc và chị Hạnh lên trưởng phòng. Người được nhận tổ phụ thuộc kỳ xét với Khang. Chị Mai đã nhận quyền chủ trì ban từ đầu năm. Mở **Quan hệ → Xem quyết định bổ nhiệm anh Lộc** để xem lại.
 
 ## Một lượt tính từ trên xuống
 

@@ -2,6 +2,7 @@
 // Continuation of the first eight choices. All time is in months and money in millions.
 const Saga=(()=>{
   const api=typeof module==='undefined'?Service:require('./game.js');
+  const {snap,echo}=typeof module==='undefined'?Chronicle:require('./chronicle.js');
   const scene=typeof module==='undefined'?CareerScenes:require('./episodes.js');
   const {office,ranks,pay,investment,living,add}=api;
   const mission=typeof module==='undefined'?sideStory:require('./missions.js');
@@ -142,12 +143,13 @@ const Saga=(()=>{
     const base=office.open(x.sheet,s.turn,keys);
     const invite=s.archived?null:office.event(s.turn,s.rank,base.net,office.returning(s));
     const {receipt,sheet}=office.attend(base,invite,night,add);
+    const plan=snap(base,x);
     x.sheet=sheet;
-    return {invite,receipt,base,planned:office.followUp(x,receipt)};
+    return {invite,receipt,base,plan,planned:office.followUp(x,receipt)};
   }
   function prepare(s,keys=['R','X'],night){
     if(s.turn<9||s.turn>58)throw new Error('Đã nghỉ hưu');
-    const {invite,base,receipt,planned:x}=evening(s,keys,night);
+    const {invite,base,receipt,plan,planned:x}=evening(s,keys,night);
     const c=scene(x,{pick,card,fork,offer,hearing,paths,investment});
     if(s.turn===41&&x.rank>=3&&x.answers[30]!=='count'){
       c.story+=' Anh Tuấn còn nhờ ký nghiệm thu nhà tái định cư dù dãy C chưa có nước.';
@@ -160,10 +162,10 @@ const Saga=(()=>{
       if(!o.disabled&&x.sheet.t+(o.effects.t||0)<0)return {...o,disabled:'Thiếu '+(-o.effects.t-x.sheet.t)+' triệu'};
       return o;
     });
-    return {...c,options,invite,base,receipt,planned:x};
+    return {...c,options,invite,base,receipt,plan,planned:x};
   }
   function choose(s,id,keys=['R','X'],night){
-    const {title,planned,options,who,receipt}=prepare(s,keys,night);
+    const {title,planned,options,who,receipt,plan}=prepare(s,keys,night);
     const o=options.find(a=>a.id===id);
     if(!o||o.disabled)throw new Error('Không thể chọn phương án này');
     const t=s.turn,x={...planned,answers:{...s.answers,[t]:id}};
@@ -225,10 +227,6 @@ const Saga=(()=>{
       let net=x.sheet.net;
       if(d.ally>0||d.chair>0||d.pupil>0)net=office.contact(net,who==='sister'?null:who,1,1);
       if(d.proof>0||d.risk<0)net=office.contact(net,null,0,0,1);
-      if(s.sheet.net.favors){
-        x.risk+=2;x.trust=Math.max(-12,x.trust-2);net={...net,favors:0};
-        notes.push('Thư ký đặt lên bàn một hồ sơ đã đi trước ba mươi hộ. Bên lề ghi “theo ý giám đốc tại bữa cơm”. Rủi ro +2, dân tin −2.');
-      }
       if(receipt?.favor)net={...net,favors:1};
       x.sheet={...x.sheet,net};
       const b=office.returning(x);
@@ -238,6 +236,12 @@ const Saga=(()=>{
       if(b&&t===b.next)notes.push(office.objection(planned)||
         (b.settlement==='repair'?office.name(b.rival)+' đã rút đơn. ':'Người mới nhận đứng tên dù đơn cũ còn đó. ')+
         chair(t)+' mở lại hồ sơ. Những lần trả ghế vẫn nằm trong biên bản.');
+    }
+    const action=snap(x.sheet,x);
+    if(!s.archived&&s.sheet.net.favors){
+      x.risk+=2;x.trust=Math.max(-12,x.trust-2);
+      x.sheet={...x.sheet,net:{...x.sheet.net,favors:receipt?.favor?1:0}};
+      notes.push('Thư ký đặt lên bàn một hồ sơ đã đi trước ba mươi hộ. Bên lề ghi “theo ý giám đốc tại bữa cơm”. Rủi ro +2, dân tin −2.');
     }
     if(o.declare){
       x.due=x.received-x.returned;
@@ -250,6 +254,7 @@ const Saga=(()=>{
       x.ally=Math.max(0,x.ally-2);
       notes.push('Đoàn kiểm tra kết luận sai phạm. Mất 14 thành tích, 6 sức và 2 hậu thuẫn.'+(t===58?' Kết luận ghi vào hồ sơ nghỉ hưu.':' Dừng xét đến hết lượt '+Math.min(58,x.stopped)+'.'));
     }
+    const settled=snap(x.sheet,x);
     const returned=Math.min(x.due,x.sheet.t+wage-base);
     if(returned){
       x.returned+=returned;x.due-=returned;
@@ -257,7 +262,12 @@ const Saga=(()=>{
     }
     x.sheet=add(x.sheet,{t:wage-base-returned});
     x.turn++;
-    const row={t,title,who,id,receipt,ballot:o.ballot,label:o.label,notes,keys:[...keys],rank:s.rank,after:x.rank,path:x.path,
+    const start=snap(s.sheet,s);
+    const report={t,at:s.time,span,keys:[...keys],rank:s.rank,wage:pay[s.rank],living,meal:receipt,
+      label:o.label,path:x.path,echo:echo(t,s.first,s.answers),start,open:start,plan,before:snap(planned.sheet,planned),action,settled,end:snap(x.sheet,x),returned,
+      outcome:s.rank!==x.rank?'Quyết định đã ký. Từ kỳ sau bạn làm '+ranks[x.rank].toLowerCase()+', nhận '+pay[x.rank]+' triệu mỗi năm.':
+        t===58?'Bạn đặt chùm chìa khóa lên mặt bàn. Lần đầu sau 36 năm, ô lịch tháng tới thuộc về bạn.':''};
+    const row={t,title,who,id,receipt,report,ballot:o.ballot,label:o.label,notes,keys:[...keys],rank:s.rank,after:x.rank,path:x.path,
       balance:x.sheet.t,wage,take:o.take||0,spent:o.spend||0,returned,
       effects:Object.fromEntries(Object.keys(labels).map(k=>[k,(x.sheet[k]??x[k])-(s.sheet[k]??s[k])]).filter(([,v])=>v))};
     x.log=[...s.log,row];

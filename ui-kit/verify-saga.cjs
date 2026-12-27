@@ -1,5 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict');
+const Chronicle=require('./chronicle.js');
 const Saga=require('./saga.js');
 const Service=require('./game.js');
 const images=new Set(require('./manifest.json').items.map(i=>i.id));
@@ -108,6 +109,15 @@ for(let trial=0;trial<512;trial++){
     assert.equal(new Set(q.options.map(o=>o.id)).size,q.options.length);
     const chosen=options[random(options.length)];
     const next=one(x,chosen.id,keys);
+    const report=next.log.at(-1).report;
+    assert.equal(report.at,x.time);
+    assert.equal(report.span,next.time-x.time);
+    const calendar=Chronicle.months(report);
+    assert.equal(calendar.length,report.span);
+    for(const e of calendar){
+      assert(e.text&&e.why&&!/undefined|NaN/.test(e.text+e.why));
+    }
+    assert.equal(report.end.t,report.settled.t+(report.wage-report.living)*report.span/12-report.returned);
     if(x.locked){
       assert.equal(x.path,next.path);
       assert.equal(x.locked,next.locked);

@@ -1,4 +1,4 @@
-# 5 Ways 2 Live · Bộ giao diện 0.5
+# 5 Ways 2 Live · Bộ giao diện 0.6
 
 Mở [index.html](index.html) trên máy sau khi tải thư mục `ui-kit`. Giữ các tệp và thư mục con cạnh nhau. Trang dùng HTML, CSS và JavaScript thuần, chạy ngoại tuyến trong trình duyệt hiện đại. GitHub chỉ hiển thị mã nguồn của tệp HTML.
 
@@ -14,6 +14,9 @@ Tiếng phím phối từ các cú gõ tạo bằng Sound và các mẫu `keyboa
 
 - **Màn hình** mở trang chủ Nam Vân. Chọn **Bắt đầu** để thử một nghề. Mỗi phần mở đầu có tranh, vai trò của bạn, đầu việc và hồ sơ những người sẽ gặp. Nhấn vào chân dung để xem thêm.
 - **Làm nhà nước** có 58 lượt trong 36 năm. Chọn hai ưu tiên ở màn nhận việc, mặc định là ổn định và chính trực. Sau 8 lượt đầu, mở **Tổng kết → Chơi tiếp · Lượt 9**. Mỗi lượt chọn hai hoạt động có thứ tự, chọn cách xử lý rồi xác nhận. Phím A–D chọn đáp án, Esc tạm dừng hoặc đóng hộp thoại. Mở **Sổ tay** để xem quyết định đã chốt, lịch nhân sự và mô hình tài chính. **Thử lại** chỉ có ở tám lượt đầu. Từ lượt 9, chạm lịch để thay cặp mặc định. Chọn đáp án A–E rồi xác nhận. Chữ ký khóa hướng, việc đổi hướng và quyết định khép nhánh có bước xác nhận riêng.
+- **Bảng quan hệ** mở từ **Xếp lịch** hoặc phím **Quan hệ**. Xem mức tín nhiệm với từng người, mức liên lạc, người đang chủ trì, những lần đứng tên đề cử và kiến nghị. Mở **So sánh lợi và hại** để xem cả hai phía trước khi chọn lịch.
+- **Chuyện ngoài giờ** có bảng kết quả riêng ngay khi chọn. Có thể chọn lại trước khi xác nhận việc chính trong ván 58 lượt. Sau khi chốt, so sánh **Riêng lựa chọn này** với **Cả kỳ** và mở **Đối chiếu từng bước** để biết từng khoản được tính khi nào.
+- **Đọc lại 6 tháng** hoặc **Đọc lại 12 tháng** mở cả kỳ. Mỗi tháng là một mẩu chuyện tự chạy khi xuất hiện trên màn hình. Bật giảm chuyển động để đọc dạng danh sách. **Sổ tay** và **Nhật ký** lưu diễn biến cùng thay đổi chỉ số. Đọc lại không làm trôi thời gian.
 - **Sau cánh cửa** thử rút gọn qua **Tổng kết → Thử bản rút gọn** hoặc mở riêng qua **Thử chức vụ**. Mỗi chặng 5 năm có năm tiếp nhận đề nghị, năm thanh tra và kỳ xét nội bộ ở cuối chặng. Đóng cửa sổ rồi chọn lại cùng chế độ để tiếp tục. Sửa quyết định cuối chương sẽ mở phần chơi tương ứng từ đầu.
 - **Làm công ty, làm chủ, học nghề và freelance** có tình huống mở đầu riêng với hai lựa chọn và hai hệ quả mỗi nghề. Chọn nghề khác để so sánh. Đây là bốn bản thử độc lập, chưa có ván dài.
 - **Thành phần** cho đổi độ rộng nút, thử nhãn tiếng Việt, phím chữ, trạng thái, chỉ số, các loại giấy, điểm, sao, đồng hồ và hộp thoại. Các hình sao và đồng hồ là mẫu giao diện. Game không chấm sao độ phù hợp nghề hay giới hạn thời gian trả lời.
@@ -70,6 +73,7 @@ Bản PNG đi kèm bản phân phối có `artwork/atlas.json`. Gốc tọa đ�
 - `.paper` có các biến thể `.memo`, `.dossier` và `.stack`. Năm mặt nút dài, bốn tờ giấy và một nhãn xé dùng kỹ thuật chín vùng. Mảng `slice` là độ dày theo pixel gốc, lần lượt **trên, phải, dưới, trái**. Ví dụ mặt nút có bốn biên `55 72 65 72`. Giữ góc, kéo cạnh theo một trục, kéo lòng theo hai trục. `--edge` điều khiển độ dày hiển thị của viền giấy.
 - Điều chỉnh `--height`, `--type` cho nút, `--size` cho ảnh và `--value:65%` cho thanh chỉ số. Màu cơ bản, phông và cỡ chạm tối thiểu 48 px ở [kit.css](kit.css). Logo, biểu tượng, chân dung dùng tỉ lệ ảnh gốc. Cảnh toàn màn hình dùng `object-fit:cover` với điểm lấy nét theo bố cục.
 - [showcase.css](showcase.css) và [openings.css](openings.css) dùng truy vấn kích thước khung `.surface`. Cảnh chơi từ 940 px chia hai cột, dưới 940 px xếp dọc, dưới 620 px thu gọn chỉ số và lề giấy. Bảng nghề có năm cột, xuống ba rồi thành danh sách. Tách phần chữ khỏi tranh giúp thay nội dung mà không phải tạo lại ảnh.
+- [chronicle.js](chronicle.js) đối chiếu chỉ số theo giai đoạn và dựng lại các tháng từ dữ liệu từng lượt. [insights.js](insights.js) và [insights.css](insights.css) hiển thị kết quả, quan hệ, quyết định bổ nhiệm và lịch kể chuyện. Ván cũ không phải lưu thêm dữ liệu tháng.
 - [office.js](office.js) lưu quan hệ, lời mời, trần sức khỏe, điểm hồ sơ, đề cử và đơn kiến nghị. [office-ui.js](office-ui.js) hiển thị bữa gặp và chi tiết điểm. Bản lưu trước 0.5 giữ cách tính cũ đến hết phần đã chốt. Lời mời mới bắt đầu từ lượt chưa chơi.
 - [content.js](content.js) chứa nội dung từng cảnh. [game.js](game.js) xử lý lịch, thời gian, thu chi, quan hệ, xét chức, dự phòng và chuỗi bổ nhiệm. [preview.js](preview.js) ghép màn hình và xử lý thao tác.
 - [power.js](power.js) giữ luật đề nghị, chứng cứ, thu hồi và xét chức rút gọn. [power-ui.js](power-ui.js) và [power.css](power.css) hiển thị các liên hệ, nhật ký và sổ tiền. Ván thử độc lập và ván nối từ chương 1 có trạng thái riêng.
