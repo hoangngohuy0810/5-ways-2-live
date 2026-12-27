@@ -267,7 +267,7 @@ const Saga=(()=>{
       label:o.label,path:x.path,echo:echo(t,s.first,s.answers),start,open:start,plan,before:snap(planned.sheet,planned),action,settled,end:snap(x.sheet,x),returned,
       outcome:s.rank!==x.rank?'Quyết định đã ký. Từ kỳ sau bạn làm '+ranks[x.rank].toLowerCase()+', nhận '+pay[x.rank]+' triệu mỗi năm.':
         t===58?'Bạn đặt chùm chìa khóa lên mặt bàn. Lần đầu sau 36 năm, ô lịch tháng tới thuộc về bạn.':''};
-    const row={t,title,who,id,receipt,report,ballot:o.ballot,label:o.label,notes,keys:[...keys],rank:s.rank,after:x.rank,path:x.path,
+    const row={t,title,who,id,receipt,report,forced:options.filter(v=>!v.disabled).length<2,ballot:o.ballot,label:o.label,notes,keys:[...keys],rank:s.rank,after:x.rank,path:x.path,
       balance:x.sheet.t,wage,take:o.take||0,spent:o.spend||0,returned,
       effects:Object.fromEntries(Object.keys(labels).map(k=>[k,(x.sheet[k]??x[k])-(s.sheet[k]??s[k])]).filter(([,v])=>v))};
     x.log=[...s.log,row];

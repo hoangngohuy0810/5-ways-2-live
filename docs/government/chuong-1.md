@@ -61,7 +61,9 @@ Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ t
 
 **Đầu lượt.** Đợt hỗ trợ tiếp theo mở danh sách. Nếu 2C, chị Sáu đến từ sớm lấy số cho hàng xóm và mang theo cơm nắm. Nếu 2A hoặc 2B, chị chỉ cho người mới quầy nào cần đến. Xếp lịch.
 
-**Cảnh chính.** Đã hết suất kiểm tra trong ngày. Lộc đặt một bìa hồ sơ lên bàn. Chị Oanh đủ điều kiện nhưng đến sau. Chị đặt 3 triệu dưới bìa hồ sơ, nhờ bạn cho về kịp chuyến xe hàng.
+**Cảnh chính.** Đã hết suất kiểm tra trong ngày. Lộc đặt một bìa hồ sơ lên bàn. Chị Oanh đủ điều kiện nhưng đến sau. Chị nhờ bạn cho về kịp chuyến xe hàng.
+
+Trước tiên, chọn **giữ đúng lượt**, **gọi chị Oanh trước** hoặc **xin mở thêm ca**. Chỉ khi gọi chị Oanh trước, chị mới đẩy phong bì 3 triệu qua bàn. Trả tiền là **3B.1**, nhận tiền là **3B.2** trong nhật ký. Mã trên phiếu và bản lưu lần lượt vẫn là **3B** và **3D**. Cả hai chỉ chiếm một lượt.
 
 > **Lộc** — Chỗ người quen của cậu Thạch. Xê dịch một ngày thôi, có mất phần của ai đâu.
 >
@@ -70,7 +72,7 @@ Tờ thông báo treo cạnh máy chấm công ghi ngày đổi người chủ t
 | Mã | Cách xử lý | Hậu trường | Hậu quả |
 |---|---|---|---|
 | 3A | Giữ số thứ tự, tự giải thích với Lộc | G+2, Lộc−1, Mai+1 | Số 41 được gọi. Khi họp, Lộc nhắc khéo về “tinh thần linh hoạt” |
-| 3B | Đổi thứ tự theo lời Lộc | G+5, Lộc+2, Khang+1 | Số 41 mất thêm buổi chợ và giữ giấy hẹn. **Lệch ngày** sẽ bị phát hiện ở lượt 6 |
+| 3B | Đổi thứ tự theo lời Lộc và trả lại tiền | G+5, Lộc+2, Khang+1 | Số 41 mất thêm buổi chợ và giữ giấy hẹn. **Lệch ngày** sẽ bị phát hiện ở lượt 6 |
 | 3C | Xin mở thêm ca đối chiếu cho cả hai | S−7, N+2, G+2, Vân+1 | Cả hai được kiểm tra. Bạn lỡ bữa cơm ở nhà. Vân ở lại khóa tủ cùng bạn |
 | 3D | Nhận tiền của chị Oanh và gọi chị trước | T+3, G+2, Lộc+1, Vân−1 | Số 41 xin bản sao giấy hẹn. Chị Vân thấy bạn cất tiền. Đến lượt 6 có đơn phản ánh |
 
@@ -97,9 +99,9 @@ Cuối năm công tác thứ hai, bạn 26 tuổi, Khang 24. Trong phòng, chị
 
 | Mã | Chọn vị trí cho mình | Hậu trường | Hậu quả |
 |---|---|---|---|
-| 4A | Hứa với Lộc sẽ cùng nhóm Tiến độ chốt bản bàn giao cuối kỳ | G+5, S−3, Lộc+2, Mai−1 | Có tên trong tổ soạn báo cáo. **Lời hứa** sẽ được đối chiếu ở lượt 7 |
-| 4B | Nhận việc rà số liệu cho nhóm Đối soát của Mai | N+3, S−4, Mai+2, Lộc−1 | Mai giao chìa khóa phòng lưu. Lộc bỏ bạn khỏi một buổi tiếp khách |
-| 4C | Xin tiếp tục ở quầy, yêu cầu phân việc qua sổ chung | G+2, Vân+1, Khang−1 | Được đồng nghiệp biết mặt. Khang mất chỗ nhờ làm hộ bằng tin nhắn |
+| 4A | Hứa với Lộc sẽ trình bày báo cáo theo mẫu cũ của nhóm Tiến độ | G+5, S−3, Lộc+2, Mai−1 | Có tên trong tổ soạn báo cáo. **Lời hứa** sẽ được đối chiếu ở lượt 7 |
+| 4B | Thử ghép hai sổ để rà số liệu cho nhóm Đối soát của Mai | N+3, S−4, Mai+2, Lộc−1 | Mai giao chìa khóa phòng lưu. Lộc bỏ bạn khỏi một buổi tiếp khách |
+| 4C | Xin tiếp tục ở quầy, giữ sổ trực cũ để phân ca | G+2, Vân+1, Khang−1 | Được đồng nghiệp biết mặt. Khang mất chỗ nhờ làm hộ bằng tin nhắn |
 
 **Khép cảnh.** Khang nhắn “Mai em đi họp cả ngày. Chia việc cho mọi người giúp em trước nhé”. Nếu định nghỉ, đây là lúc xem số tháng dự phòng và lưu ván sau 24 tháng công tác.
 

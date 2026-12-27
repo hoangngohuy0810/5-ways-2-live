@@ -114,3 +114,7 @@
   .month-list li {display:block}
   .month-list li>span {display:block}
 }
+
+.terms-box .life-options {margin:10px 0}
+.terms-box .effect-flags {font-size:.89em}
+.terms-box .life-options .key {--height:38px;--touch:38px}

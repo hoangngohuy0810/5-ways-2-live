@@ -190,6 +190,7 @@ console.log('OK · '+ids.size+' assets · 5 careers · 40 checkpoints · 31,104 
 require('./verify-saga.cjs');
 require('./verify-office.cjs');
 require('./verify-sfx.cjs');
+require('./verify-style.cjs');
 const script='../docs/government/kich-ban.md';
 if(fs.existsSync(path.join(__dirname,script))){
   assert.equal(read(script),require('./script.cjs')(),'Chạy node ui-kit/script.cjs để đồng bộ bản đọc');

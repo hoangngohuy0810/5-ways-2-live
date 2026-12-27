@@ -1,0 +1,68 @@
+/* A neutral two-ended scale. The right side is a frequency, never a grade. */
+.work-style {margin:16px 0;text-align:left;font:500 .95em/1.45 var(--body);background:#fff7e5e0;color:#382a20;border-radius:10px;border:1px solid #ab8658;overflow-wrap:anywhere}
+.work-header {display:flex;align-items:center;gap:10px;padding:11px 15px;color:#fff7e6;background:#154e42;border-radius:9px 9px 0 0}
+.work-header .icon {--size:36px;flex:none}
+.kit .work-header h2 {font:400 1.06em/1.3 var(--display);margin:0;text-align:left;color:inherit}
+.work-header small {color:#ffce67;font-size:.77em;font-weight:800;letter-spacing:.05em}
+.work-style .takeaway {margin:12px 14px 5px;font-weight:600}
+.work-style .axis-help,.work-foot {font-size:.88em;line-height:1.45;display:block;margin:5px 14px 12px;color:#604731}
+.work-axis,.work-guide {border-top:1px dashed #b3926d}
+.work-style summary {cursor:pointer;padding:10px 14px}
+.work-axis summary {list-style:none}
+.work-axis summary::-webkit-details-marker {display:none}
+.work-style summary:hover,.work-axis[open] summary {background:#ffe8b99c}
+.axis-title,.axis-endpoints {display:flex;gap:8px;justify-content:space-between;align-items:baseline}
+.axis-title b,.axis-title strong {font-weight:800}
+.axis-title strong,.axis-trace,.work-guide summary {font-weight:800;color:#125743}
+.axis-title strong {font-variant-numeric:tabular-nums}
+.axis-endpoints {font-size:.86em;color:#5b4431}
+.axis-endpoints span:last-child {text-align:right}
+.axis-track {display:block;height:6px;margin:7px 5px;border-radius:8px;background:linear-gradient(90deg,#d5bc92 40%,#b6ccbf 40% 60%,#d5bc92 60%);position:relative}
+.axis-track i {position:absolute;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;border-radius:50%;border:2px solid #fff3d8;background:#135b4a;box-shadow:0 0 0 1px #30352a}
+.axis-trace {display:block;font-size:.81em;margin-top:4px}
+.axis-trace::before {content:'▸ ';font-size:1.1em}
+.work-axis[open] .axis-trace::before {content:'▾ '}
+.axis-story,.work-guide p {padding:8px 14px;font-size:.91em}
+.axis-story p,.work-guide p {margin:0 0 6px}
+.axis-story ol {padding:0;margin:0;list-style:none}
+.axis-story li {padding:6px 0;border-top:1px dotted #ab8658}
+.axis-story li b {color:#155445;font-size:.95em}
+.work-guide summary {font-size:.93em}
+@container (width < 460px) {
+  .work-header {gap:7px;padding:10px}
+  .work-header .icon {--size:27px}
+  .work-style {font-size:.9em}
+  .work-style summary,.axis-story {padding:9px}
+  .axis-endpoints {font-size:.84em}
+  .work-style .takeaway,.work-style .axis-help,.work-foot {margin-left:9px;margin-right:9px}
+}
+
+.work-panes {position:relative}
+.work-panes>input {position:absolute;width:1px;height:1px;margin:0;clip-path:inset(50%)}
+.work-tabs {display:grid;grid-template-columns:1fr 1fr;margin:10px 10px 12px;border-radius:9px;background:#e7d7b9;padding:3px;gap:3px}
+.work-tabs label {cursor:pointer;display:grid;place-content:center;min-height:42px;padding:5px 3px;text-align:center;font-weight:800;font-size:.89em;color:#503d24;line-height:1.2;border-radius:7px}
+.choose-axes:checked~.work-tabs label:first-child,.choose-jobs:checked~.work-tabs label:last-child {color:#fff7df;background:#145546;box-shadow:0 2px 0 #283428}
+.choose-axes:focus-visible~.work-tabs label:first-child,.choose-jobs:focus-visible~.work-tabs label:last-child {outline:3px solid #a86110}
+.choose-axes:checked~.fit-panel,.choose-jobs:checked~.axis-panel {display:none}
+.fit-role {border-top:1px dashed #b3926d}
+.fit-role summary {display:flex;gap:8px;align-items:center;list-style:none}
+.fit-role summary::-webkit-details-marker {display:none}
+.fit-role summary::before {content:'▸';color:#125743}
+.fit-role[open] summary::before {content:'▾'}
+.fit-role[open] summary,.fit-role summary:hover {background:#ffe8b99c}
+.fit-name {flex:1}
+.fit-name b,.fit-name small,.fit-role li small {display:block}
+.fit-name small,.fit-role li small {color:#785634;font-size:.88em}
+.fit-result {text-align:right;font-weight:800;font-size:.85em;color:#0c5447;max-width:43%}
+.fit-role ul {list-style:none;margin:0;padding:0 14px;font-size:.91em}
+.fit-role li {padding:8px 0}
+.fit-role li+li {border-top:1px dotted #b89970}
+.fit-1 {color:#135b4a}
+.fit--1 {color:#924321}
+.fit-question {margin:4px 12px 12px;padding:8px 11px;background:#fae9c8;border-left:4px solid #bd7624;font-size:.92em;font-weight:700}
+@container (width < 435px) {
+ .work-tabs {margin:10px 6px}
+ .work-tabs label {font-size:.83em}
+ .fit-role summary {flex-wrap:wrap;gap:4px}
+ .fit-result {font-size:.8em}
+}

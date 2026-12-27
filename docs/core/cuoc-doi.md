@@ -58,3 +58,18 @@ Kết chương là một lần kiểm tra giữa đường. Khi nghỉ việc ho
 > Tôi chọn thu nhập và sự công nhận. Mình đã có tên trên quyết định, nhưng số tiền bỏ ra bằng ba năm chênh lệch giữa lương và chi phí sống. Nếu phải làm lại, mình có dám chờ một kỳ khác?
 
 Đặt thêm câu hỏi “Mình thích công việc này đến đâu nếu người ký quyết định thay đổi?”. Cho phép sửa câu trả lời cho tương lai và giữ lại hai ưu tiên gốc để đối chiếu. Không chấm phần trăm phù hợp nghề, không kết luận tính cách từ một cảnh.
+
+<a id="phong-cach"></a>
+## Nhìn lại cách làm việc khi nghỉ hưu
+
+Chỉ mở sau lượt cuối của sự nghiệp. Ở Nam Vân, mốc này là lúc trả chìa khóa sau 58 lượt, đủ 432 tháng. Rời cơ quan sớm, chơi thử chức vụ hoặc chỉ trải qua một cảnh mở đầu thì chưa có bảng.
+
+Mỗi trục kể một chuyện qua những việc người chơi đã tự chọn. Năm trục đầu là Công bằng, Cẩn trọng, Chủ động dẫn dắt, Dung hòa và Khám phá. Ba trục còn lại trả lời những câu hỏi cụ thể.
+
+- **Chấp nhận rủi ro.** Bạn giữ chắc một phần hay có thể đánh mất cả hai để mong cứu được nhiều hơn? Việc xe đến kịp phụ thuộc vào những gì bạn đã chuẩn bị.
+- **Động lực thành tựu.** Khi đã làm tốt phần việc quen tay, bạn có muốn thi nghiệp vụ ở cấp cao hơn? Con đường chuyên môn cũng có những đích khó.
+- **Tính tự chủ.** Bạn muốn có giáo án sẵn hay tự soạn một buổi học cho người kế nhiệm? Ngay cả người đang hỗ trợ phía sau vẫn có thể rất tự chủ.
+
+Tỷ lệ ở mỗi dòng cho biết số lần chọn phía phải trong các lượt liên quan. Cần ít nhất ba lượt. Từ 40% đến 60% là linh hoạt giữa hai phía. Hai đầu trục đều có đánh đổi. Mỗi dòng mở được danh sách quyết định làm căn cứ. Không cộng tám trục thành một điểm tổng.
+
+Người chơi có thể đối chiếu với bốn yêu cầu cụ thể ở mỗi cảnh mở đầu của năm nghề. Khi mở từng nghề sẽ thấy điều nào hợp, chỗ nào có thể vướng và một câu hỏi để tự cân nhắc. Kết quả mô tả cách chơi trong ván vừa kết thúc. Hệ thống chưa được kiểm định như một trắc nghiệm tâm lý hay dự báo thành công nghề nghiệp.

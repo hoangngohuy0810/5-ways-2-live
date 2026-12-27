@@ -53,9 +53,9 @@ Hồi xét tổ, tập chứng cứ đã nằm yên trong bìa. Nhóm nhập li�
 
 Bạn là người ký lịch. Tin nhắn chuyển đến trước giờ mở cửa năm phút.
 
-- **Niêm yết lịch có tên Khang.** Cả phòng nhận ra chị Phương đã trực thay sáu lần. Khang không mời bạn đi họp cùng. _+1 chứng cứ, +1 dân tin, -1 hậu thuẫn_
-- **Làm cả hai ca.** Không ai phải về tay không. Bạn đứng ăn trưa ở cầu thang. _-8 sức, +2 dân tin, +1 hậu thuẫn_
-- **Đổi lấy một ca cho mẹ.** Khang nhận ca tuần sau nhưng yêu cầu bạn bỏ tên cậu khỏi sổ vắng. _+2 gia đình, +1 rủi ro, +1 hậu thuẫn_
+- **Đề nghị ban chia lại ca công khai.** Cả phòng nhận ra chị Phương đã trực thay sáu lần. Khang không mời bạn đi họp cùng. _+1 chứng cứ, +1 dân tin, -1 hậu thuẫn_
+- **Tự thu xếp để trực cả hai ca.** Không ai phải về tay không. Bạn đứng ăn trưa ở cầu thang. _-8 sức, +2 dân tin, +1 hậu thuẫn_
+- **Tự đổi với Khang lấy một ca cho mẹ.** Khang nhận ca tuần sau nhưng yêu cầu bạn bỏ tên cậu khỏi sổ vắng. _+2 gia đình, +1 rủi ro, +1 hậu thuẫn_
 
 <a id="canh-12"></a>
 ### Lượt 12 · Học xa nhà
@@ -117,12 +117,12 @@ Dòng 36 triệu ở lượt 7 nằm giữa hai khoản cơm trưa. Có sẵn b�
 
 > **Anh Duy** — Tôi sẽ nhận ban năm tới. Mười ngày có kịp không?
 
-Mục lục có mười bảy địa chỉ trùng. Chị Mai trao bạn bản dự thảo cuối.
+Mục lục có mười bảy địa chỉ trùng. Chị Mai đã bố trí đủ người cho hai tuần. Nếu hứa sớm hơn mà lỡ hạn, tên bạn sẽ đứng đầu bản giải trình.
 
-- **Giữ hạn hai tuần.** Chị Mai ký kèm giải thích. Anh Duy khoanh đỏ tên bạn. _+1 chứng cứ, +1 dân tin, -3 thành tích_
-- **Nhận hạn mười ngày.** Cả tổ ở lại đến khuya. Phòng kế hoạch nhớ tên bạn. _-7 sức, +5 thành tích, +1 hậu thuẫn, -1 gia đình_
+- **Giữ hạn hai tuần đã được bảo đảm.** Chị Mai ký kèm giải thích. Anh Duy khoanh đỏ tên bạn. _+1 chứng cứ, +1 dân tin, -3 thành tích_
+- **Cam kết xong trong mười ngày.** Cả tổ ở lại đến khuya. Phòng kế hoạch nhớ tên bạn. _-7 sức, +5 thành tích, +1 hậu thuẫn, -1 gia đình_
 
-**Một ván khác · Tổ trưởng.** **Bố trí bàn nhận ở bến đò.** Hai xóm nộp đơn ngay khi nước rút. Bạn tự trả tiền thuê bạt. _-4 triệu, +3 dân tin, +3 nghiệp vụ_
+**Một ván khác · Tổ trưởng.** **Ứng tiền dựng bàn, chờ đò chạy lại.** Hai xóm nộp đơn ngay khi nước rút. Bạn tự trả tiền thuê bạt. _-4 triệu, +3 dân tin, +3 nghiệp vụ_
 
 <a id="canh-16"></a>
 ### Lượt 16 · Phòng mới, người cũ
@@ -164,12 +164,15 @@ Chị Phương gửi danh sách người thực hiện. Chỉ người có tên 
 
 *34,5 tuổi khi mở cảnh · 6 tháng · Anh Duy chủ trì ban.*
 
+**Theo hồ sơ.** Tự tách hai hồ sơ để chuyển phần còn lại đúng hạn. Phiếu hẹn riêng xuất hiện ở lượt 22 và 23.
+
 > **Anh Duy** — Tôi vừa lên xe. Bản này không thể đợi đến thứ Hai.
 
 Bạn có quyền ký phần của tổ. Con dấu địa chỉ cũ lệch đúng một số nhà. Anh Duy đang đi công tác.
 
-- **Ghi ý kiến bảo lưu.** Bạn bị nhắc về tiến độ. Bản sao thứ hai nằm trong kho của chị An. _+2 chứng cứ, -3 thành tích, -1 tín nhiệm ban_
+- **Bảo lưu, chờ anh Duy duyệt lại.** Bạn bị nhắc về tiến độ. Bản sao thứ hai nằm trong kho của chị An. _+2 chứng cứ, -3 thành tích, -1 tín nhiệm ban_
 - **Ký phần việc chưa đối chiếu.** Lô đi đúng giờ. Tên bạn là tên duy nhất ở dòng soát xét. _+5 thành tích, +2 rủi ro, +2 tín nhiệm ban_
+- **Tự tách hai hồ sơ trùng số nhà.** Bạn tự lập phiếu hẹn riêng. Phần còn lại được chuyển đúng hạn. Hai hộ chờ thêm một tuần, còn bạn phải giải thích vì sao tách lô. _-4 sức, +2 thành tích, -1 dân tin, +1 chứng cứ, -1 tín nhiệm ban_
 - **Tra lại bản đồ ngoài giờ.** Tìm ra hai nhà cùng số ở hai bờ kênh. Chuyến xe về nhà đã hết. _+5 nghiệp vụ, -7 sức, +2 chứng cứ_
 
 <a id="canh-19"></a>
@@ -189,7 +192,7 @@ Bạn có quyền ký phần của tổ. Con dấu địa chỉ cũ lệch đún
 Ghế cạnh bạn để một hồ sơ xin việc. Người ngồi đối diện muốn bạn kể rằng ứng viên đã từng đi cơ sở.
 
 - **Mời đến buổi thi chung.** Ứng viên xin về sớm khi nghe có bài thực hành. Khang đẩy hóa đơn về phía bạn. _-3 triệu, +1 chứng cứ, -1 hậu thuẫn_
-- **Nhận xét có lợi.** Một suất thực tập biến mất khỏi thông báo ngày mai. _+2 hậu thuẫn, +1 rủi ro, -1 dân tin_
+- **Giới thiệu và trả lại tiền.** Một suất thực tập biến mất khỏi thông báo ngày mai. _+2 hậu thuẫn, +1 rủi ro, -1 dân tin_
 - **Nhận tiền, đứng tên giới thiệu · 36 triệu.** Người ngồi ghế trống đến nhận việc mà chưa từng mở sổ. _Gia đình ứng viên gửi tiền · Đúng khoản bạn từng chi để lên bậc này._ _+36 triệu, +2 rủi ro, +1 hậu thuẫn, -1 dân tin_
 
 <a id="canh-20"></a>
@@ -251,10 +254,10 @@ Chị Phương gửi bản sao có ngày thực địa. Người bị tố đang
 
 > **Chị An** — Tôi xin cả phụ lục. Nhất là những dòng không được chấp nhận.
 
-Bản đối chiếu từ lượt 18 vẫn nằm trong kho. Tháng tới chị An tiếp quản ban.
+Bản đối chiếu từ lượt 18 vẫn nằm trong kho. Tháng tới chị An tiếp quản ban. Trước nay phòng chỉ gửi bản tóm tắt, chưa từng mời người nộp đơn cùng rà phụ lục.
 
-- **Mở toàn bộ phụ lục.** Người ở bờ bên kia được đối chiếu lại. Phòng mất một chỉ tiêu. _-4 thành tích, +2 dân tin, -2 rủi ro, +1 chứng cứ_
-- **Gửi mỗi bảng tóm tắt.** Báo cáo kịp in. Chị An ghi tên bạn vào danh sách phải đối chiếu. _+5 thành tích, +2 rủi ro, +1 hậu thuẫn_
+- **Thử mở phụ lục cho dân đối chiếu.** Người ở bờ bên kia chỉ ra đúng dòng ghi nhầm ngày. Phòng mất một chỉ tiêu. _-4 thành tích, +2 dân tin, -2 rủi ro, +1 chứng cứ_
+- **Gửi bảng tóm tắt như mọi kỳ.** Báo cáo kịp in. Chị An ghi tên bạn vào danh sách phải đối chiếu. _+5 thành tích, +2 rủi ro, +1 hậu thuẫn_
 
 <a id="canh-24"></a>
 ### Lượt 24 · Hai phòng, một trưởng
@@ -267,8 +270,8 @@ Chị Phương đến cùng bản danh sách gốc. Chị An nhận ban. Hai ph�
 
 - **Trình hồ sơ công khai.** Hội đồng chọn bạn làm trưởng phòng. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 - **Chi 100 triệu xin ưu ái.** Hội đồng chọn bạn làm trưởng phòng. Bậc lương mới áp dụng từ lượt sau. _Tổng 75 điểm. Chi dù trượt._ _-100 triệu, +2 rủi ro, +1 hậu thuẫn_
-- **Giữ nhóm hướng dẫn.** Bạn đổi cơ hội đứng đầu lấy quyền chọn người học việc. _+4 nghiệp vụ, +2 truyền nghề, -3 thành tích_
-- **Nhận hồ sơ liên phòng.** Ngày đầu đã có hai phòng gọi cùng lúc. Bạn đứng tên chung. _Ghi nhận chủ trì liên phòng._ _+4 thành tích, -6 sức_
+- **Giữ phạm vi hiện tại, kèm người mới.** Bạn đổi cơ hội đứng đầu lấy quyền chọn người học việc. _+4 nghiệp vụ, +2 truyền nghề, -3 thành tích_
+- **Nhận thêm hồ sơ liên phòng.** Ngày đầu đã có hai phòng gọi cùng lúc. Bạn đứng tên chung. _Ghi nhận chủ trì liên phòng._ _+4 thành tích, -6 sức_
 
 ## Người có quyền
 
@@ -281,9 +284,9 @@ Chị Phương đến cùng bản danh sách gốc. Chị An nhận ban. Hai ph�
 
 Khang dẫn một người cháu đến đúng cái bàn kê thêm ngày trước. Bạn có quyền giao việc. Phía sau là một xấp hồ sơ chưa bóc.
 
-- **Giao một hộ, bắt đi tận nơi.** Cậu ấy về muộn, đôi giày dính bùn. Lần đầu cậu tự sửa được số nhà. _+2 truyền nghề, -6 sức, +1 dân tin_
+- **Tự lên bài tập, cho cậu đi từng hộ.** Cậu ấy về muộn, đôi giày dính bùn. Lần đầu cậu tự sửa được số nhà. _+2 truyền nghề, -6 sức, +1 dân tin_
 - **Ghi tên cậu vào lô đã xong.** Họ hàng Khang gọi cảm ơn. Người làm thật xin rút tên khỏi tổ. _+3 hậu thuẫn, +2 rủi ro, -1 truyền nghề_
-- **Đòi phiếu phân công.** Bạn tránh được ca làm thay. Khang giữ lại một suất học của nhóm. _+1 chứng cứ, -2 hậu thuẫn, -2 thành tích_
+- **Chờ phòng giao việc bằng văn bản.** Bạn tránh được ca làm thay. Khang giữ lại một suất học của nhóm. _+1 chứng cứ, -2 hậu thuẫn, -2 thành tích_
 
 <a id="canh-26"></a>
 ### Lượt 26 · Mực trên giấy than
@@ -340,12 +343,12 @@ Hai người khuân đồ ở chợ không thuộc biên chế. Ban tổ chức 
 
 > **Chị An** — Hộ 16C đã có hai biên nhận mà chưa có người xử lý.
 
-Hai phòng đều nói đã chuyển hồ sơ. Bạn đủ quyền triệu tập cuộc họp.
+Hai phòng dùng hai sổ riêng. Cả hai đều ghi “đã chuyển”. Bạn đủ quyền triệu tập cuộc họp.
 
-- **Nhận chủ trì đối chiếu.** Hai phòng giao bản gốc cho bạn. Sai sót từ đây cũng do bạn trả lời. _Ghi nhận chủ trì liên phòng._ _+5 thành tích, -8 sức, +4 nghiệp vụ_
-- **Xin lập biên bản, chờ phân việc.** Hộ dân đợi thêm một tuần. Bạn có chứng cứ mình đã chuyển đúng nơi. _+2 chứng cứ, -2 dân tin, +3 sức_
+- **Mở sổ chung và chủ trì đối chiếu.** Hai phòng lần đầu ghi ngày giao nhận trên cùng một trang. Sai sót từ đây cũng do bạn trả lời. _Ghi nhận chủ trì liên phòng._ _+5 thành tích, -8 sức, +4 nghiệp vụ_
+- **Giữ hai sổ, lập biên bản chờ phân việc.** Hộ dân đợi thêm một tuần. Bạn có chứng cứ mình đã chuyển đúng nơi. _+2 chứng cứ, -2 dân tin, +3 sức_
 
-**Một ván khác · Trưởng phòng.** **Chia hạn ngay tại cuộc họp.** Hai phòng giải quyết trong ngày. Một tổ trưởng từ chối dự họp lần tới. _Ghi nhận chủ trì liên phòng._ _-2 hậu thuẫn, +7 thành tích, +2 dân tin_
+**Một ván khác · Trưởng phòng.** **Giữ hai sổ, chốt hạn ngay tại cuộc họp.** Hai phòng giải quyết trong ngày. Một tổ trưởng từ chối dự họp lần tới. _Ghi nhận chủ trì liên phòng._ _-2 hậu thuẫn, +7 thành tích, +2 dân tin_
 
 <a id="canh-28"></a>
 ### Lượt 28 · Cuộc gọi từ bệnh viện
@@ -434,14 +437,17 @@ Có thể tra số thứ tự của từng người. Chị Hà kiểm tra tồn 
 
 *43 tuổi khi mở cảnh · 12 tháng · Chị Hà chủ trì ban.*
 
+**Theo hồ sơ.** Thi nghiệp vụ tốn 4 triệu, 6 sức và một điểm gia đình. Lượt 38 có người dùng lại bộ đề. Lượt 40 mở vòng thi toàn ngành.
+
 > **Chị Hà** — Anh chị nhận chức hay nhận phần việc khó nhất?
 
-Chị Hà nhận ban. Một phó giám đốc đến hạn và các phòng chờ chuỗi bổ nhiệm. Ghế phó giám đốc mở. Hồ sơ đạt 61 điểm, cần 54.
+Chị Hà nhận ban. Một phó giám đốc đến hạn. Cùng ngày, tỉnh mở kỳ thi xử lý hồ sơ khó. Chỉ được chọn một việc để theo đến cùng. Ghế phó giám đốc mở. Hồ sơ đạt 61 điểm, cần 54.
 
 - **Trình hồ sơ công khai.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 - **Chi 264 triệu xin ưu ái.** Hội đồng chọn bạn làm phó giám đốc. Bậc lương mới áp dụng từ lượt sau. _Tổng 76 điểm. Chi dù trượt._ _-264 triệu, +2 rủi ro, +1 hậu thuẫn_
-- **Xin điều phối hai phòng.** Chức vụ giữ nguyên. Từ nay bạn đứng tên mọi ca liên phòng. _Ghi nhận chủ trì liên phòng._ _+5 nghiệp vụ, -6 sức, +2 thành tích_
-- **Nhận bàn hướng dẫn.** Không có phụ cấp. Ba người mới biết tự trả lời dân. _+2 truyền nghề, +2 dân tin, -3 thành tích_
+- **Xin điều phối thêm một phòng.** Chức vụ giữ nguyên. Từ nay bạn đứng tên mọi ca liên phòng. _Ghi nhận chủ trì liên phòng._ _+5 nghiệp vụ, -6 sức, +2 thành tích_
+- **Giữ một bàn hướng dẫn, không nhận thêm.** Không có phụ cấp. Ba người mới biết tự trả lời dân. _+2 truyền nghề, +2 dân tin, -3 thành tích_
+- **Thi nghiệp vụ cấp tỉnh.** Bạn lọt vào danh sách được mời thi toàn ngành. Tổ có người mới để hỏi việc khó. Ở nhà, bộ đề chiếm nguyên bàn ăn. _Tự chi 4 triệu. Có thể dự vòng toàn ngành ở lượt 40._ _+5 nghiệp vụ, +3 thành tích, -6 sức, -4 triệu, -1 gia đình_
 
 ## Đổi thời
 
@@ -463,12 +469,15 @@ Người cuối cùng từng làm với anh Thạch đã rời hội đồng. Kh
 
 *44,5 tuổi khi mở cảnh · 6 tháng · Chị Hà chủ trì ban.*
 
-> **Chị Vy** — Còn đúng một chuyến xe. Thùng nào lên trước?
+**Theo hồ sơ.** Xe huyện chỉ nhận một phiếu chung. Nếu đã lập sổ chung ở lượt 27, chờ xe cứu được cả hai thùng. Giữ hai sổ riêng rồi chờ xe sẽ mất cả hai. Tình trạng thùng dãy C đi theo bạn đến lượt 43 và 50.
 
-Nước sắp chạm kệ dưới. Hồ sơ hỗ trợ dân ở bên trái, hồ sơ thành tích và chữ ký liên quan đến bạn ở bên phải.
+> **Chị Vy** — Xe nhỏ sắp đi. Chị hỏi lần cuối, mình có chờ xe huyện không?
+
+Xe nhỏ chỉ chở được một thùng. Xe huyện có thể chở cả hai nhưng chỉ nhận một phiếu kê chung. Nếu chờ đến khi nước dâng, bạn có thể mất cả hai thùng.
 
 - **Cứu thùng quyền lợi dãy C.** Phiếu 16C được phơi trên mái. Bìa thành tích của bạn tan trong nước. _+4 dân tin, -5 thành tích, +1 chứng cứ_
 - **Cứu hồ sơ của phòng.** Bản nhận xét còn nguyên. Dãy C phải nộp lại những tờ giấy đã xin mười năm trước. _+6 thành tích, -4 dân tin, +1 chứng cứ_
+- **Bỏ chuyến này, chờ xe huyện.** Bạn xé bản kê từ sổ chung lập ở lượt 27. Xe huyện nhận cả hai thùng. Khi đóng cửa xe, nước đã tới đầu gối. _Sổ chung của hai phòng vẫn còn._ _-8 sức, +2 chứng cứ, +3 dân tin, +4 thành tích_
 - **Gọi đội thuyền đến giúp.** Những người bạn từng giúp kéo được cả hai thùng. Bạn chịu tiền sửa thuyền. _-18 triệu, -6 sức, +2 dân tin, +2 chứng cứ_
 
 <a id="canh-35"></a>
@@ -490,7 +499,7 @@ Nước sắp chạm kệ dưới. Hồ sơ hỗ trợ dân ở bên trái, hồ
 - **Giữ nguyên kèm lời giải thích.** Biên bản giữ cả hai lời kể. Đồng nghiệp không còn gọi bạn là người nhà. _+2 chứng cứ, -2 hậu thuẫn, -1 rủi ro_
 - **Đồng ý thay bản mới.** Một lời hứa hỗ trợ được đưa ra. Trang bị thay có bản chụp ở huyện. _+3 hậu thuẫn, +3 rủi ro_
 
-**Một ván khác · Tổ trưởng.** **Nộp bản khai trách nhiệm riêng.** Bản khai có tên bạn. Nhận xét cuối kỳ phải ghi cả phần trách nhiệm này. _Giảm rủi ro, không xóa biên bản._ _-4 rủi ro, -2 hậu thuẫn, -6 thành tích_
+**Một ván khác · Trưởng phòng.** **Nộp bản khai trách nhiệm riêng.** Bản khai có tên bạn. Nhận xét cuối kỳ phải ghi cả phần trách nhiệm này. _Giảm rủi ro, không xóa biên bản._ _-4 rủi ro, -2 hậu thuẫn, -6 thành tích_
 
 <a id="canh-36"></a>
 ### Lượt 36 · Chuyến xe không có vé về
@@ -602,14 +611,18 @@ Bạn được đọc phiếu của hội đồng. Anh Lâm đang mở lại cá
 
 *48 tuổi khi mở cảnh · 12 tháng · Anh Lâm chủ trì ban.*
 
+**Theo hồ sơ.** Muốn dự vòng toàn ngành cần từng thi cấp tỉnh ở lượt 32. Ngày thi trùng lịch ứng cử. Yến dùng lại bài giải ở lượt 49 và 57.
+
 > **Anh Lâm** — Đừng chỉ kể mình đã làm gì. Nếu đi, anh chị để ai ở lại?
 
 Anh Lâm nhận ban. Giám đốc đến hạn. Kho cần người chịu trách nhiệm bản gốc. Ghế giám đốc mở. Hồ sơ đạt 61 điểm, cần 58.
 
 - **Trình hồ sơ công khai.** Hội đồng chọn bạn làm giám đốc. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 - **Chi 420 triệu xin ưu ái.** Hội đồng chọn bạn làm giám đốc. Bậc lương mới áp dụng từ lượt sau. _Tổng 76 điểm. Chi dù trượt._ _-420 triệu, +2 rủi ro, +1 hậu thuẫn_
-- **Ở lại chuẩn bị người thay.** Bạn giao cho học trò một phần quyền ký nháy. Tên bạn lùi xuống dòng thứ hai. _+3 truyền nghề, -3 thành tích, +1 dân tin_
+- **Giữ phần việc hiện tại để bàn giao.** Bạn giao cho học trò một phần quyền ký nháy. Tên bạn lùi xuống dòng thứ hai. _+3 truyền nghề, -3 thành tích, +1 dân tin_
 - **Đứng đầu đoàn liên phòng.** Bạn tiếp nhận cả đơn của đơn vị bạn. Hai buổi tối mỗi tuần dành cho họp. _Ghi nhận chủ trì liên phòng._ _+4 thành tích, -2 gia đình, +4 nghiệp vụ_
+
+**Một ván khác · Chuyên viên.** **Dự vòng thi toàn ngành.** Đề thi lại là một địa chỉ có hai tên. Bạn để lại cách giải cho lớp sau. Phòng treo bằng khen ngay trên chiếc ghế người khác vừa nhận. _Dành cả kỳ này cho vòng thi. Người vào sau có thể học từ bài giải._ _+6 thành tích, +2 truyền nghề, -7 sức, -2 gia đình_
 
 ## Truyền nghề
 
@@ -690,7 +703,7 @@ Số 41 vẫn giữ giấy hẹn sai ngày. Thùng quyền lợi được cứu 
 - **Ở đến khi hộ cuối cùng nói xong.** Trời tối lúc bạn về. Một người trả lại tờ biên nhận bị thiếu. _-2 gia đình, +3 dân tin, +1 chứng cứ, -4 sức_
 - **Chuyển về quầy chính.** Bạn kịp lễ tổng kết. Ba người lớn tuổi quay về tay trắng. _+5 thành tích, -3 dân tin_
 
-**Một ván khác · Tổ trưởng.** **Đứng tên yêu cầu mở lại vụ.** Hội đồng phải cấp số thụ lý. Anh Lâm gạch tên bạn khỏi tổ thư ký. _+3 chứng cứ, +4 dân tin, -2 tín nhiệm ban_
+**Một ván khác · Trưởng phòng.** **Đứng tên yêu cầu mở lại vụ.** Hội đồng phải cấp số thụ lý. Anh Lâm gạch tên bạn khỏi tổ thư ký. _+3 chứng cứ, +4 dân tin, -2 tín nhiệm ban_
 
 <a id="canh-44"></a>
 ### Lượt 44 · Ngày nghỉ tích lại
@@ -776,8 +789,8 @@ Chị Quỳnh sắp nhận ban. Bài phát biểu của bạn sẽ được in c
 
 Chị Quỳnh nhận ban. Đợt điều chuyển mở ghế mới. Yến đến xin học việc ở tổ bàn giao. Bạn đang ở bậc cao nhất.
 
-- **Đặt sát bàn mình.** Yến nhìn được từng trang bạn lật. Bạn phải đọc chậm lại. _+2 truyền nghề, -4 sức, +3 nghiệp vụ_
-- **Đặt ở quầy nhìn ra chợ.** Yến thuộc mặt dân rất nhanh. Bạn phải tự xử lý việc tồn. _+3 dân tin, -3 thành tích, +1 truyền nghề_
+- **Kèm tại bàn như hồi bạn mới vào.** Yến nhìn được từng trang bạn lật. Bạn phải đọc chậm lại. _+2 truyền nghề, -4 sức, +3 nghiệp vụ_
+- **Thử để Yến học việc ngay ở quầy.** Yến thuộc mặt dân rất nhanh. Bạn phải tự xử lý việc tồn. _+3 dân tin, -3 thành tích, +1 truyền nghề_
 
 **Một ván khác · Chuyên viên.** **Trình hồ sơ công khai.** Hội đồng chọn bạn làm tổ trưởng. Bậc lương mới áp dụng từ lượt sau. _Dùng hồ sơ đã nộp._ _-5 sức, +2 thành tích_
 
@@ -790,6 +803,8 @@ Chị Quỳnh nhận ban. Đợt điều chuyển mở ghế mới. Yến đến
 
 *54 tuổi khi mở cảnh · 6 tháng · Chị Quỳnh chủ trì ban.*
 
+**Theo hồ sơ.** Đầu mối ở lượt 46 quyết định nội dung giáo án. Tự kèm Yến vào buổi tối đánh đổi sức khỏe và thời gian gia đình.
+
 **Ngoài giờ · Chỗ ngồi của Yến** _Một ván ở bậc chuyên viên._ Yến hỏi có được về sớm để học thi. Người ngồi cạnh cười. “Đang thi đấy, em.” Một vòng chào phòng.
 
 - **Uống hết vòng chào phòng.** Được khen “hòa đồng”. Sáng hôm sau, bạn vừa đọc vừa lấy tay che ánh đèn. _−1 triệu · −4 sức · −1 trần sức · +3 ngoại giao_
@@ -799,10 +814,10 @@ Chị Quỳnh nhận ban. Đợt điều chuyển mở ghế mới. Yến đến
 
 > **Yến** — Em muốn biết tại sao có người phải đến tận ba lần.
 
-Người học việc do bạn chọn xin trực tiếp kèm Yến. Bạn không thể đổi đầu mối đã chọn. Chỉ còn quyết định có tự mình dạy thêm hay không.
+Người học việc do bạn chọn xin trực tiếp kèm Yến. Đầu mối đã chốt. Bạn có thể theo giáo án được giao hoặc tự soạn buổi học riêng.
 
-- **Giao Yến cho học trò cũ.** Yến ghi tên người phụ trách lên bìa. Bạn không còn là người đầu tiên em gọi. _+3 truyền nghề, -2 thành tích_
-- **Tự kèm thêm buổi tối.** Yến đọc được những dòng chữ mờ trong sổ cũ. Bạn lỡ bữa cơm nhà. _-6 sức, -2 gia đình, +3 truyền nghề, +1 chứng cứ_
+- **Theo giáo án được giao · Giao Yến cho học trò cũ.** Yến ghi tên người phụ trách lên bìa. Bạn không còn là người đầu tiên em gọi. _+3 truyền nghề, -2 thành tích_
+- **Tự soạn bài, kèm thêm buổi tối.** Yến đọc được những dòng chữ mờ trong sổ cũ. Bạn lỡ bữa cơm nhà. _-6 sức, -2 gia đình, +3 truyền nghề, +1 chứng cứ_
 
 <a id="canh-50"></a>
 ### Lượt 50 · Hồ sơ số 16C
@@ -913,7 +928,7 @@ Ghế ở khối bên cạnh có lịch riêng. Người tiếp quản đang đ�
 Khang mang theo bản hai người đã ký. Cả hai chỉ còn vài năm công tác. Người yêu cầu xem lại năm đầu là Yến.
 
 - **Đọc lại cùng cả tổ.** Khang nhận phần việc mình bỏ. Bạn cũng phải nhận phần mình từng im lặng. _+2 chứng cứ, -4 thành tích, -2 rủi ro_
-- **Xin Khang xác nhận riêng.** Bạn có thêm một chữ ký. Yến cất bản tường trình riêng chưa đọc. _+2 hậu thuẫn, +2 rủi ro, -1 truyền nghề_
+- **Xin Khang ký nhanh, không dò sổ.** Bạn có thêm một chữ ký. Yến cất bản tường trình riêng chưa đọc. _+2 hậu thuẫn, +2 rủi ro, -1 truyền nghề_
 - **Dùng tập chứng cứ gốc.** Những cái tên được trả về đúng chỗ. Tình đồng nghiệp cũ đứt hẳn. _-3 chứng cứ, +3 dân tin, -3 hậu thuẫn, -3 rủi ro_
 
 <a id="canh-54"></a>
@@ -991,7 +1006,7 @@ Anh Phúc nhận ban. Đợt bổ nhiệm cuối mở sau kỳ điều chuyển.
 
 > **Yến** — Sáng mai nếu anh chị không tới, em có tự mở cửa được không?
 
-Yến chỉ có mấy số điện thoại. Người học trò cũ ngồi quan sát. Yến vẫn quen chờ người khác quyết thay.
+Yến chỉ có mấy số điện thoại. Người học trò cũ ngồi quan sát. Yến vẫn quen chờ người khác quyết thay. Còn mười phút trước chuyến đò cuối. Bạn làm thì chắc kịp. Nếu để Yến tự chốt sổ mà em tra không ra, người đang đợi phải đi thêm một chuyến.
 
 - **Để Yến tự xử lý ca cuối.** Yến tìm đúng trang rồi tự gọi số tiếp theo. _+2 truyền nghề, -3 thành tích, +2 dân tin_
 - **Làm nốt cho kịp giờ.** Hộ cuối nhận giấy. Yến vẫn chưa một lần tự chốt sổ. _+2 dân tin, -3 truyền nghề, -4 sức_
@@ -1007,7 +1022,7 @@ Yến chỉ có mấy số điện thoại. Người học trò cũ ngồi quan 
 
 > **Yến** — Cái bàn lại kênh rồi. Mình kê bằng gì bây giờ?
 
-Buổi chiều cuối cùng. Tủ bản gốc còn một chìa. Sau hôm nay, bạn không còn quyền ký. Hồ sơ còn treo sẽ theo kết luận cuối.
+Yến đã mở cửa từ sớm. Lần này em tự kéo chiếc bàn ra gần quầy. Buổi chiều cuối cùng. Tủ bản gốc còn một chìa. Sau hôm nay, bạn không còn quyền ký. Hồ sơ còn treo sẽ theo kết luận cuối.
 
 - **Để lại một trang viết tay.** Bạn viết cách tra số nhà và cả tên người đã chỉ cho mình. _+2 truyền nghề, -3 sức_
 - **Trả chìa khóa, về ăn cơm.** Chị gái nhắn cơm đã chín. Bạn tắt chuông trước khi ra khỏi cửa. _+3 gia đình, -1 hậu thuẫn_

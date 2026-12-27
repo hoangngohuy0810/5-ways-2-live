@@ -28,6 +28,11 @@ function powerAct(value){
     const snap=s=>Chronicle.snap(s.sheet,{ally:s.backing,risk:s.risk});
     Insights.meal(now.dinner,snap(before),snap(now));
   },true);
+  if(value==='terms'){
+    const choices=Power.choices(run.game);
+    const row=Choices.group(choices.map(c=>c[0]),Choices.compact(run.game,Power.offer)).find(r=>r.terms);
+    if(row)return Choices.ask(row,choices.map(([,label,note])=>({label,note})),i=>powerAct('pick-'+choices[i][0]),'power-done');
+  }
   if(value.startsWith('pick-'))run.game=Power.choose(run.game,value.slice(5));
   powerView(run.game);
 }
@@ -103,14 +108,16 @@ function powerScene(s){
 function powerView(s){
   const last=s.log.at(-1);
   const year=s.termStart+(s.phase==='offer'?1:s.phase==='audit'?2:5);
-  const decisions=Power.choices(s);
+  const choices=Power.choices(s);
+  const decisions=Choices.group(choices.map(c=>c[0]),Choices.compact(s,Power.offer)).map(({terms,i})=>terms?
+    ['terms',terms.label,terms.hint]:choices[i]);
   showDialog(Service.ranks[s.rank],`<div class="power-report report">
     <div class="power-head"><span>${s.career?'Sau chương 1':'Ván thử'} · Năm ${year}</span><span>${fmt(s.sheet.t)} triệu</span></div>
     <div class="power-meters"><span>Sức <b>${s.sheet.s}</b></span><span>Thành tích <b>${s.sheet.g}</b></span><span>Hậu thuẫn <b>${s.backing}</b></span><span>Rủi ro <b>${s.risk}</b></span></div>
     ${last?`<div class="power-last"><b>${last.label}</b> · ${last.message}</div>`:''}
     ${powerScene(s)}
     ${Table.badge({invite:Power.invite(s)},'power-meal')}
-    <div class="power-choices">${decisions.map(([key,label,hint],i)=>`<button data-act="power-pick-${key}">
+    <div class="power-choices">${decisions.map(([key,label,hint],i)=>`<button data-act="power-${key==='terms'?key:'pick-'+key}">
       <span class="key ${['accept','pay'].includes(key)?'red':i===0?'jade':'gold'}">${stepCode(i)}</span>
       <span><b>${label}</b><small>${hint}</small></span></button>`).join('')}</div>
     ${powerBooks(s)}

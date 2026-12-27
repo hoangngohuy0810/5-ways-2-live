@@ -138,14 +138,36 @@ const longGame=(()=>{
       </div>`;
   }
   const warning=opt=>opt.lock?'Khóa đến khi nghỉ hưu':opt.seal||'';
+  const menu=q=>Choices.group(q.options.map(o=>o.id),Choices.rule(x.turn));
   function options(q){
-    return `<div class="life-options">${q.options.map((o,i)=>`<button data-act="life-opt-${i}" aria-pressed="${index===i}" ${o.disabled?'disabled':''}>
-      <span class="key ${i===index?'jade':o.lock||o.seal?'gold':''}">${stepCode(i)}</span>
-      <span><b>${o.label}</b>
-      ${o.note?`<small>${o.note}</small>`:''}
-      <small>${fx(o.effects)}</small>
-      ${o.disabled||warning(o)?`<small class="danger">${o.disabled||warning(o)}</small>`:''}</span>
-      </button>`).join('')}</div>`;
+    return `<div class="life-options scene-choices">${menu(q).map(({i,terms,indices},pos)=>{
+      const selected=indices.includes(index);
+      const o=q.options[selected?index:i];
+      const hint=terms?(selected?o.label:terms.hint):o.note;
+      return `<button data-act="life-opt-${pos}" aria-pressed="${selected}" ${indices.every(j=>q.options[j].disabled)?'disabled':''}>
+        <span class="key ${selected?'jade':o.lock||o.seal?'gold':''}">${stepCode(pos)}</span>
+        <span><b>${terms?.label||o.label}</b>${hint?`<small>${hint}</small>`:''}
+        ${terms&&!selected?'':`<small>${fx(o.effects)}</small>`}
+        ${o.disabled||warning(o)?`<small class="danger">${o.disabled||warning(o)}</small>`:''}</span>
+        </button>`;
+    }).join('')}</div>`;
+  }
+  function pickScene(pos){
+    if(feedback||x.turn>58)return;
+    const q=Saga.prepare(x,keys,night),row=menu(q)[pos];
+    if(!row)return;
+    const select=i=>{
+      const choice=q.options[i];
+      if(!choice||choice.disabled)return;
+      index=i;
+      $('.scene-choices',preview).outerHTML=options(q);
+      $('[data-act="life-opt-'+pos+'"]',preview).focus({preventScroll:true});
+      const r=Saga.choose(x,choice.id,keys,night).log.at(-1).report;
+      $('#decision-delta',preview).innerHTML=`<div class="preview-delta"><b>Ước tính riêng lựa chọn</b>${Insights.forecast(r.before,r.action,row.terms?choice.note:'')}</div>`;
+      $('[data-act="life-commit"]',preview).disabled=false;
+    };
+    if(!row.terms)return select(row.i);
+    Choices.ask(row,q.options.map(o=>({...o,effects:`<small>${fx(o.effects)}</small>`})),select);
   }
   function prompt(q){
     const t=x.turn;
@@ -181,6 +203,7 @@ const longGame=(()=>{
       <p class="blurb">${e.story}</p><p class="blurb">${e.desk}</p><p class="blurb">${e.souvenir}</p>
       <p class="dispatch">${x.log.at(-1).notes.join(' ')}</p>
       ${e.post?`<p class="blurb"><b>${project()}</b><br>${e.post}</p>`:''}
+      ${StyleView.retirement(first,x)}
       <details class="life-goal"><summary>Những bữa cơm còn nhớ</summary>
       <p>${x.sheet.net.rounds} bữa nâng ly, ${x.sheet.net.spent} triệu tiếp khách. Sức tối đa còn ${100-x.sheet.net.wear}. ${x.sheet.net.flattery?'Đến lúc không phải uống nữa, đã có '+x.sheet.net.flattery+' bữa người khác tìm cách lấy lòng bạn.':''}</p>
       ${Table.network(x.sheet,x)}</details>
@@ -214,7 +237,7 @@ const longGame=(()=>{
     const extra=r=>r.receipt?`<p><b>${r.receipt.title} · ${r.receipt.label}</b> · ${r.receipt.result}</p>`:'';
     const recent=x.log.map(row=>`<div class="power-note"><b>${row.t}. ${row.title} · ${row.label}</b><p>${row.notes.join(' ')}</p>${extra(row)}${Table.ballot(row.ballot)}${Insights.list(row.report,true)}
       <small>${row.keys.map(k=>Saga.activities[k]).join(' → ')} · ${fx(row.effects)} · Còn ${fmt(row.balance)} triệu</small></div>`);
-    const old=first.map(r=>`<div class="power-note"><b>${r.turn}${stepCode(r.choice)}. ${chapter[r.turn-1].title}</b>
+    const old=first.map(r=>`<div class="power-note"><b>${Choices.code(r)}. ${chapter[r.turn-1].title}</b>
       <p>${chapter[r.turn-1].options[r.choice][0]}</p>${extra(r)}${Insights.list(r.report,true)}<small>${r.after.t} triệu</small></div>`);
     showDialog('Sổ tay · '+(first.length+recent.length)+'/58',`<div class="report"><p>${goalLabel()}</p>
       ${btn('Quan hệ và phe phái','life-relations','gold')}
@@ -320,16 +343,7 @@ const longGame=(()=>{
         const h=[...state.log,record()];
         return enter(h,Saga.start(h,goals));
       }
-      case 'opt':
-        index=+arg;
-        $$('[data-act^="life-opt-"]',preview).forEach((el,i)=>el.setAttribute('aria-pressed',index===i));
-        {
-          const choice=Saga.prepare(x,keys,night).options[index];
-          if(!choice||choice.disabled){index=null;break}
-          const r=Saga.choose(x,choice.id,keys,night).log.at(-1).report;
-          $('#decision-delta',preview).innerHTML=`<div class="preview-delta"><b>Ước tính riêng lựa chọn</b>${Insights.forecast(r.before,r.action)}</div>`;
-        }
-        $('[data-act="life-commit"]',preview).disabled=false;break;
+      case 'opt':return pickScene(+arg);
       case 'commit':return commit(false);
       case 'seal':return commit(true);
       case 'next':if(!feedback)return;feedback=false;keys=['R','X'];index=null;night=null;show();return dinner();

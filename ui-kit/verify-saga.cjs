@@ -2,6 +2,11 @@
 const assert=require('node:assert/strict');
 const Chronicle=require('./chronicle.js');
 const Saga=require('./saga.js');
+const Career=require('./career-style.js');
+const Choices=require('./choices.js');
+const axes=require('./work-style.js').axes;
+const chapter=require('node:vm').runInNewContext(require('node:fs').readFileSync(require.resolve('./content.js'),'utf8')+';chapter');
+const sides=new Map(axes.map(a=>[a.key,new Set()]));
 const Service=require('./game.js');
 const images=new Set(require('./manifest.json').items.map(i=>i.id));
 const pack=(choices='BABABDCA')=>'HX XR HR XR HX XR MX XR'.split(' ').map((k,i)=>[k,'ABCD'.indexOf(choices[i])]);
@@ -107,8 +112,16 @@ for(let trial=0;trial<512;trial++){
     const options=q.options.filter(o=>!o.disabled);
     assert(options.length&&q.options.length<=5);
     assert.equal(new Set(q.options.map(o=>o.id)).size,q.options.length);
+    for(const option of options){
+      const code=Career.annotate({t:x.turn,path:x.path,id:option.id},x.answers);
+      const signals=Career.signals(code);
+      assert(Object.keys(signals).every(k=>sides.has(k)));
+    }
+    const menus=Choices.group(q.options.map(o=>o.id),Choices.rule(x.turn));
+    assert.deepEqual(menus.flatMap(m=>m.indices).sort(),q.options.map((o,i)=>i));
     const chosen=options[random(options.length)];
     const next=one(x,chosen.id,keys);
+    assert.equal(next.log.at(-1).forced,options.length===1);
     const report=next.log.at(-1).report;
     assert.equal(report.at,x.time);
     assert.equal(report.span,next.time-x.time);
@@ -136,10 +149,19 @@ for(let trial=0;trial<512;trial++){
   assert.equal(x.time,432);
   assert.equal(x.log.length,50);
   assert.equal(JSON.stringify(start(source)),initial);
+  const profile=Career.atRetirement(Saga.replay(pack(source),[1,5],[]).history,x,chapter);
+  assert.equal(profile.rows.length,8);
+  for(const row of profile.rows){
+    assert.notEqual(row.direction,null);
+    assert.equal(row.leftCount+row.rightCount,row.n);
+    assert.equal(row.score,Math.round(100*row.rightCount/row.n));
+    sides.get(row.key).add(row.direction);
+  }
   const outcome=Saga.retirement(x);
   assert(outcome.title&&outcome.story&&outcome.goals.every(g=>g.memory));
   endings.add(outcome.key);
 }
+for(const seen of sides.values())assert.deepEqual(seen,new Set([-1,0,1]));
 assert.equal(endings.size,12);
 assert.equal(posts.size,5);
 console.log('OK · 512 full careers · '+scenes.size+' scene titles · 5 ranks · 12 endings · 4 side stories · saves, locks and ledger');

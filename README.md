@@ -1,6 +1,6 @@
 # 5 Ways 2 Live
 
-**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.6 · Tiếng Việt**
+**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.8 · Tiếng Việt**
 
 > “Anh kê thêm cái bàn nhé. Cháu anh Thạch về phòng mình từ hôm nay.”
 >
@@ -16,6 +16,7 @@
 
 [Chơi ngay trên GitHub Pages](https://hoangngohuy0810.github.io/5-ways-2-live/) hoặc tải repo và mở `ui-kit/index.html`. Chọn **Bắt đầu → Làm nhà nước** để đi từ chuyên viên 24 tuổi đến ngày nghỉ hưu 60 tuổi. Có thể chọn hai ưu tiên trước lượt đầu. Tại tổng kết lượt 8, chọn **Chơi tiếp · Lượt 9**. Đến lượt 13, bạn phải chọn công việc sẽ gắn với tên mình.
 
+- Ở lượt 3, chọn ai được gọi trước. Nếu ưu tiên chị Oanh, bạn mới quyết định trả lại hay nhận phong bì. Mỗi lượt chỉ chốt một quyết định.
 - **Xếp lịch → So sánh lợi và hại** cho biết ai có thể giúp bạn, bạn bỏ lỡ việc gì và khi nào đổi người chủ trì. Mở **Bảng quan hệ** ngay trong lịch để đối chiếu các phe, tín nhiệm và liên lạc.
 - Khi chọn cách ứng xử ở bàn nhậu, bạn thấy ngay số tiền, sức, trần hồi sức và những mối quan hệ vừa thay đổi. **Đối chiếu từng bước** tách riêng cả lương, sinh hoạt và thanh tra.
 - [Chuyện từng tháng](docs/government/chi-so.md#dien-bien) kể lại 6 hoặc 12 tháng sau mỗi quyết định. Cuối năm thứ 5 có thông báo về quyết định bổ nhiệm anh Lộc và người nhận ghế tổ trưởng.
@@ -23,6 +24,7 @@
 - [Chuyện ngoài giờ](docs/government/su-nghiep.md#ban-nhau) bắt đầu ở lượt 2. Ai còn nghe máy khi bạn cần người ký? [Phiếu xét chức](docs/government/cong-danh.md) dành 30 điểm cho chuyên môn và 70 điểm cho ngoại giao, quan hệ, phán đoán, hậu thuẫn và tiền.
 - [Đường rẽ và cái giá để đổi hướng](docs/government/su-nghiep.md#nga-re) giải thích bốn hướng chuyên môn, điều hành, bảo trợ và địa bàn. Quay đầu phải trả nhiệm vụ, lùi một bậc nếu đã lên chức và chờ người chủ trì mới. Sau lượt 36 không thể đổi. Có thể khóa sớm bằng chữ ký ở lượt 21 hay 30.
 - [Đọc kịch bản lượt 9–58](docs/government/kich-ban.md) gồm lời thoại, lựa chọn, hậu quả và 12 kết chính. Quyết định hôm nay có thể thay đổi quyền lên tiếng trong cuộc họp nhiều năm sau.
+- Sau khi trả chìa khóa ở tuổi 60, mở **8 trục hành vi** để xem các quyết định đã tính hoặc **5 hướng nghề** để so cách chơi với từng công việc mở đầu. [Quy ước thiết kế](docs/core/cuoc-doi.md#phong-cach) giải thích cách đọc kết quả.
 - [Sau cánh cửa](docs/government/cong-danh.md#sau-canh-cua) là chế độ thử nhanh từng chức vụ, mở bằng **Thử chức vụ** hoặc **Thử bản rút gọn**. Bốn nghề ngoài nhà nước vẫn có cảnh mở đầu riêng.
 - [Hướng dẫn UI kit](ui-kit/README.md) có cách mở và xuất bản ngoại tuyến cùng 93 hình và 7 mẫu âm thanh.
 

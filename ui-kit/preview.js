@@ -178,13 +178,42 @@ function option(i,c,selected,catalog=false){
     <span class="key">${stepCode(i)}</span><span class="text"><strong>${label}</strong><small>${lack?'Còn thiếu '+lack+' triệu':hint}</small></span>
     ${art(artId,'portrait')}</button>`;
 }
+function openingChoices(){
+  const options=episode().options;
+  return Choices.group(options.map((_,i)=>i),isGov()&&turn()===3?Choices.rule(3):null);
+}
+function openingButtons(){
+  return openingChoices().map(({i,terms,indices},pos)=>{
+    const selected=indices.includes(state.choice);
+    const c=terms?[terms.label,selected?terms.labels[indices.indexOf(state.choice)]+' · Số 41 mất lượt':terms.hint,'','oanh']:episode().options[i];
+    return option(pos,c,selected);
+  }).join('');
+}
+function pickOpening(pos){
+  const row=openingChoices()[pos];
+  if(!row)return;
+  const select=i=>{
+    state.choice=i;
+    const buttons=$('.story .options',preview);
+    buttons.innerHTML=openingButtons();
+    $('[data-act="opt-'+pos+'"]',buttons).focus({preventScroll:true});
+    const delta=$('#pick-delta');
+    if(delta&&isGov())delta.innerHTML=Insights.choice(record().report);
+  };
+  if(!row.terms)return select(row.i);
+  const options=episode().options.map((o,i)=>{
+    const r=Service.settle(state.log,state.slots,i,state.night,archived()).report;
+    return {label:o[0],effects:Insights.forecast(r.before,r.action)};
+  });
+  Choices.ask(row,options,select);
+}
 function decision(){
   const e=episode();
   return `<section class="story paper">${folio()}<h1>${e.title}</h1>
     <p class="blurb">${e.scene||e.job}</p>
     ${isGov()?Table.badge(upcoming(),'dinner'):''}
     <div class="pick" id="pick">${e.question}</div>
-    <div class="options" role="group" aria-labelledby="pick">${e.options.map((c,i)=>option(i,c,i===state.choice)).join('')}</div>
+    <div class="options" role="group" aria-labelledby="pick">${openingButtons()}</div>
     ${isGov()?`<div class="preview-delta" aria-live="polite"><b>Ước tính riêng lựa chọn</b><div id="pick-delta">${Insights.choice(record().report)}</div></div>`:''}
     <div class="card-actions">${btn('Xác nhận','confirm','jade','next')}</div>
   </section>`;
@@ -301,7 +330,7 @@ function notes(){
     <p>${fmt(24+elapsed()/12)} tuổi · ${years(elapsed())} công tác · ${displayed().t} triệu.</p>
     ${btn('Quan hệ và phe phái','relations','gold')}
     ${Table.network(displayed())}
-    ${rows.map(r=>`<div><b>${r.turn}${stepCode(r.choice)} · ${chapter[r.turn-1].options[r.choice][0]}</b>
+    ${rows.map(r=>`<div><b>${Choices.code(r)} · ${chapter[r.turn-1].options[r.choice][0]}</b>
     <p>${r.keys.map(k=>slots[k][0]).join(' → ')} · ${r.after.t} triệu</p>${r.receipt?`<p>${r.receipt.label} · ${r.receipt.result}</p>`:''}${Insights.list(r.report,true)}</div>`).join('')||'<p>Chưa chốt quyết định. Bạn có thể sửa lịch trước khi chọn.</p>'}
     <hr><p>${turn()<7?'Lượt 7 công bố người chủ trì. Lượt 8 bàn giao và xét giao tổ.':'Chị Mai nhận quyền chủ trì từ đầu lượt 8. Cuối năm thứ năm xét tổ trưởng.'}</p>
     ${btn('Thu nhập và vốn','finance','gold','money')+btn('Lịch nhân sự','rotation','','calendar')}
@@ -363,7 +392,7 @@ function help(){
     <p>Ở Phòng Xác minh, bạn xếp hai hoạt động mỗi lượt, chọn cách xử lý rồi xem hệ quả. Qua tám lượt, bạn sẽ đi từ 24 đến 29 tuổi. Chọn Chơi tiếp để đi tới lượt 58, khi bạn 60 tuổi. Từ lượt 9 có sẵn lịch nghỉ và xử lý hồ sơ. Chạm vào lịch để thay đổi.</p>
     <p>Từ lượt 2 có lời mời sau giờ làm. Chạm vào thẻ bữa gặp để đổi ý trước khi xác nhận. Uống làm giảm cả sức hiện tại và mức hồi tối đa. Mở Sổ tay để xem ai còn giữ liên lạc.</p>
     <p>Chạm Quan hệ để xem ai thuộc phe nào. Kết quả bữa gặp hiện ngay. Số màu trên thanh chỉ số là chênh lệch so với đầu kỳ. Sau khi chốt, lịch kể một chuyện mỗi tháng. Mở Sổ tay hoặc Nhật ký để đọc lại.</p>
-    <p>Nhấn A–D để chọn, Esc để tạm dừng. Thử bốn nghề còn lại bằng một tình huống mở đầu cho mỗi nghề.</p>
+    <p>Nhấn A–E để chọn, 1 hoặc 2 để trả lời câu hỏi phụ, Esc để tạm dừng hoặc đóng cửa sổ. Thử bốn nghề còn lại bằng một tình huống mở đầu cho mỗi nghề.</p>
     <p>Ván nhà nước tự lưu trên trình duyệt. Hãy chọn Tiếp tục ở trang chủ. Các bản thử khác chỉ giữ trong phiên.</p>${btn('Chọn nghề','paths','jade')}</div>`);
 }
 function settings(){
@@ -476,6 +505,7 @@ function resign(){
    <div class="popup-actions">${btn('Ở lại','close','jade')+btn('Nghỉ việc','leave','red')}</div>`,'','resign')
 }
 function act(id){
+  if(id.startsWith('terms-'))return Choices.select(+id.slice(6));
   if(id==='loc-order')return state.page==='life'?longGame.act('order'):Insights.loc(record().verdict);
   if(id==='draft-relations')return relations(true);
   if(id==='draft-back')return schedule(true);
@@ -505,13 +535,8 @@ function act(id){
       }
       break;
     case 'advance':advance();break;
-    case 'opt':
+    case 'opt':return pickOpening(+value);
     case 'sample':
-      if(action==='opt'){
-        state.choice=+value;
-        const delta=$('#pick-delta');
-        if(delta&&isGov())delta.innerHTML=Insights.choice(record().report);
-      }
       $$('[data-act^="'+action+'-"]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.act===id));
       break;
     case 'person':profile(value);break;
@@ -568,7 +593,11 @@ picker.addEventListener('change',()=>act(picker.value));
 cover.addEventListener('click',e=>{if(e.target===cover)closeDialog()});
 cover.addEventListener('close',()=>{if(!cover.open)picker.value=state.page});
 document.addEventListener('keydown',e=>{
-  if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||cover.open||state.tab!=='demo'||/INPUT|SELECT/.test(e.target.tagName))return;
+  if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||state.tab!=='demo'||/INPUT|SELECT/.test(e.target.tagName))return;
+  if(cover.open){
+    if(/^[12]$/.test(e.key))$('[data-act="terms-'+(Number(e.key)-1)+'"]',cover)?.click();
+    return;
+  }
   if(state.page==='life'){
     if(e.key==='Escape')longGame.act('pause');
     else if(/^[abcde]$/i.test(e.key))$('[data-act="life-opt-'+'abcde'.indexOf(e.key.toLowerCase())+'"]',preview)?.click();

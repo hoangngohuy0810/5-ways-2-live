@@ -1,4 +1,4 @@
-# 5 Ways 2 Live · Bộ giao diện 0.6
+# 5 Ways 2 Live · Bộ giao diện 0.8
 
 Mở [index.html](index.html) trên máy sau khi tải thư mục `ui-kit`. Giữ các tệp và thư mục con cạnh nhau. Trang dùng HTML, CSS và JavaScript thuần, chạy ngoại tuyến trong trình duyệt hiện đại. GitHub chỉ hiển thị mã nguồn của tệp HTML.
 
@@ -14,6 +14,7 @@ Tiếng phím phối từ các cú gõ tạo bằng Sound và các mẫu `keyboa
 
 - **Màn hình** mở trang chủ Nam Vân. Chọn **Bắt đầu** để thử một nghề. Mỗi phần mở đầu có tranh, vai trò của bạn, đầu việc và hồ sơ những người sẽ gặp. Nhấn vào chân dung để xem thêm.
 - **Làm nhà nước** có 58 lượt trong 36 năm. Chọn hai ưu tiên ở màn nhận việc, mặc định là ổn định và chính trực. Sau 8 lượt đầu, mở **Tổng kết → Chơi tiếp · Lượt 9**. Mỗi lượt chọn hai hoạt động có thứ tự, chọn cách xử lý rồi xác nhận. Phím A–D chọn đáp án, Esc tạm dừng hoặc đóng hộp thoại. Mở **Sổ tay** để xem quyết định đã chốt, lịch nhân sự và mô hình tài chính. **Thử lại** chỉ có ở tám lượt đầu. Từ lượt 9, chạm lịch để thay cặp mặc định. Chọn đáp án A–E rồi xác nhận. Chữ ký khóa hướng, việc đổi hướng và quyết định khép nhánh có bước xác nhận riêng.
+- **Câu hỏi phụ** dùng phím 1 hoặc 2. Ở lượt 3, 19, 42 và kỳ ứng cử, game gộp các phương án có cùng hành động chính. Chọn điều kiện cụ thể trước khi chốt. Phần thử chức vụ rút gọn chốt ngay khi chọn điều kiện.
 - **Bảng quan hệ** mở từ **Xếp lịch** hoặc phím **Quan hệ**. Xem mức tín nhiệm với từng người, mức liên lạc, người đang chủ trì, những lần đứng tên đề cử và kiến nghị. Mở **So sánh lợi và hại** để xem cả hai phía trước khi chọn lịch.
 - **Chuyện ngoài giờ** có bảng kết quả riêng ngay khi chọn. Có thể chọn lại trước khi xác nhận việc chính trong ván 58 lượt. Sau khi chốt, so sánh **Riêng lựa chọn này** với **Cả kỳ** và mở **Đối chiếu từng bước** để biết từng khoản được tính khi nào.
 - **Đọc lại 6 tháng** hoặc **Đọc lại 12 tháng** mở cả kỳ. Mỗi tháng là một mẩu chuyện tự chạy khi xuất hiện trên màn hình. Bật giảm chuyển động để đọc dạng danh sách. **Sổ tay** và **Nhật ký** lưu diễn biến cùng thay đổi chỉ số. Đọc lại không làm trôi thời gian.
@@ -80,6 +81,45 @@ Bản PNG đi kèm bản phân phối có `artwork/atlas.json`. Gốc tọa đ�
 
 - [saga.js](saga.js) chốt lịch, khóa hướng, xét chức, điều chuyển, thu hồi và kết đời. [episodes.js](episodes.js) chứa các cảnh 9–58. [missions.js](missions.js) chứa bốn việc dài hạn. [saga-ui.js](saga-ui.js) và [saga.css](saga.css) hiển thị ván dài, sổ tiền, nhật ký và bản lưu.
 
+## Phong cách làm việc · dành cho người thiết kế
+
+[choices.js](choices.js) nhóm các nút theo hành động. Mã lưu cũ vẫn giữ nguyên. Khi cùng gọi chị Oanh trước, việc nhận hay trả lại tiền chỉ là một bước trong quyết định. Các phương án có cách xử lý khác nhau như cùng chị Vân đính chính, báo đúng đầu mối hoặc chất vấn trước phòng vẫn tách riêng vì người chịu trách nhiệm và phạm vi công khai khác nhau.
+
+Chỉ màn nghỉ hưu ở tuổi 60 mới gọi [style-view.js](style-view.js). [career-style.js](career-style.js) kiểm tra đủ 432 tháng và đủ 58 lượt theo thứ tự, sau đó đọc các hành vi người chơi đã chọn. Không có kết quả giữa chừng, khi nghỉ sớm, ở chế độ thử chức vụ hay trong bốn đoạn mở đầu khác. Bản lưu chỉ giữ lựa chọn để tính lại khi cần.
+
+[work-style.js](work-style.js) là bộ tính dùng chung. Cách chia trục tham khảo năm khía cạnh của [HEXACO](https://hexaco.org/scaledescriptions) gồm Fairness, Prudence, Social Boldness, Flexibility và Creativity. Ba trục bổ sung mô tả các đánh đổi riêng trong công việc. Cả tám đều dùng quy ước thiết kế game. Điểm mô tả cách chơi trong ván, chưa được chuẩn hóa hay kiểm định như một trắc nghiệm tâm lý.
+
+| Trục | Trái (−1) | Phải (+1) | Ví dụ trong game |
+|---|---|---|---|
+| Công bằng | Ưu tiên riêng | Áp dụng tiêu chí chung | Lượt 3, cho chị Oanh lên trước hoặc giữ số thứ tự |
+| Cẩn trọng | Quyết nhanh | Kiểm tra kỹ | Lượt 18, chuyển bản chưa đối chiếu hoặc ghi ý kiến bảo lưu |
+| Chủ động dẫn dắt | Hỗ trợ phía sau | Đứng ra chủ trì | Lượt 27, chờ phân việc hoặc nhận đối chiếu hai phòng |
+| Dung hòa | Giữ lập trường | Tìm thỏa thuận | Lượt 11, công khai lịch trực hoặc thỏa thuận đổi ca |
+| Khám phá | Dùng cách quen | Thử cách mới | Lượt 23, gửi bảng tóm tắt như cũ hoặc mở phụ lục cùng dân |
+| Chấp nhận rủi ro | Chọn an toàn | Chấp nhận mạo hiểm | Lượt 34, chở một thùng ngay hoặc chờ xe huyện để cứu cả hai |
+| Động lực thành tựu | Biết đủ | Đặt đích cao hơn | Lượt 32, giữ một bàn hướng dẫn hoặc đi thi nghiệp vụ cấp tỉnh |
+| Tính tự chủ | Ưa chỉ dẫn | Tự quyết cách làm | Lượt 49, theo giáo án được giao hoặc tự soạn bài kèm Yến |
+
+Mỗi nghề gọi `WorkStyle.analyse(entries)` khi hoàn tất, với một bản ghi `{id, at, label, signals}` cho mỗi quyết định tự chọn. Ví dụ, thợ học việc đề xuất thử cách đo mới và tự kiểm tra có thể mang `signals: {explore: 1, check: 1}`. Tên trục trong mã lần lượt là `fair`, `check`, `lead`, `agree`, `explore`, `stakes`, `drive`, `autonomy`. Nếu hành vi không cho thấy xu hướng nào, dùng `{}`. Không suy ra tính cách từ chức vụ, mức lương, chỉ số cuối kỳ hay các mục bị ép chọn.
+
+Trên từng trục, lấy số lần chọn bên phải chia cho số lần có tín hiệu, nhân 100 rồi làm tròn. Dưới 3 lần thì chưa đủ dữ liệu. Từ 0–39% nghiêng trái, 40–60% linh hoạt, 61–100% nghiêng phải. Mỗi lựa chọn chỉ được tính một lần trên một trục. Lời nhận xét chung ưu tiên trục lệch xa 50% nhất, nếu bằng nhau thì chọn trục có nhiều dữ liệu hơn.
+
+Điểm chấp nhận rủi ro phản ánh quyết định khi còn khả năng mất mát. Ở lượt 34, hai người cùng bỏ chuyến xe nhỏ đều được tính +1, dù chỉ người lập sổ chung từ lượt 27 mới kịp đưa hai thùng lên xe huyện. Mức rủi ro thanh tra, tiền phong bì và kết quả cứu hồ sơ không tham gia phép tính. Người dự thi chuyên môn có thể đặt mục tiêu cao mà không cần chỉ huy. Người tự tách hai hồ sơ ở lượt 18 cũng có thể tự quyết trong lúc chọn cách an toàn.
+
+### Đối chiếu với năm hướng nghề
+
+[career-fit.js](career-fit.js) đối chiếu bốn yêu cầu cụ thể của từng công việc mở đầu với `direction` của các trục. Với mỗi yêu cầu, cùng hướng được +1, khác hướng −1, linh hoạt 0. Tổng từ +2 trở lên cho “Nhiều điểm hợp”, từ −2 trở xuống cho “Cần cân nhắc”, còn lại là “Có thể thử”. Khi thiếu dữ liệu cho bất kỳ yêu cầu nào thì hiện “Chưa đủ dữ liệu”. Trục Công bằng giúp tự nhìn lại cách đối xử với người khác và không dùng để xếp nghề.
+
+| Cảnh mở đầu | Những việc cần đối chiếu |
+|---|---|
+| Chuyên viên xác minh | Đối chiếu sổ, xin ý kiến, làm theo kỳ lương ổn định, hỗ trợ trình ký |
+| Kinh doanh phần mềm | Theo chỉ tiêu, thương lượng, thử kênh liên lạc mới, theo quy trình nhóm |
+| Chủ quầy ăn sáng | Ứng vốn, định giá, chia việc, tăng số suất bán |
+| Học nghề sửa xe | Tìm nguyên nhân, thử cách đo mới, chờ thợ chính duyệt, phụ ca |
+| Thiết kế bao bì tự do | Tự xếp lịch, chốt phạm vi sửa, nghĩ mẫu mới, chịu biến động thu nhập |
+
+Các yêu cầu minh họa một vị trí trong game. Khi viết nghề khác, gắn dấu vào lựa chọn có thể phân biệt rõ hai phía, kiểm tra cả hai phía đều có thể đạt được, rồi gọi `CareerFit.compare(report.rows)` ở màn kết. Không dùng phần trăm phù hợp hay xếp hạng người chơi.
+
 ## Kiểm tra và đóng gói
 
 Chỉ cần Node.js 18 trở lên để kiểm tra và xuất bản HTML độc lập. Chạy từ gốc repo. Khi thay kịch bản, chạy `node ui-kit/script.cjs` để cập nhật [bản đọc](../docs/government/kich-ban.md) trước khi kiểm tra.
@@ -90,6 +130,6 @@ node ui-kit/export.cjs ./5-ways-2-live-ui.html
 node ui-kit/export.cjs ./5-ways-2-live-game.html --solo
 ```
 
-Bộ kiểm tra đối chiếu tài nguyên, lộ trình nghề, các mốc tiền và tuổi, 5 ván mẫu, 31.104 chuỗi quyết định ở hai lịch cố định, 279 nhánh trong các chặng thử, 512 sự nghiệp trọn vẹn, 12 kết chính, bốn việc dài hạn, lịch lãnh đạo, thứ tự xét và thời gian hoàn vốn. Xem [luật thăng tiến](../docs/government/cong-danh.md) và [ván đối chứng](../docs/government/kiem-thu.md).
+Bộ kiểm tra đối chiếu tài nguyên, lộ trình nghề, các mốc tiền và tuổi, 5 ván mẫu, 31.104 chuỗi quyết định ở hai lịch cố định, 279 nhánh trong các chặng thử, 512 sự nghiệp trọn vẹn, 16 ván đối chứng hai phía của tám trục, năm gợi ý nghề, 12 kết chính, bốn việc dài hạn, lịch lãnh đạo, thứ tự xét và thời gian hoàn vốn. Xem [luật thăng tiến](../docs/government/cong-danh.md) và [ván đối chứng](../docs/government/kiem-thu.md).
 
 Phông chữ [Bungee](assets/fonts/bungee-LICENSE.txt) và [Be Vietnam Pro](assets/fonts/be-vietnam-pro-LICENSE.txt) lấy từ Fontsource, kèm giấy phép SIL Open Font License 1.1 trong thư mục `assets/fonts` và bản HTML độc lập.
