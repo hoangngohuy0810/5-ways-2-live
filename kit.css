@@ -1,0 +1,97 @@
+/* 5 Ways 2 Live – UI primitives. Sizes can be adjusted per kit root or component. */
+@import url("./assets/fonts/fonts.css");
+
+:root {
+  --ink: #292521;
+  --paper: #ffefd1;
+  --jade: #087154;
+  --gold: #ffb331;
+  --red: #b72128;
+  --purple: #87368c;
+  --felt: #103e37;
+  --muted: #705744;
+  --display: "Bungee", "Be Vietnam Pro", sans-serif;
+  --body: "Be Vietnam Pro", system-ui, sans-serif;
+  --touch: 48px;
+  --line: 3px;
+  --step: 8px;
+  --lift: 0 6px 0 #17181755;
+  --speed: .13s;
+}
+.kit, .kit *, .kit *::before, .kit *::after {box-sizing:border-box}
+.kit {font:500 1rem/1.53 var(--body); color:var(--ink); font-synthesis:none}
+.kit :is(button,input,select) {color:inherit; font:inherit}
+.kit button {border:none; background:none; padding:0; cursor:pointer; touch-action:manipulation}
+.kit :disabled {cursor:not-allowed}
+.kit img {user-select:none; -webkit-user-drag:none; display:block; max-width:100%}
+.kit :focus-visible {outline:3px solid #ffd054; outline-offset:3px; box-shadow:0 0 0 6px #251900; z-index:8}
+.kit :where(h1,h2,h3,p,figure,fieldset,legend) {margin:0; padding:0; border:0}
+.kit :where(h1,h2,h3) {font:400 1.6em/1.28 var(--display); text-wrap:balance}
+.kit [hidden] {display:none!important}
+.kit .icon {height:var(--size,32px); width:var(--size,32px); flex:none; object-fit:contain}
+.kit .portrait {height:var(--size,66px); width:var(--size,66px); object-fit:contain; flex:none; filter:drop-shadow(0 2px 0 #231b1760)}
+.kit .caption {font:700 .76rem/1.4 var(--body); letter-spacing:.095em; text-transform:uppercase}
+.kit .visually-hidden {position:absolute; height:1px; width:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap}
+.kit .desk {color:var(--paper); background:var(--felt) url("assets/scene/desk.webp") center/cover no-repeat}
+.kit :is(.btn,.key,.paper,.tag,.banner) {position:relative; isolation:isolate; color:var(--ink)}
+.kit :is(.btn,.key,.paper,.tag,.banner)::before {content:""; position:absolute; inset:0; z-index:-1; pointer-events:none}
+.kit .btn,.kit .key {
+  --face:url("assets/control/button-cream.webp");
+  --cap:url("assets/control/key-cream.webp");
+  --pressed:4px;
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  min-height:max(var(--touch),var(--height,56px)); padding:10px 23px 16px;
+  font:400 var(--type,1rem)/1.28 var(--display); text-align:center;
+  max-width:100%; vertical-align:middle; overflow-wrap:anywhere;
+  transition:transform var(--speed), filter var(--speed); text-decoration:none;
+  filter:drop-shadow(0 3px 0 #100d1838);
+}
+.kit .btn::before {border-image:var(--face) 55 72 65 72 fill / 12px 17px 16px stretch}
+.kit .key {min-width:var(--touch); aspect-ratio:1; height:max(var(--touch),var(--height,54px)); padding:7px 9px 12px; --size:74%}
+.kit .key::before {background:var(--cap) center/100% 100% no-repeat}
+.kit .key .icon {width:100%; height:100%}
+.kit .jade {--face:url("assets/control/button-jade.webp"); --cap:url("assets/control/key-jade.webp"); color:#fff9e8; text-shadow:0 2px 0 #103935}
+.kit .gold {--face:url("assets/control/button-gold.webp"); --cap:url("assets/control/key-gold.webp"); color:#372208; text-shadow:0 1px 0 #ffe097}
+.kit .red {--face:url("assets/control/button-red.webp"); --cap:url("assets/control/key-red.webp"); color:#fff5dc; text-shadow:0 2px 0 #680d14}
+.kit .purple {--face:url("assets/control/button-purple.webp"); --cap:url("assets/control/key-purple.webp"); color:#fff6df; text-shadow:0 2px 0 #461648}
+@media (hover:hover) {
+  .kit :is(button.btn,button.key,a.btn):not(:disabled):hover {filter:brightness(1.085) drop-shadow(0 4px 0 #100d184f); transform:translateY(-2px)}
+}
+.kit :is(.btn,.key).hover {filter:brightness(1.09); transform:translateY(-2px)}
+.kit :is(button.btn,button.key,a.btn):not(:disabled):active,.kit :is(.btn,.key).pressed {transform:translateY(var(--pressed)) scaleY(.95); filter:brightness(.93)}
+.kit :is(.btn,.key):disabled {filter:grayscale(.93) contrast(.77); opacity:.74}
+.kit .paper {--frame:url("assets/sheet/notebook.webp"); --slice:90 40 95 99; --edge:48px 22px 52px 53px; padding:32px 30px 36px 64px; filter:drop-shadow(2px 6px 0 #161b1a66)}
+.kit .paper::before {border-image:var(--frame) var(--slice) fill / var(--edge) stretch}
+.kit .paper.stack {--frame:url("assets/sheet/stack.webp"); --slice:187 75 81 151; --edge:78px 33px 34px 66px; padding:44px 39px 41px 46px}
+.kit .paper.memo {--frame:url("assets/sheet/memo.webp"); --slice:174 165 149 149; --edge:78px 74px 68px 68px; padding:56px 34px 49px}
+.kit .paper.dossier {--frame:url("assets/sheet/dossier.webp"); --slice:128 68 66 280; --edge:60px 32px 32px 134px; padding:62px 28px 35px}
+.kit .tag {display:inline-flex; align-items:center; justify-content:center; padding:10px 20px; font:700 .9rem/1.35 var(--body)}
+.kit .tag::before {border-image:url("assets/trim/label.webp") 78 82 80 82 fill / 12px 16px stretch}
+.kit .banner {color:#fff1cc; text-shadow:0 2px 0 #6e0e19; display:inline-flex; justify-content:center; align-items:center; text-align:center; padding:2% 20% 6%; min-width:160px; min-height:62px; font:400 1.05rem/1.12 var(--display)}
+.kit .banner::before {background:url("assets/trim/ribbon.webp") center/100% 100% no-repeat}
+.kit .meter {display:block; width:100%; height:var(--thick,12px); overflow:hidden; padding:1px; background:#473e31; border:2px solid var(--ink); border-radius:40px; box-shadow:0 1px #fffb}
+.kit .meter i {display:block; width:clamp(0%,var(--value),100%); height:100%; background:var(--bar,#19b485); border-radius:40px; box-shadow:inset 0 2px 0 #ffffff45; transition:width .26s ease}
+.kit .stars {display:inline-flex; justify-content:center; gap:3px; padding:15px 4px 2px; --size:43px}
+.kit .stars>:nth-child(2) {transform:translateY(-11px) scale(1.14)}
+.kit .sticker {font:400 1.72rem/1.4 var(--display); color:var(--gold); -webkit-text-stroke:.13em var(--ink); paint-order:stroke fill; text-shadow:0 .105em 0 var(--ink); transform:rotate(-3deg); display:inline-block; letter-spacing:.01em}
+.kit .sticker.positive {color:#4bdb9f}
+.kit .sticker.negative {color:#ff5445}
+.kit .track {display:flex; gap:5px; font:400 .95rem var(--display); align-items:center}
+.kit .track b {flex:1; border:2px solid var(--ink); border-radius:4px; height:13px; background:#715d4973}
+.kit .track b.on {background:var(--gold); box-shadow:inset 0 2px 0 #ffffff6b}
+.kit .switch {appearance:none; width:54px; height:30px; padding:2px; border:2px solid var(--ink); background:#bca984; border-radius:20px; cursor:pointer; flex:none}
+.kit .switch::before {content:""; display:block; width:22px; height:22px; background:#ffebc2; border:2px solid var(--ink); border-radius:50%; box-shadow:inset 0 -3px #ac9578; transition:transform var(--speed)}
+.kit .switch:checked {background:var(--jade)}
+.kit .switch:checked::before {transform:translateX(24px)}
+.kit .option {--height:82px; position:relative; display:flex; gap:15px; justify-content:flex-start; width:100%; padding:10px 16px 15px; font:700 1rem/1.45 var(--body); text-align:left}
+.kit .option .key {--height:44px; min-height:44px; min-width:44px; --type:1.28rem; padding:4px 0 8px; flex:none}
+.kit .option .portrait {--size:57px; margin-left:auto}
+.kit .option[aria-pressed=true] {--face:url("assets/control/button-jade.webp"); color:#fffcef; text-shadow:0 1px 1px #123329}
+.kit .option[aria-pressed=true] .key {--cap:url("assets/control/key-gold.webp"); color:var(--ink); text-shadow:none}
+.kit .stamp {border:3px double; padding:.35em .8em; display:inline-block; color:var(--red); transform:rotate(-5deg); font:400 .98rem/1.25 var(--display); letter-spacing:.02em; border-radius:5px}
+@media(prefers-reduced-motion:reduce){.kit *,.kit *::before,.kit *::after {transition:none!important; animation:none!important}}
+.kit.calm *, .kit.calm *::before {transition:none!important; animation:none!important}
+
+.kit .letter-grid {display:grid; grid-template-columns:repeat(4,1fr); gap:4px; padding:7px; border:3px solid var(--ink); border-radius:12px; background:#19342c; box-shadow:var(--lift); width:fit-content}
+.kit .letter-grid .key {--type:1.22rem; --height:50px; padding:4px 5px 10px}
+.kit .letter-grid .key[aria-pressed=true] {--cap:url("assets/control/key-jade.webp"); color:#fffceb; text-shadow:0 2px 0 #115243}

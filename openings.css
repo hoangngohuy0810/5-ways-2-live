@@ -1,0 +1,203 @@
+/* Front door, route board and beginning of turn. */
+.stage.view-home {padding:0; display:block; background:#073633}
+.landing {isolation:isolate; display:flex; align-items:center; position:relative; min-height:calc(100svh - var(--toolbar)); overflow:hidden; padding:50px 0}
+.city {z-index:-2; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:67% center}
+.landing::after {content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,#072c2d61,transparent 60%)}
+.landing .welcome {width:clamp(390px,35cqw,535px); margin-left:max(7cqw,(100cqw - 1470px)/2); display:grid; gap:13px; text-align:center; padding:clamp(42px,4.5cqw,66px) clamp(43px,3.5cqw,60px) clamp(45px,3.7cqw,59px); transform:rotate(-2deg)}
+.welcome h1 {width:87%; margin:auto; transform:rotate(-5deg)}
+.welcome p {font-size:clamp(1em,1.35cqw,1.25em); font-weight:900; line-height:1.44; margin:4px 0 11px; text-wrap:balance}
+.welcome>div {display:flex; gap:10px}
+.welcome .btn {--type:1.18em; --height:62px; flex:1}
+.welcome>button.btn {--type:1.43em; --height:72px}
+.welcome .key {--height:62px}
+.start-view {width:min(93%,1380px); margin:auto}
+.start-view.briefing {width:min(92%,1240px)}
+.mini-nav {display:flex; gap:24px; align-items:center; justify-content:space-between; margin:0 0 clamp(19px,2.1cqw,35px)}
+.mini-nav .caption {margin-right:auto; font-size:.95em}
+.mini-nav .brand {width:clamp(90px,8.5cqw,132px)}
+.mini-nav .overhead {align-items:center}
+.mini-nav .btn {--height:50px; --type:.88em}
+.mini-nav .key {--height:52px}
+.lead,.start-note {text-align:center; text-wrap:balance}
+.lead h1 {font-size:clamp(1.66em,3.4cqw,3.2em); color:var(--gold); text-shadow:0 4px #231813}
+.lead p {margin:6px 0 0; font-weight:700; font-size:1.07em}
+.start-note {margin:32px 0 0; font-size:.89em; color:#ebdfc7}
+.route-list {display:grid; padding-inline:5px; grid-template-columns:repeat(5,minmax(0,1fr)); gap:clamp(10px,1.3cqw,22px); margin-top:clamp(25px,3.5cqw,60px)}
+.kit .route {position:relative; isolation:isolate; display:flex; flex-direction:column; padding:10px 10px 15px; gap:14px; border:3px solid #221f1b; border-radius:9px; background:var(--paper); color:var(--ink); box-shadow:0 5px 0 #765334,0 9px 0 #111d1a; text-align:left; transition:transform var(--speed)}
+.route::before {position:absolute; z-index:-1; content:''; inset:0; border-radius:6px; background:url("assets/sheet/memo.webp") center/180% 140%; opacity:.52}
+.route:nth-child(odd){transform:rotate(-1deg)}
+.route:nth-child(even){transform:rotate(1deg)}
+@media (hover:hover){.route:hover {transform:translateY(-9px) rotate(0deg)}}
+.route:active {transform:translateY(3px)}
+.route-img {position:relative}
+.route-img img {width:100%; aspect-ratio:1.24; object-fit:cover; border-radius:3px; border:2px solid}
+.route-img b,.scene-date {position:absolute; top:6px; left:-5px; padding:4px 9px; border:2px solid var(--ink); transform:rotate(-4deg); background:#bd2927; color:#fff4dd; font:400 .92em/1.28 var(--display); border-radius:4px}
+.route-info {flex:1; display:flex; flex-direction:column; padding:0 5px; gap:8px; font-size:.86em}
+.route-info strong {font:400 clamp(1.12em,1.55cqw,1.63em)/1.3 var(--display); color:#075743}
+.route-role {display:block; font-size:1.07em; font-weight:700; min-height:3.6em; line-height:1.42; border-bottom:2px dashed #75573a6b; padding-bottom:6px}
+.point {display:flex; align-items:center; gap:8px; line-height:1.38}
+.point .icon {--size:23px}
+.route .btn {align-self:stretch; --type:.93em; --height:49px; padding:9px 13px 15px}
+.route .btn .icon {--size:23px}
+.brief-left {min-width:0}
+.briefing .board {align-items:center; grid-template-columns:1fr 1.05fr}
+.briefing .scene {margin:13px 2% 27px}
+.briefing .photo {aspect-ratio:1.92; object-position:center 25%}
+.briefing .story.paper {padding-block:clamp(31px,2.7cqw,48px)}
+.briefing .story h1 {font-size:clamp(1.55em,2.25cqw,2.12em)}
+.contact-caption {display:flex; justify-content:space-between; align-items:center; font-size:.98em}
+.contact-caption button,.text-nav button {text-decoration:underline; text-underline-offset:3px; min-height:44px; font-weight:700; font-size:.9em}
+.text-nav {margin:12px 0 -8px; display:flex; justify-content:space-around; gap:8px; color:#06513d; flex-wrap:wrap}
+.contacts {display:grid; grid-template-columns:1fr 1fr; gap:9px}
+.contacts .contact {display:flex; gap:9px; align-items:center; text-align:left; background:#0f2a25eb; padding:8px 9px; border:1px solid #c0cba680; border-radius:10px}
+.contact .portrait {--size:clamp(44px,4.3cqw,65px)}
+.contact:hover {background:#154d41}
+.contact strong {font-size:.9em; color:#ffdb81; display:block}
+.contact small,.job-title small {display:block; font-size:.8em; line-height:1.4; margin:3px 0}
+.job-title,.balance-head,.kit .balance {display:flex; align-items:center; gap:12px}
+.job-title {color:#074f40; margin:13px 0; line-height:1.35}
+.job-title .icon {--size:40px}
+.task {border-block:2px dashed #70411773; padding:12px 0}
+.task b {color:#066245; display:block; margin-bottom:5px}
+.dispatch {margin-top:10px; color:#7e291d; font-size:.92em}
+.kit .balance {color:#1e3823; padding:8px 10px; background:#51713b1a; font-size:.92em; margin:16px auto; width:100%; border-radius:7px; text-align:left; min-height:46px}
+.balance .icon:last-child {--size:20px; margin-left:auto}
+.kit .balance:hover {background:#51713b33}
+.setting select {padding:7px; border:2px solid var(--ink); border-radius:6px; background:var(--paper)}
+.earnings {display:grid; grid-template-columns:1.5fr repeat(4,1fr); font-size:.89em; text-align:center; align-items:stretch}
+.earnings>* {padding:8px 3px; border-bottom:1px solid #6c4f3670; display:grid; place-content:center}
+.earnings>:nth-child(5n+1){text-align:left; justify-content:start; font-weight:700}
+.earnings>b {background:#075842; color:#fffdf5}
+.post .meter {margin-top:5px}
+.chain {padding-left:20px; margin:6px 0 0}
+.chain li {padding:3px}
+.scene-date {top:30px; left:1%; font-size:.85rem}
+.kit .option .key {height:var(--height)}
+.kit .slot[aria-pressed=true]{padding-right:26px}
+@container modal (width < 475px) {
+  .earnings {font-size:clamp(10px,3.07cqw,13px); grid-template-columns:1.3fr repeat(4,1fr)}
+  .earnings>* {padding-inline:1px; overflow-wrap:anywhere}
+  .setting {font-size:.86em}
+}
+@container surface (width < 1100px) {
+  .route-list {grid-template-columns:repeat(6,minmax(0,1fr)); gap:20px}
+  .route {grid-column:span 2}
+  .route:nth-child(4) {grid-column:2/span 2}
+  .route-img img {aspect-ratio:1.78}
+  .briefing .board {gap:2.8%}
+  .contacts .contact {padding:7px; font-size:.92em}
+  .contact .portrait {--size:40px}
+  .kit .briefing .story {padding-inline:52px 24px; --edge:38px 18px 42px 42px}
+}
+@container surface (width < 940px) {
+  .briefing .board {grid-template-columns:1fr; gap:20px}
+  .start-view.briefing {width:min(94%,730px)}
+  .brief-left {padding-inline:2%}
+  .briefing .scene .clip {right:-1.5%}
+  .briefing .scene {width:95%; margin:4px auto 8px}
+  .briefing .mini-nav {margin-bottom:14px}
+  .briefing .story.paper {padding-block:24px}
+  .briefing .photo {aspect-ratio:2.59; object-position:center 18%}
+  .contacts .contact {font-size:1em}
+  .contact .portrait {--size:56px}
+  .mini-nav .caption {font-size:.82rem}
+  .kit .route {padding:8px; gap:9px}
+  .route-info {font-size:.82em}
+  .route-info strong {font-size:1.28em}
+}
+@container surface (width < 760px){
+  .route-list {grid-template-columns:1fr; gap:16px; max-width:540px; margin:22px auto 0}
+  .route:nth-child(n){transform:none; grid-column:1; display:grid; grid-template-columns:35% 1fr; align-items:center}
+  .route .btn {display:none}
+  .route-img {align-self:stretch}
+  .route-img img {height:100%; position:absolute; inset:0; object-position:43% center}
+  .route-img b {font-size:.73rem; padding:2px 6px; top:1px}
+  .route-role {min-height:0; font-size:1em; border-bottom-width:1px}
+  .route-info {gap:4px}
+  .point .icon {--size:17px}
+  .lead p {font-size:.95em}
+  .mini-nav {gap:10px}
+  .mini-nav .caption {display:none}
+  .landing {display:grid; align-content:end; padding:0 0 6svh; justify-items:center; grid-template-columns:1fr}
+  .landing .city {object-position:76% center; height:70%; mask-image:linear-gradient(black 80%,transparent)}
+  .landing::after {background:linear-gradient(0deg,#0d342c,transparent 65%)}
+  .landing .welcome {width:min(88%,395px); margin:max(32svh,200px) auto 0; padding:29px 34px 36px; gap:9px; --edge:58px 24px 26px 48px}
+  .welcome h1 {width:67%}
+  .welcome p {margin-block:4px 6px}
+  .welcome>button.btn {--height:60px; --type:1.2em}
+  .welcome .btn,.welcome .key {--height:54px; --type:1em; padding-block:9px 14px}
+}
+@container surface (width < 620px){
+ .mini-nav .brand {width:82px}
+ .mini-nav .btn {--type:.79em; padding-inline:16px}
+ .contacts {gap:6px}
+ .contacts .contact {gap:5px; font-size:.93em; flex-direction:column; text-align:center}
+ .contact .portrait {--size:42px}
+ .contact small {font-size:.85em}
+ .briefing .board {gap:14px}
+ .briefing .scene {margin:0 auto 12px}
+ .kit .briefing .story {padding:23px 16px 24px 34px; --edge:30px 14px 33px 31px}
+ .briefing .story h1 {font-size:1.38em}
+ .job-title {font-size:.93em}
+ .task,.text-nav {font-size:.92em}
+ .start-view {width:94%}
+ .kit .balance {font-size:.81em; padding:8px 5px; gap:7px}
+ .mini-nav {margin-bottom:16px}
+ .scene-date {top:17px; font-size:.72em}
+}
+@container surface (width < 366px) {
+  .route:nth-child(n){grid-template-columns:30% 1fr}
+  .point {font-size:.91em; gap:4px}
+  .contact-caption {font-size:.9em}
+  .mini-nav .brand {width:68px}
+  .mini-nav .btn {--type:.75em}
+  .welcome .btn {padding-inline:12px}
+}
+/* Decorative edges stay inside the test viewport, including portrait tablets. */
+@container surface (760px <= width < 1050px){
+ .landing .city {object-position:82% center}
+ .landing .welcome {width:42%; margin-left:4.5cqw; padding-inline:32px}
+ .welcome .btn {padding-inline:13px}
+}
+@container surface (width < 620px){
+ .contacts .contact {display:grid; grid-template-columns:auto 1fr; text-align:left; gap:6px; padding:6px 5px}
+ .contact .portrait {--size:36px}
+ .contact strong {line-height:1.28}
+ .contacts .contact small {font-size:.8em}
+ .brief-left {padding-inline:1%}
+ .briefing .scene {width:96%}
+ .briefing .scene .clip {right:-1%}
+ .kit .briefing .story {padding-block:21px}
+}
+@container surface (width < 368px){
+ .contacts .contact {display:flex; text-align:center}
+ .kit .option .key {--height:32px; min-height:32px; min-width:32px}
+}
+.kit h1[tabindex="-1"]:focus {outline:none; box-shadow:none}
+@media (max-height:600px) {
+ @container surface (width >= 620px) {
+  .landing {display:flex; padding:15px 0; align-items:center}
+  .landing .city {height:100%; mask-image:none; object-position:68% center}
+  .landing .welcome {width:303px; margin:0 0 0 6%; padding:24px 26px 31px; gap:6px}
+  .welcome h1 {width:57%}
+  .welcome p {font-size:.88em; margin-block:4px}
+  .welcome .btn,.welcome>button.btn,.welcome .key {--type:.87rem; --height:49px; padding:7px 14px 12px}
+ }
+}
+.forecast {display:grid; grid-template-columns:repeat(4,1fr); background:#123a31; color:var(--paper); border:2px solid var(--ink); padding:6px 2px; border-radius:8px; margin-bottom:12px; font:400 1em var(--display)}
+.forecast span {display:flex; align-items:center; justify-content:center; gap:7px}
+.forecast .icon {--size:29px}
+@container modal (width < 520px) {
+ .forecast {font-size:.79rem; margin-bottom:9px}
+ .forecast .icon {--size:24px}
+ .forecast span {gap:4px}
+ .slot-grid .slot {font-size:.87rem}
+}
+@container modal (width < 350px) {
+ .forecast .icon {--size:18px}
+ .forecast {font-size:.73rem}
+}
+@media(max-height:840px){
+ dialog.wide .report {gap:9px}
+ dialog.wide .popup-heading {margin-bottom:11px}
+}
