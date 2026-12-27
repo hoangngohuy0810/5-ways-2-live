@@ -1,6 +1,6 @@
 # 5 Ways 2 Live
 
-**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.3 · Tiếng Việt**
+**Game giả lập cuộc sống và hướng nghiệp · Hồ sơ thiết kế 0.4 · Tiếng Việt**
 
 > “Anh kê thêm cái bàn nhé. Cháu anh Thạch về phòng mình từ hôm nay.”
 >
@@ -14,11 +14,12 @@
 
 ## Chơi trên trình duyệt
 
-Tải repo về và mở `ui-kit/index.html`. [Hướng dẫn UI kit](ui-kit/README.md) trình bày cách dùng 77 hình, đổi kích thước và mở từng màn. Vào **Bắt đầu → Làm nhà nước** để chơi tám lượt. Mỗi nghề khác có một tình huống riêng.
+Tải repo và mở `ui-kit/index.html`. Chọn **Bắt đầu → Làm nhà nước** để đi từ chuyên viên 24 tuổi đến ngày nghỉ hưu 60 tuổi. Có thể chọn hai ưu tiên trước lượt đầu. Tại tổng kết lượt 8, chọn **Chơi tiếp · Lượt 9**. Đến lượt 13, bạn phải chọn công việc sẽ gắn với tên mình.
 
-**[Sau cánh cửa](docs/government/cong-danh.md#sau-canh-cua)** mở từ **Tổng kết → Chơi tiếp**. Nếu bạn từng chi 36 triệu để tranh suất tổ trưởng, Nam có thể đặt đúng số tiền đó lên bàn bạn. Còn chị Phương, người đi từng hộ, đang đứng ngoài cửa chờ kết quả. Quyết định của bạn ảnh hưởng đến tiền, nhân chứng và cơ hội ở đợt xét sau.
-
-Muốn thử ngay, chọn **Thử chức vụ** tại màn mở đầu của nghề nhà nước. Năm bậc có các lời đề nghị riêng. Mở sổ tiền để đối chiếu lương, khoản nhận, khoản chi và tiền bị thu hồi.
+- [Đường rẽ và cái giá để đổi hướng](docs/government/su-nghiep.md#nga-re) giải thích bốn hướng chuyên môn, điều hành, bảo trợ và địa bàn. Đổi muộn hơn tốn thêm tiền, sức, thành tích và một kỳ xét. Sau lượt 36 không thể đổi. Có thể khóa sớm bằng chữ ký ở lượt 21 hay 30.
+- [Đọc kịch bản lượt 9–58](docs/government/kich-ban.md) gồm lời thoại, lựa chọn, hậu quả và 12 kết chính. Quyết định hôm nay có thể thay đổi quyền lên tiếng trong cuộc họp nhiều năm sau.
+- [Sau cánh cửa](docs/government/cong-danh.md#sau-canh-cua) là chế độ thử nhanh từng chức vụ, mở bằng **Thử chức vụ** hoặc **Thử bản rút gọn**. Bốn nghề ngoài nhà nước vẫn có cảnh mở đầu riêng.
+- [Hướng dẫn UI kit](ui-kit/README.md) có cách mở và xuất bản ngoại tuyến cùng 89 hình.
 
 ## Thử một ván trên giấy
 
@@ -37,11 +38,12 @@ Muốn thử ngay, chọn **Thử chức vụ** tại màn mở đầu của ngh
 | [Chỉ số và lịch làm việc](docs/government/chi-so.md) | Tra công thức, giá trị đầu, chi phí, giới hạn và nhịp một lượt |
 | [Con người và hai phe](docs/government/nhan-vat.md) | Tra tuổi, chức vụ, thâm niên, quan hệ và động cơ của từng nhân vật |
 | [Chiếc ghế và kỳ luân chuyển](docs/government/cong-danh.md) | Xem quyền quyết định, lịch đổi người, điều kiện dự xét và cách phân thắng bại |
+| [Kịch bản đường dài](docs/government/kich-ban.md) | Đọc cảnh, điều kiện, giá phải trả và kết nghỉ hưu |
 | [Khung 58 lượt](docs/government/su-nghiep.md) | Đọc bảy chương và đoạn kết, các cơ hội và nhánh dành cho người chưa lên chức |
 | [Chiếc bàn kê thêm](docs/government/chuong-1.md) | Duyệt từng cảnh, lời thoại, lựa chọn, hệ quả ngay và hệ quả đến muộn |
 | [Phiếu thử chương 1](docs/government/phieu.md) | Ghi một ván trên giấy, tra nhanh thứ tự tính và chép hồ sơ tạm dừng |
 | [Kiểm thử và cân bằng](docs/government/kiem-thu.md) | Kiểm tra năm lối chơi, các cặp đối chứng, trường hợp biên và câu hỏi sau ván |
 
-Bản thử lưu ván trong bộ nhớ của trang. Chương 1 diễn ra trong 5 năm. Lượt 9–58 là đề cương. Các mục ưu tiên cá nhân và lưu hồ sơ dài hạn hiện dùng phiếu giấy.
+Trình duyệt giữ một ván nhà nước trên thiết bị. Chọn **Tiếp tục** ở trang chủ để chơi tiếp. Khi chốt lượt 1 của ván mới, bản lưu cũ được thay. Nếu thiết bị chặn lưu cục bộ, ván chỉ tồn tại trong trang đang mở.
 
 Cơ quan, địa danh, nhân vật, mức lương, thời hạn, sai phạm và luật bổ nhiệm trong truyện đều do tác giả đặt ra. Đây là một lát cắt châm biếm về một nơi làm việc có thiên vị.

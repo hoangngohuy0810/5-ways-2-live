@@ -49,7 +49,7 @@ Có mục **Nghỉ việc** giữa hai lượt, kể cả trước lượt 1 và
 3. Khóa thời gian ở mốc đó. Giữ các khoản đã chi, trách nhiệm và hậu quả đang chờ. Không tự xử lý một kỳ xét chức sau khi người chơi đã rời cơ quan.
 4. Trả tổng kết tạm. Mở một hướng khác trong UI kit sẽ tạo tình huống thử độc lập. Việc mang vốn, kinh nghiệm và nghĩa vụ giữa các hướng sẽ dùng phiếu này khi phát triển ván dài.
 
-Ví dụ, rời đi sau lượt 4 sẽ giữ 24 tháng kinh nghiệm. Không nhận lương lượt 5, không mặc định có lời mời kinh doanh, không xóa dấu vết của một hồ sơ đã ký. Dừng sau lượt 8 để chờ phần tiếp cũng có thể giữ trạng thái **Đang công tác**. Hai trạng thái dùng cùng một mẫu lưu nhưng khác quyền hưởng lương.
+Ví dụ, rời đi sau lượt 4 sẽ giữ 24 tháng kinh nghiệm. Không nhận lương lượt 5, không mặc định có lời mời kinh doanh, không xóa dấu vết của một hồ sơ đã ký. Kết thúc lượt 8, chọn **Chơi tiếp** để giữ trạng thái **Đang công tác** và mở lượt 9. Hai trạng thái dùng cùng một mẫu lưu nhưng khác quyền hưởng lương.
 
 ## Tự nhìn lại
 

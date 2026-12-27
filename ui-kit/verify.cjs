@@ -186,3 +186,9 @@ assert.equal(fairCareer.rank,4);
 assert.equal(fairCareer.years,25);
 assert.equal(fairCareer.spent+fairCareer.received,0);
 console.log('OK · '+ids.size+' assets · 5 careers · 40 checkpoints · 31,104 chapter sequences · '+endings+' term paths · full clean career');
+
+require('./verify-saga.cjs');
+const script='../docs/government/kich-ban.md';
+if(fs.existsSync(path.join(__dirname,script))){
+  assert.equal(read(script),require('./script.cjs')(),'Chạy node ui-kit/script.cjs để đồng bộ bản đọc');
+}

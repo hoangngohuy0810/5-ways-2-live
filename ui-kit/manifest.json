@@ -691,6 +691,102 @@
       "file": "assets/portrait/tam.webp",
       "width": 362,
       "height": 365
+    },
+    {
+      "id": "duy",
+      "label": "Anh Duy",
+      "group": "portrait",
+      "file": "assets/portrait/duy.webp",
+      "width": 444,
+      "height": 444
+    },
+    {
+      "id": "an",
+      "label": "Chị An",
+      "group": "portrait",
+      "file": "assets/portrait/an.webp",
+      "width": 443,
+      "height": 444
+    },
+    {
+      "id": "ha",
+      "label": "Chị Hà",
+      "group": "portrait",
+      "file": "assets/portrait/ha.webp",
+      "width": 444,
+      "height": 444
+    },
+    {
+      "id": "lam",
+      "label": "Anh Lâm",
+      "group": "portrait",
+      "file": "assets/portrait/lam.webp",
+      "width": 443,
+      "height": 444
+    },
+    {
+      "id": "quynh",
+      "label": "Chị Quỳnh",
+      "group": "portrait",
+      "file": "assets/portrait/quynh.webp",
+      "width": 444,
+      "height": 443
+    },
+    {
+      "id": "phuc",
+      "label": "Anh Phúc",
+      "group": "portrait",
+      "file": "assets/portrait/phuc.webp",
+      "width": 443,
+      "height": 443
+    },
+    {
+      "id": "yen",
+      "label": "Yến",
+      "group": "portrait",
+      "file": "assets/portrait/yen.webp",
+      "width": 444,
+      "height": 443
+    },
+    {
+      "id": "sister",
+      "label": "Chị gái",
+      "group": "portrait",
+      "file": "assets/portrait/sister.webp",
+      "width": 443,
+      "height": 443
+    },
+    {
+      "id": "market",
+      "label": "Chợ Bến Sậy ngày mưa",
+      "group": "scene",
+      "file": "assets/scene/market.webp",
+      "width": 760,
+      "height": 504
+    },
+    {
+      "id": "hospital",
+      "label": "Đêm trong viện",
+      "group": "scene",
+      "file": "assets/scene/hospital.webp",
+      "width": 760,
+      "height": 504
+    },
+    {
+      "id": "archive",
+      "label": "Kho hồ sơ ngập nước",
+      "group": "scene",
+      "file": "assets/scene/archive.webp",
+      "width": 760,
+      "height": 504
+    },
+    {
+      "id": "sunset",
+      "label": "Ngày trả chìa khóa",
+      "group": "scene",
+      "file": "assets/scene/sunset.webp",
+      "width": 760,
+      "height": 504
     }
   ]
 }

@@ -234,9 +234,9 @@ Sau cảnh kết, đọc một chi tiết khớp với ván. Xét từ trên xu�
 
 **Đoạn bổ sung.** Nếu 3D, ghi vào sổ 3 triệu đã nhận, còn chờ đối chiếu. Nếu 7C, đọc số dư sau khi quyết toán và câu “Có người nhắn rằng khoản chi ấy rồi sẽ có lúc phải giải thích”. Nếu 8B có đủ hai giấy tờ, tên cả nhóm được bổ sung vào biên bản dù ai thắng. Nếu không có kỳ D nào, chị gái nhắn “Tám lần vừa rồi chị đưa mẹ đi được, lần tới em thu xếp nhé”. Nếu có D, ghi số lần chị bạn giữ được ngày bán hàng.
 
-Chốt tiền bằng lương cũ, tuổi 29, tổng công tác 60 tháng. Đọc lại hai ưu tiên theo [hướng dẫn tự nhìn lại](../core/cuoc-doi.md). Kết thúc bản thử tại đây. Có thể giữ trạng thái đang làm việc, ghi nghỉ việc hoặc làm lại ván trên phiếu mới.
+Chốt tiền bằng lương cũ, tuổi 29, tổng công tác 60 tháng. Đọc lại hai ưu tiên theo [hướng dẫn tự nhìn lại](../core/cuoc-doi.md). Mở [lượt 9](kich-ban.md#canh-9) để tiếp tục. Bản trình duyệt dùng nút **Chơi tiếp · Lượt 9** ở tổng kết.
 
-## Những khoản không được quên khi viết tiếp
+## Những việc trở lại sau chương đầu
 
 | Dấu vết | Khi nào trở lại | Điều đã cam kết trong khung truyện |
 |---|---|---|

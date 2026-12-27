@@ -14,7 +14,7 @@ Ví dụ, giúp Khang hoàn tất danh sách tối nay có thể giúp chị Sá
 
 | Con đường | Tình trạng thiết kế |
 |---|---|
-| Làm nhà nước | Công chức hành chính. Hồ sơ đầy đủ cho việc thử chương 1, khung bảy chương và đoạn kết |
+| Làm nhà nước | Công chức hành chính. 58 lượt có thể chơi, bảy chương, một năm cuối và 12 kết nghỉ hưu |
 | Làm công ty | Thử việc ở đội kinh doanh. Chọn giữa gọi khách ngay và học cách lọc dữ liệu |
 | Làm chủ | Mở quầy ăn sáng. Đã phụ bếp, có 30 triệu, phải tính tiền cọc, giá nhập và hàng tồn |
 | Học nghề rồi làm nghề | Tiệm sửa xe. Chọn học tìm lỗi hay phụ ca có thêm tiền công |

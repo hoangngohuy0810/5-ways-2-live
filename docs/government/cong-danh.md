@@ -47,7 +47,7 @@ Lương được trả theo chức vụ có hiệu lực. Mọi khoản khác đ
 <a id="sau-canh-cua"></a>
 ## Sau cánh cửa · Phần chơi rút gọn
 
-Ở **Tổng kết** lượt 8, chọn **Chơi tiếp**. Người thắng nhận tổ, các kết quả còn lại giữ bậc chuyên viên. Mang theo số dư, dự phòng, sức, năng lực, thành tích, quan hệ và hồ sơ cũ. Chọn **Thử chức vụ** ngay từ màn giới thiệu để chơi độc lập một bậc với 90 triệu. Đóng rồi mở lại để tiếp tục. Chọn bậc khác sẽ thay ván thử. Mỗi chặng rút gọn kéo dài 5 năm, giả định có một đợt bổ nhiệm nội bộ vào cuối chặng. Bản này dùng để thử hệ quả của quyền quyết định trong lúc các lượt 9–58 còn ở dạng đề cương.
+Ở **Tổng kết** lượt 8, chọn **Thử bản rút gọn**. Người thắng nhận tổ, các kết quả còn lại giữ bậc chuyên viên. Mang theo số dư, dự phòng, sức, năng lực, thành tích, quan hệ và hồ sơ cũ. Chọn **Thử chức vụ** ngay từ màn giới thiệu để chơi độc lập một bậc với 90 triệu. Đóng rồi mở lại để tiếp tục. Chọn bậc khác sẽ thay ván thử. Mỗi chặng rút gọn kéo dài 5 năm, giả định có một đợt bổ nhiệm nội bộ vào cuối chặng. Để chơi trọn sự nghiệp, chọn **Chơi tiếp · Lượt 9**. [Luật ván dài](su-nghiep.md#nga-re) và bản rút gọn dùng cách xét khác nhau.
 
 ### Năm đầu · Ai cần chữ ký của bạn?
 
@@ -139,8 +139,6 @@ Chỉ khi điểm của bạn **lớn hơn** điểm Khang, bạn mới được
 
 Đọc lời kết trong kịch bản, công khai điều kiện nào thiếu nếu có và người thực sự nhận ghế. Trong sổ duyệt, ghi đủ từng hạng điểm, lý do hành chính và chi phí đã phát sinh. Khi chơi, dùng hành động của người dự họp để cho thấy sức nặng của quan hệ.
 
-## Khi viết các cuộc xét sau
+## Các cuộc xét sau
 
-Dùng lại thứ tự ghế trống → tư cách → so hồ sơ → quyết định → hậu quả. Quá trình học nghề vẫn có giá trị nhờ ngưỡng đầu vào tăng dần. Phần so điểm dùng hai vai đương nhiệm và tiền nhiệm theo đúng trọng số trên. Nhân chứng và đối thủ phải là người có liên quan trực tiếp tới việc kỳ đó. Mỗi khoản tác động bằng tiền và mỗi bộ chứng cứ chỉ dùng cho kỳ đã nêu. Không tự sao chép điểm 10 của Khang, ngoại lệ dự xét hoặc ưu thế 7C sang cuộc thi khác.
-
-Các ngưỡng trên là mốc thiết kế cho toàn tuyến. Kịch bản cụ thể của từng đối thủ và từng cuộc xét sau chương 1 sẽ được viết ở giai đoạn sau.
+Trong [ván dài](su-nghiep.md#nga-re), luôn xét ghế trống, tư cách, hồ sơ và hậu quả theo thứ tự. Các cuộc xét sau chương đầu có ngưỡng tăng dần. Điểm 10 của Khang, ngoại lệ và ưu thế 7C chỉ áp dụng ở lượt 8. Danh sách chứng cứ và những khoản đã chi vẫn đi theo người chơi.

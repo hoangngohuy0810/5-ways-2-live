@@ -1,0 +1,58 @@
+/* The decision sheet stays alongside the chapter illustration at desk widths. */
+.kit .life-priorities {display:block;color:#075642;text-decoration:underline;text-underline-offset:4px;font-size:.91em;font-weight:800;text-align:left;padding:10px 0;min-height:44px}
+.kit .welcome [data-act="life-resume"] {--type:1.07em;--height:55px}
+.view-life .stage-inner {min-width:0}
+.view-life .board>*,.view-life .hud>* {min-width:0}
+.view-life .stat b {font-size:clamp(.82em,1.5cqw,1.22em)}
+.view-life .stat:first-child b {white-space:nowrap}
+.view-life .life-title {font-size:clamp(1.38em,2.22cqw,2em);outline:none;box-shadow:none;margin:14px 0 9px}
+.view-life .blurb {margin-bottom:9px}
+.view-life .voice small {font-size:.84em;color:#725137}
+.view-life .story .balance {font-size:.86em;--size:26px;background:#97652114;color:#075642;border:1px dashed #805f3f;border-radius:7px;line-height:1.4;margin:10px 0 13px;padding:6px 10px}
+.view-life .balance :last-child {margin-left:auto}
+.life-strip {display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;align-items:center;margin:30px 1% 0;padding:13px 18px;background:#0d2926e6;border:1px solid #e9dbad78;border-radius:10px;font-size:.92em;line-height:1.42}
+.life-strip strong {color:#ffce61;font:400 1.1em var(--display)}
+.life-strip small {width:100%;font-size:.94em}
+.life-options {display:grid;gap:8px}
+.kit .life-options button {display:flex;align-items:center;text-align:left;gap:10px;border:2px solid #705a41;border-radius:9px;box-shadow:0 2px #493320;background:#fff8e1b5;font-size:.96em;padding:7px 11px 8px 6px;line-height:1.33}
+.kit .life-options .key {--height:43px;--touch:43px;padding:7px 9px 12px;font:400 1.02em var(--display);flex:none}
+.life-options small {font-size:.84em;display:block;margin-top:3px;color:#5a4937}
+.kit .life-options button:disabled {opacity:.69;background:#ddceba}
+.life-options .danger,.report .danger {font-weight:800;color:#972b1c}
+.kit .life-options button:not(:disabled):hover {background:#ffe5a4}
+.kit .life-options button[aria-pressed=true]:not(:disabled) {border-color:#123628;background:#096448;box-shadow:0 2px #142e21,inset 0 0 0 2px #68bb96;color:#fff6db}
+.life-options [aria-pressed=true] small {color:#fff4d1}
+.kit .life-options button[aria-pressed=true] .key {--cap:url("assets/control/key-gold.webp");color:#24170a;text-shadow:none}
+.life-save {text-align:center;margin:18px auto 0;max-width:90%;font-size:.84em;color:#fff1cf}
+.view-life .card-actions .btn {--height:52px;--type:1em}
+.view-life .card-actions .btn:disabled {filter:grayscale(.75);opacity:.7}
+.life-ticket,.life-goal {padding:11px 12px;margin-top:12px;border:1px dashed #79522e;border-radius:6px;font-size:.92em;background:#fff9e395}
+.life-ticket p,.life-goal p {margin-top:7px}
+.life-goal summary {cursor:pointer;color:#095642;font-weight:800}
+.life-finish .dispatch {margin:10px 0 16px;font-weight:700}
+@container (width < 940px){
+  .view-life .stat b {font-size:1.03em}
+  .life-strip {margin:17px 2% 0;font-size:.87em;padding:9px 13px}
+  .view-life .board .scene .photo {aspect-ratio:2.8;object-position:50% 45%}
+  .view-life .board .scene .photo[alt="Ngày trả chìa khóa"] {object-position:50% 73%}
+  .view-life .life-finish .scene .photo {aspect-ratio:2.15}
+  .view-life .life-title {font-size:1.65em}
+}
+@container (width < 620px){
+  .view-life .hud .stat:first-child {display:flex;justify-content:center}
+  .view-life .hud .stat:first-child .icon {display:none}
+  .view-life .stat b {font-size:.94em}
+  .view-life .board {gap:14px}
+  .view-life .life-title {font-size:1.39em}
+  .view-life .voice small {font-size:.78em}
+  .kit .life-options button {font-size:.93em;padding:8px 8px 9px 4px;gap:5px}
+  .kit .life-options .key {--touch:34px;--height:34px;padding:4px 6px 8px}
+  .view-life .shortcuts {gap:5px}
+  .view-life .shortcuts .btn {padding-inline:11px;--type:.78em}
+  .view-life .shortcuts .icon {display:none}
+  .view-life .flag {font-size:.76em;padding:5px 7px}
+  .view-life .turn {font-size:.84em}
+  .view-life .folio {flex-wrap:wrap}
+  .view-life .card-actions .btn {padding-inline:14px}
+  .view-life .balance {width:100%}
+}

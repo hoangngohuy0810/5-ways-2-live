@@ -70,7 +70,7 @@ const displayed=()=>state.page==='story'&&isGov()?planned():current();
 const indicators=()=>Service.publicStats(displayed());
 const fmt=n=>n.toLocaleString('vi-VN',{maximumFractionDigits:2});
 const years=m=>fmt(m/12)+' năm';
-const stepCode=i=>'ABCD'[i];
+const stepCode=i=>'ABCDE'[i];
 const pad=n=>String(n).padStart(2,'0');
 const line=(id,text)=>`<div class="byline">${art(id)}<strong>${text}</strong></div>`;
 function person(id){
@@ -103,7 +103,7 @@ function home(){
     <section class="welcome paper stack">
       <h1>${art('logo','hero-logo','5 Ways 2 Live')}</h1>
       <p>24 tuổi, bạn sẽ chọn con đường nào?</p>
-      ${btn('Bắt đầu','paths','jade','next')}
+      ${longGame.resumeBtn()}${btn('Bắt đầu','paths','jade','next')}
       <div>${btn('Cách chơi','help','gold')+key('gear','settings','Cài đặt','purple')}</div>
     </section></div>`
 }
@@ -116,7 +116,7 @@ function paths(){
       <span class="route-info"><strong>${c.name}</strong><span class="route-role">${c.role}</span>
        <span class="point">${art('check')}${c.plus}</span><span class="point">${art('clock')}${c.minus}</span></span>
       <span class="btn ${c.color}">Khám phá ${art('next')}</span></button>`).join('')}</div>
-    <p class="start-note">Làm nhà nước có 8 lượt mở đầu và phần chơi tiếp theo chức vụ. Mỗi nghề còn lại có một tình huống mở đầu để thử.</p>
+    <p class="start-note">Làm nhà nước có 58 lượt từ 24 đến 60 tuổi. Mỗi nghề còn lại có một tình huống mở đầu để thử.</p>
   </div>`;
 }
 function scenePhoto(speech=true){
@@ -149,6 +149,7 @@ function intro(){
         <p class="blurb">${e.intro}</p>
         <div class="task"><b>Việc của bạn</b><p>${e.job}</p></div>
         ${news.map(s=>`<p class="dispatch">${s}</p>`).join('')}
+        ${isGov()&&n===1?`<button class="life-priorities" data-act="life-goals">Ưu tiên · ${longGame.goalLabel()} ✎</button>`:''}
         ${isGov()?`<button class="balance" data-act="finance">${art('money')}<span><b>${current().t} triệu</b> · gồm ${current().reserve} triệu dự phòng</span>${art('next')}</button>`:''}
         <div class="card-actions">${isGov()?btn('Xếp lịch','schedule','jade','calendar'):btn('Nhận việc','story','jade','next')}</div>
         ${isGov()?'<div class="text-nav"><button data-act="rotation">Lịch nhân sự</button><button data-act="notes">Sổ tay</button><button data-act="power">Thử chức vụ</button><button data-act="resign">Nghỉ việc</button></div>':''}
@@ -193,6 +194,12 @@ function outcome(){
 }
 function draw(){
   picker.value=state.page;
+  picker.disabled=state.page==='life';
+  if(state.page==='life'){
+    preview.className='desk stage view-life';
+    preview.innerHTML=longGame.screen();
+    return;
+  }
   for(const opt of picker.options){
     opt.hidden=!isGov()&&['schedule','notes','resign','summary','finance','rotation','power'].includes(opt.value);
   }
@@ -289,7 +296,8 @@ function summary(){
     <h3>${endings[verdict.result][0]}</h3><p>${won?'Bạn nhận tổ, thu nhập chính từ năm sau là 132 triệu.':'Khang giữ tổ. Bạn tiếp tục làm chuyên viên với 108 triệu/năm.'}</p>
     ${hud(Service.publicStats(x))}<p>29 tuổi · 5 năm công tác · Khang 27 tuổi, đã quản lý 3 năm.</p>
     ${real?`<p>${state.log[2].choice===3?"Khoản 3 triệu của chị Oanh còn trong hồ sơ. ":""}Bạn đã dành ${x.d} kỳ cho gia đình. Còn đủ trang trải ${Math.floor(x.t/8)} tháng.${state.log[6].choice===2?' Khoản chi 36 triệu vẫn cần giải trình.':''}</p>`:''}
-    ${real?btn('Chơi tiếp · Sau cánh cửa','power-continue','jade'):btn('Thử chức vụ','power','jade')}
+    ${real?btn('Chơi tiếp · Lượt 9','life-start','jade','next'):btn('Thử chức vụ','power','jade')}
+    ${real?btn('Thử bản rút gọn','power-continue'):''}
     <div>${(real?btn('Lịch nhân sự','rotation','gold'):'')+btn('Chọn nghề','paths')}</div></div>`,'wide','summary');
 }
 function finance(){
@@ -328,9 +336,9 @@ function rotation(){
 }
 function help(){
   showDialog('Cách chơi',`<div class="report"><p>Chọn một trong năm con đường. Đọc nhiệm vụ và chạm vào chân dung để biết mình sẽ làm việc với ai.</p>
-    <p>Ở Phòng Xác minh, bạn xếp hai hoạt động mỗi lượt, chọn cách xử lý rồi xem hệ quả. Qua tám lượt, bạn sẽ đi từ 24 đến 29 tuổi. Tại tổng kết, chọn Chơi tiếp để đối mặt với những lời đề nghị gắn với chức vụ.</p>
+    <p>Ở Phòng Xác minh, bạn xếp hai hoạt động mỗi lượt, chọn cách xử lý rồi xem hệ quả. Qua tám lượt, bạn sẽ đi từ 24 đến 29 tuổi. Chọn Chơi tiếp để đi tới lượt 58, khi bạn 60 tuổi. Từ lượt 9 có sẵn lịch nghỉ và xử lý hồ sơ. Chạm vào lịch để thay đổi.</p>
     <p>Nhấn A–D để chọn, Esc để tạm dừng. Thử bốn nghề còn lại bằng một tình huống mở đầu cho mỗi nghề.</p>
-    <p>Ván chơi chỉ giữ trong trang đang mở. Về trang chủ hoặc đổi nghề sẽ bắt đầu lại.</p>${btn('Chọn nghề','paths','jade')}</div>`);
+    <p>Ván nhà nước tự lưu trên trình duyệt. Hãy chọn Tiếp tục ở trang chủ. Các bản thử khác chỉ giữ trong phiên.</p>${btn('Chọn nghề','paths','jade')}</div>`);
 }
 function settings(){
   showDialog('Cài đặt',`<label class="setting">Chữ lớn trong cảnh chơi<input type="checkbox" class="switch" data-pref="large" ${state.large?'checked':''}></label>
@@ -442,6 +450,11 @@ function resign(){
    <div class="popup-actions">${btn('Ở lại','close','jade')+btn('Nghỉ việc','leave','red')}</div>`,'','resign')
 }
 function act(id){
+  if(id.startsWith('life-'))return longGame.act(id.slice(5));
+  if(state.page==='life'&&id.startsWith('stat-'))return longGame.act(id==='stat-0'?'funds':'path');
+  if(id==='route-0')return longGame.begin();
+  if(id==='outcome'&&state.page==='story'&&turn()===7&&state.choice===2&&isGov())
+    longGame.saveFirst([...state.log,record()]);
   if(pages.includes(id))return toPage(id);
   if(modals.includes(id))return ({cast:showCast,schedule,notes,resign,summary,pause,settings,finance,rotation,power:powerMenu})[id]();
   const [action,...tail]=id.split('-'),value=tail.join('-');
@@ -452,7 +465,11 @@ function act(id){
     case 'close':closeDialog();break;
     case 'stat':showStat(+value);break;
     case 'confirm':
-      if(isGov()&&turn()===7&&state.choice===2)spend();else toPage('outcome');
+      if(isGov()&&turn()===7&&state.choice===2)spend();
+      else {
+        if(isGov())longGame.saveFirst([...state.log,record()]);
+        toPage('outcome');
+      }
       break;
     case 'advance':advance();break;
     case 'opt':
@@ -468,6 +485,7 @@ function act(id){
     case 'apply':
       state.slots=[...tempSlots];state.choice=0;toPage('story');notify('Đã xếp lịch · Chỉ số đã cập nhật');break;
     case 'leave':{
+      if(booked())longGame.clear();
       const rows=sceneDone()?[...state.log,record()]:state.log;
       const description=`${years(elapsed())} công tác · ${current().t} triệu đồng${rows[2]?.choice===3?' · Đã nhận 3 triệu của chị Oanh':''}${rows[6]?.choice===2?' · Cần giải trình 36 triệu':''}`;
       toPage('paths');
@@ -511,6 +529,11 @@ cover.addEventListener('click',e=>{if(e.target===cover)closeDialog()});
 cover.addEventListener('close',()=>{if(!cover.open)picker.value=state.page});
 document.addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||cover.open||state.tab!=='demo'||/INPUT|SELECT/.test(e.target.tagName))return;
+  if(state.page==='life'){
+    if(e.key==='Escape')longGame.act('pause');
+    else if(/^[abcde]$/i.test(e.key))$('[data-act="life-opt-'+'abcde'.indexOf(e.key.toLowerCase())+'"]',preview)?.click();
+    return;
+  }
   if(e.key==='Escape'){if(!['home','paths'].includes(state.page))pause();return}
   if(state.page==='story'&&/^[abcd]$/i.test(e.key)){
     const k='abcd'.indexOf(e.key.toLowerCase());

@@ -1,17 +1,17 @@
-# 5 Ways 2 Live · Bộ giao diện 0.3
+# 5 Ways 2 Live · Bộ giao diện 0.4
 
 Mở [index.html](index.html) trên máy sau khi tải thư mục `ui-kit`. Giữ các tệp và thư mục con cạnh nhau. Trang dùng HTML, CSS và JavaScript thuần, chạy ngoại tuyến trong trình duyệt hiện đại. GitHub chỉ hiển thị mã nguồn của tệp HTML.
 
 ## Chơi và duyệt
 
 - **Màn hình** mở trang chủ Nam Vân. Chọn **Bắt đầu** để thử một nghề. Mỗi phần mở đầu có tranh, vai trò của bạn, đầu việc và hồ sơ những người sẽ gặp. Nhấn vào chân dung để xem thêm.
-- **Làm nhà nước** có đủ 8 lượt trong 5 năm. Mỗi lượt chọn hai hoạt động có thứ tự, chọn cách xử lý rồi xác nhận. Phím A–D chọn đáp án, Esc tạm dừng hoặc đóng hộp thoại. Mở **Sổ tay** để xem quyết định đã chốt, lịch nhân sự và mô hình tài chính. **Thử lại** thay quyết định của lượt hiện tại.
-- **Sau cánh cửa** tiếp nối kết quả qua **Tổng kết → Chơi tiếp** hoặc mở riêng qua **Thử chức vụ**. Mỗi chặng 5 năm có năm tiếp nhận đề nghị, năm thanh tra và kỳ xét nội bộ ở cuối chặng. Đóng cửa sổ rồi chọn lại cùng chế độ để tiếp tục. Sửa quyết định cuối chương sẽ mở phần chơi tương ứng từ đầu.
+- **Làm nhà nước** có 58 lượt trong 36 năm. Chọn hai ưu tiên ở màn nhận việc, mặc định là ổn định và chính trực. Sau 8 lượt đầu, mở **Tổng kết → Chơi tiếp · Lượt 9**. Mỗi lượt chọn hai hoạt động có thứ tự, chọn cách xử lý rồi xác nhận. Phím A–D chọn đáp án, Esc tạm dừng hoặc đóng hộp thoại. Mở **Sổ tay** để xem quyết định đã chốt, lịch nhân sự và mô hình tài chính. **Thử lại** chỉ có ở tám lượt đầu. Từ lượt 9, chạm lịch để thay cặp mặc định. Chọn đáp án A–E rồi xác nhận. Chữ ký khóa hướng, việc đổi hướng và quyết định khép nhánh có bước xác nhận riêng.
+- **Sau cánh cửa** thử rút gọn qua **Tổng kết → Thử bản rút gọn** hoặc mở riêng qua **Thử chức vụ**. Mỗi chặng 5 năm có năm tiếp nhận đề nghị, năm thanh tra và kỳ xét nội bộ ở cuối chặng. Đóng cửa sổ rồi chọn lại cùng chế độ để tiếp tục. Sửa quyết định cuối chương sẽ mở phần chơi tương ứng từ đầu.
 - **Làm công ty, làm chủ, học nghề và freelance** có tình huống mở đầu riêng với hai lựa chọn và hai hệ quả mỗi nghề. Chọn nghề khác để so sánh. Đây là bốn bản thử độc lập, chưa có ván dài.
 - **Thành phần** cho đổi độ rộng nút, thử nhãn tiếng Việt, phím chữ, trạng thái, chỉ số, các loại giấy, điểm, sao, đồng hồ và hộp thoại. Các hình sao và đồng hồ là mẫu giao diện. Game không chấm sao độ phù hợp nghề hay giới hạn thời gian trả lời.
 - **Tài nguyên** lọc theo nhóm, mở hình để xem kích thước, thông số co giãn và tải WebP.
 - **Tự động** bám theo chiều rộng cửa sổ. Ba nút thiết bị cố định chiều rộng khung ở 1280, 820 hoặc 390 px. Nếu chọn khung rộng hơn máy, vuốt ngang để xem. Ở chế độ tự động, nội dung dài cuộn dọc.
-- Ván hiện tại ở trong bộ nhớ của trang. Tải lại, đổi nghề hoặc về trang chủ sẽ bắt đầu lại. Mục tổng kết trong bộ chọn màn hình dùng ván mẫu E cho tới khi đã chơi hết lượt 8. Cài đặt chữ lớn và giảm chuyển động dùng cho phiên này.
+- Có một bản lưu ván dài trong `localStorage` trên trình duyệt hiện tại. Chỉ lưu hai ưu tiên và các quyết định đã chốt. Khi mở lại, game tính lại từ đầu. Nếu chặn lưu hoặc đổi trình duyệt, đổi nơi mở tệp HTML, bản lưu có thể không còn truy cập được. Bản thử rút gọn dùng bộ nhớ phiên riêng. Mục tổng kết trong bộ chọn màn hình dùng ván mẫu E cho tới khi đã chơi hết lượt 8. Cài đặt chữ lớn và giảm chuyển động dùng cho phiên này.
 
 Có thể thêm tham số vào địa chỉ của `index.html`.
 
@@ -36,9 +36,9 @@ Các hình được tạo mới theo ngôn ngữ thị giác của mẫu, sau đ
 | `icon` | 16 | Tiền, tim, sách, cúp, sao, lịch, đồng hồ, thao tác, ghim và dấu |
 | `sheet` | 4 | Giấy sổ, bìa hồ sơ, chồng giấy và giấy dán góc |
 | `trim` | 6 | Logo, ruy băng, băng dính, kẹp, thư và nhãn xé |
-| `portrait` | 26 | Mười tám nhân vật ở Nam Vân và tám nhân vật ở bốn nghề khác |
-| `scene` | 15 | Thành phố, nền bàn, năm nơi làm việc, bảy lượt sau và cảnh kết |
-| **Tổng** | **77** | Bản chạy dùng WebP. Gói đồ họa tải riêng có PNG và tọa độ cắt |
+| `portrait` | 34 | Hai mươi sáu nhân vật ở Nam Vân và tám nhân vật ở bốn nghề khác |
+| `scene` | 19 | Thành phố, nền bàn, năm nơi làm việc, cảnh chương một, chợ, bệnh viện, kho ngập, cảnh trả chìa khóa |
+| **Tổng** | **89** | Bản chạy dùng WebP. Gói đồ họa tải riêng có PNG và tọa độ cắt |
 
 Bản PNG đi kèm bản phân phối có `artwork/atlas.json`. Gốc tọa độ ở góc trên trái của từng bảng trong `artwork/sheets`. Dùng `x`, `y`, `width`, `height` để lấy khung hoặc dùng luôn ảnh đã cắt trong `artwork/png`. Bảng mô tả WebP của repo là [manifest.json](manifest.json). `assets.js` chứa bản sao cho phép chạy cục bộ không cần máy chủ.
 
@@ -65,9 +65,11 @@ Bản PNG đi kèm bản phân phối có `artwork/atlas.json`. Gốc tọa đ�
 - [content.js](content.js) chứa nội dung từng cảnh. [game.js](game.js) xử lý lịch, thời gian, thu chi, quan hệ, xét chức, dự phòng và chuỗi bổ nhiệm. [preview.js](preview.js) ghép màn hình và xử lý thao tác.
 - [power.js](power.js) giữ luật đề nghị, chứng cứ, thu hồi và xét chức rút gọn. [power-ui.js](power-ui.js) và [power.css](power.css) hiển thị các liên hệ, nhật ký và sổ tiền. Ván thử độc lập và ván nối từ chương 1 có trạng thái riêng.
 
+- [saga.js](saga.js) chốt lịch, khóa hướng, xét chức, điều chuyển, thu hồi và kết đời. [episodes.js](episodes.js) chứa các cảnh 9–58. [missions.js](missions.js) chứa bốn việc dài hạn. [saga-ui.js](saga-ui.js) và [saga.css](saga.css) hiển thị ván dài, sổ tiền, nhật ký và bản lưu.
+
 ## Kiểm tra và đóng gói
 
-Chỉ cần Node.js 18 trở lên để kiểm tra và xuất bản HTML độc lập. Chạy từ gốc repo.
+Chỉ cần Node.js 18 trở lên để kiểm tra và xuất bản HTML độc lập. Chạy từ gốc repo. Khi thay kịch bản, chạy `node ui-kit/script.cjs` để cập nhật [bản đọc](../docs/government/kich-ban.md) trước khi kiểm tra.
 
 ```sh
 node ui-kit/verify.cjs
@@ -75,6 +77,6 @@ node ui-kit/export.cjs ./5-ways-2-live-ui.html
 node ui-kit/export.cjs ./5-ways-2-live-game.html --solo
 ```
 
-Bộ kiểm tra đối chiếu tài nguyên, lộ trình nghề, các mốc tiền và tuổi, 5 ván mẫu, 31.104 chuỗi quyết định ở hai lịch cố định, 279 nhánh trong các chặng thử, lịch lãnh đạo, thứ tự xét và thời gian hoàn vốn. Xem [luật thăng tiến](../docs/government/cong-danh.md) và [ván đối chứng](../docs/government/kiem-thu.md).
+Bộ kiểm tra đối chiếu tài nguyên, lộ trình nghề, các mốc tiền và tuổi, 5 ván mẫu, 31.104 chuỗi quyết định ở hai lịch cố định, 279 nhánh trong các chặng thử, 512 sự nghiệp trọn vẹn, 12 kết chính, bốn việc dài hạn, lịch lãnh đạo, thứ tự xét và thời gian hoàn vốn. Xem [luật thăng tiến](../docs/government/cong-danh.md) và [ván đối chứng](../docs/government/kiem-thu.md).
 
 Phông chữ [Bungee](assets/fonts/bungee-LICENSE.txt) và [Be Vietnam Pro](assets/fonts/be-vietnam-pro-LICENSE.txt) lấy từ Fontsource, kèm giấy phép SIL Open Font License 1.1 trong thư mục `assets/fonts` và bản HTML độc lập.

@@ -106,10 +106,20 @@ Bộ kiểm tra duyệt 279 nhánh kết thúc chặng từ năm bậc thử và
 | Chọn giám đốc, nhận hai khoản đầu và từ chối khoản thứ ba | Thu nhập năm đầu là 1.230 triệu. Để đoàn xác minh thì thu hồi 870 triệu. Còn 1.410 triệu sau 5 năm, gồm 90 triệu ban đầu |
 | Thử chuyên viên, luôn xét đúng hồ sơ, đối chất rồi trình công khai | Sau 25 năm ở năm bậc, có thể kết thúc ở giám đốc mà không chi xin ưu ái hoặc nhận tiền |
 
+## Kiểm thử 36 năm
+
+Chạy `node ui-kit/verify.cjs`. Phần đường dài chạy 512 ván theo dãy lựa chọn có thể tái lập. Kiểm tra 432 tháng, đủ 50 bản ghi sau chương 1, tất cả các bậc và 12 kết trên toàn bộ tập thử. Mỗi lượt xác nhận lương theo bậc lúc mở, giữ tiền không âm, kiểm soát nộp lại và bảo toàn số dư. Những quyết định bị khóa phải giữ nguyên tới ngày nghỉ hưu.
+
+- Đổi ở 20, 28, 36 phải tốn lần lượt 12, 48, 96 triệu. Thử đổi với 11 triệu ở 20 phải bị từ chối. Sau khi đổi, mất quyền tranh suất ở các lượt 24, 32, 40 tương ứng.
+- Ký ở 21 hoặc 30 phải vô hiệu hóa đổi về sau kể cả khi người chơi có tiền. Vẫn được xử lý việc nhà và chọn người kế nhiệm.
+- Lần lượt đi cả bốn hướng, giữ đủ chuỗi 41, 44, 50, 55. Tái dựng từ bản lưu phải cho cùng trạng thái. Bỏ việc ở 41 phải mất phương án làm tiếp ở 44.
+- Một ván lên giám đốc có cả hai khoản 450 và 420 triệu. Một ván không tranh ghế vẫn kết thúc đúng 60 tuổi với 36 × 108 triệu lương trước sinh hoạt.
+- Phát hiện sai phạm lúc tiền mặt không đủ phải thu dần, khóa dự xét và giữ lại dư nợ. Kết thúc lượt 58 không được chốt thêm lượt.
+
 ## Việc cần quan sát khi có người chơi thật
 
 1. Đọc tới lượt 4, chưa tiết lộ điểm ẩn. Hỏi họ biết vì sao Khang lên trước và còn quyết định nào trong tầm tay mình. Nếu họ chỉ thấy “game bắt thua”, làm rõ dấu vết ở lượt 2 và quyền sử dụng chúng.
 2. Trước lịch lượt 7, hỏi ai sẽ cầm quyền và khi nào. Nếu họ không biết, thử đặt lịch bàn giao ngay phía trên hai ô hoạt động.
 3. Sau lượt 8, mời kể một lợi ích của môi trường này, một điều khó chịu và một việc muốn làm khác đi. Ghi đúng lời họ nói, đặc biệt nếu muốn giữ chức chuyên viên hoặc rời đi.
 4. Chơi lại từ một quyết định trước đó. Nếu ai cũng thấy chỉ có chi tiền mới có thể thắng, đối chiếu B và E rồi xem tín hiệu về nhân chứng đã rõ chưa.
-5. Nếu cùng một lịch luôn áp đảo các lịch khác cả về tiền, sức khỏe và cơ hội, sửa từng hệ số một. Tính lại năm ván và hai bảng đếm trước khi tăng số chỉ số hoặc viết tiếp 50 lượt.
+5. Nếu cùng một lịch luôn áp đảo các lịch khác cả về tiền, sức khỏe và cơ hội, sửa từng hệ số một. Tính lại năm ván và hai bảng đếm trước khi tăng số chỉ số hoặc thay đổi các cảnh sau.
