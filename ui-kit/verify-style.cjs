@@ -9,10 +9,9 @@ const Career=require('./career-style.js');
 const Saga=require('./saga.js');
 const Service=require('./game.js');
 const Power=require('./power.js');
-const scenes=vm.runInNewContext(fs.readFileSync(path.join(__dirname,'content.js'),'utf8')+'\nchapter');
 const input=letters=>'HX XR HR XR HX XR MX XR'.split(' ').map((keys,i)=>[keys,'ABCD'.indexOf(letters[i])]);
 const opening=letters=>Saga.replay(input(letters),[0,4],[]);
-const profile=(h,s)=>Career.atRetirement(h,s,scenes);
+const profile=(h,s)=>Career.atRetirement(h,s);
 function count(values){
   return Style.analyse(values.map((fair,id)=>({id:id+1,signals:{fair}}))).rows[0];
 }
@@ -69,16 +68,19 @@ function play(axis,side){
   const saved=Saga.replay(input('BABABDCA'),[0,4],s.log.map(r=>[r.keys.join(''),r.id,r.receipt?.id]));
   assert.deepEqual(report,profile(saved.history,saved.x));
   for(const row of report.rows){
-    assert.equal(row.n,new Set(row.examples.map(e=>e.at)).size);
-    assert(row.examples.every(e=>e.label&&!/undefined|NaN/.test(e.label)));
+    assert(!('examples' in row));
+    assert.equal(row.n,row.leftCount+row.rightCount);
+    assert(row.n<=report.count);
   }
-  assert(report.rows.some(row=>row.examples.some(e=>e.at==='Lượt 1')));
+  assert.equal(JSON.stringify(report).includes('Lượt '),false);
   const changed=profile(cash.history,s);
   const fair=r=>r.rows.find(row=>row.key==='fair');
   assert.equal(fair(changed).n,fair(report).n);
   assert.equal(fair(changed).score,fair(report).score);
   const tail={...s,log:s.log.map(row=>({...row,forced:true}))};
-  assert(profile(history,tail).rows.every(row=>!row.examples.some(e=>Number(e.at.split(' ')[1])>8)));
+  assert(profile(history,tail).rows.every(row=>row.n<=8));
+  assert.equal(profile(history,tail).count,8);
+  assert.equal(profile(history,tail).rows.find(r=>r.key==='stakes').n,0);
   return report.rows.find(r=>r.key===axis);
 }
 for(const axis of Style.axes){
@@ -93,7 +95,7 @@ console.log('OK · single-action menus, 16 contrasting playthroughs, privacy, sa
 // measures willingness to take the risk. A shared register changes the outcome.
 const CareerFit=require('./career-fit.js');
 const view=vm.runInNewContext(fs.readFileSync(path.join(__dirname,'style-view.js'),'utf8')+'\nStyleView',
-  {CareerFit,CareerStyle:Career,WorkStyle:Style,chapter:scenes,art:()=>''});
+  {CareerFit,CareerStyle:Career,WorkStyle:Style,art:()=>''});
 function advanceTo(s,t,guide={}){
   while(s.turn<t){
     const next=guide[s.turn]??Saga.prepare(s).options.find(o=>!o.disabled).id;
@@ -136,10 +138,29 @@ for(const shared of [true,false]){
   assert.equal(reload.x.time,432);
   const result=view.retirement(noCash.history,s);
   assert.equal(result,view.retirement(reload.history,reload.x));
-  assert.equal(result.match(/class="work-axis"/g).length,8);
+  const radar=result.slice(result.indexOf('<div class="style-radar"'),result.indexOf('<p class="radar-key"'));
+  assert.equal(radar.match(/class="radar-label"[^>]+>[^%<]+<\/span>/g).length,8);
+  const coords=radar.match(/class="radar-area" points="([^"]+)"/)[1].split(' ');
+  const labels=[...radar.matchAll(/class="radar-node"[^>]*left:([\d.]+)%;top:([\d.]+)%[^>]*>(\d+)<\/strong>/g)];
+  assert.equal(labels.length,new Set(coords).size);
+  profile(noCash.history,s).rows.forEach((row,i)=>{
+    const [x,y]=coords[i].split(',').map(Number);
+    assert(Math.abs(2*Math.hypot(x-50,y-50)-row.score)<.002);
+    assert(labels.some(([,u,v,value])=>+u===x&&+v===y&&+value===row.score));
+  });
+  assert(!/<(?:details|button|a |input)|data-act|tabindex|Lượt /.test(radar));
+  assert(!/axis-story|axis-trace|life-log|Lượt [0-9]|quyết định đã tính/.test(result));
+  const sparse=view.retirement(noCash.history,{...s,log:s.log.map(r=>({...r,forced:true}))});
+  assert(sparse.includes('Thiếu dữ liệu')&&!sparse.includes('class="radar-area"'));
+  const tagged=s.log.map(row=>({...row,label:'HISTORY_SENTINEL',notes:['HISTORY_SENTINEL']}));
+  assert.equal(result,view.retirement(noCash.history,{...s,log:tagged}));
   assert.equal(result.match(/class="fit-role"/g).length,5);
   assert(!/undefined|NaN/.test(result));
-  branches.push(profile(noCash.history,s).rows.find(r=>r.key==='stakes').examples.find(e=>e.at==='Lượt 34').side);
+  const row=s.log.find(r=>r.t===34);
+  branches.push(Career.signals(Career.annotate(row,s.answers)).stakes);
+  const withNoFlood={...s,log:s.log.map(r=>r.t===34?{...r,forced:true}:r)};
+  const riskCount=x=>profile(noCash.history,x).rows.find(r=>r.key==='stakes').rightCount;
+  assert.equal(riskCount(s),riskCount(withNoFlood)+1);
 }
 assert.deepEqual(branches,[1,1]);
 const aligned=Style.axes.map(a=>({...a,direction:1}));

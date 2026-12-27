@@ -1,4 +1,4 @@
-# 5 Ways 2 Live · Bộ giao diện 0.8
+# 5 Ways 2 Live · Bộ giao diện 0.9
 
 Mở [index.html](index.html) trên máy sau khi tải thư mục `ui-kit`. Giữ các tệp và thư mục con cạnh nhau. Trang dùng HTML, CSS và JavaScript thuần, chạy ngoại tuyến trong trình duyệt hiện đại. GitHub chỉ hiển thị mã nguồn của tệp HTML.
 
@@ -13,12 +13,13 @@ Tiếng phím phối từ các cú gõ tạo bằng Sound và các mẫu `keyboa
 ## Chơi và duyệt
 
 - **Màn hình** mở trang chủ Nam Vân. Chọn **Bắt đầu** để thử một nghề. Mỗi phần mở đầu có tranh, vai trò của bạn, đầu việc và hồ sơ những người sẽ gặp. Nhấn vào chân dung để xem thêm.
-- **Làm nhà nước** có 58 lượt trong 36 năm. Chọn hai ưu tiên ở màn nhận việc, mặc định là ổn định và chính trực. Sau 8 lượt đầu, mở **Tổng kết → Chơi tiếp · Lượt 9**. Mỗi lượt chọn hai hoạt động có thứ tự, chọn cách xử lý rồi xác nhận. Phím A–D chọn đáp án, Esc tạm dừng hoặc đóng hộp thoại. Mở **Sổ tay** để xem quyết định đã chốt, lịch nhân sự và mô hình tài chính. **Thử lại** chỉ có ở tám lượt đầu. Từ lượt 9, chạm lịch để thay cặp mặc định. Chọn đáp án A–E rồi xác nhận. Chữ ký khóa hướng, việc đổi hướng và quyết định khép nhánh có bước xác nhận riêng.
+- **Làm nhà nước** có 58 lượt trong 36 năm. Chọn hai ưu tiên ở màn nhận việc, mặc định là ổn định và chính trực. Sau 8 lượt đầu, mở **Tổng kết → Chơi tiếp · Lượt 9**. Mỗi lượt chọn hai hoạt động có thứ tự, chọn cách xử lý rồi xác nhận. Phím A–D chọn đáp án, Esc tạm dừng hoặc đóng hộp thoại. Mở **Sổ tay** để xem tình trạng hiện tại, lịch nhân sự và thu nhập. Quyết định chính đã chốt thì không thể quay lại sửa. Từ lượt 9, chạm lịch để thay cặp mặc định. Chọn đáp án A–E rồi xác nhận. Chữ ký khóa hướng, việc đổi hướng và quyết định khép nhánh có bước xác nhận riêng.
 - **Câu hỏi phụ** dùng phím 1 hoặc 2. Ở lượt 3, 19, 42 và kỳ ứng cử, game gộp các phương án có cùng hành động chính. Chọn điều kiện cụ thể trước khi chốt. Phần thử chức vụ rút gọn chốt ngay khi chọn điều kiện.
-- **Bảng quan hệ** mở từ **Xếp lịch** hoặc phím **Quan hệ**. Xem mức tín nhiệm với từng người, mức liên lạc, người đang chủ trì, những lần đứng tên đề cử và kiến nghị. Mở **So sánh lợi và hại** để xem cả hai phía trước khi chọn lịch.
+- **Bảng quan hệ** mở từ **Xếp lịch** hoặc phím **Quan hệ**. Xem mức tín nhiệm với từng người, mức liên lạc, người đang chủ trì, khả năng đề cử và kiến nghị còn hiệu lực. Mở **So sánh lợi và hại** để xem cả hai phía trước khi chọn lịch.
 - **Chuyện ngoài giờ** có bảng kết quả riêng ngay khi chọn. Có thể chọn lại trước khi xác nhận việc chính trong ván 58 lượt. Sau khi chốt, so sánh **Riêng lựa chọn này** với **Cả kỳ** và mở **Đối chiếu từng bước** để biết từng khoản được tính khi nào.
-- **Đọc lại 6 tháng** hoặc **Đọc lại 12 tháng** mở cả kỳ. Mỗi tháng là một mẩu chuyện tự chạy khi xuất hiện trên màn hình. Bật giảm chuyển động để đọc dạng danh sách. **Sổ tay** và **Nhật ký** lưu diễn biến cùng thay đổi chỉ số. Đọc lại không làm trôi thời gian.
-- **Sau cánh cửa** thử rút gọn qua **Tổng kết → Thử bản rút gọn** hoặc mở riêng qua **Thử chức vụ**. Mỗi chặng 5 năm có năm tiếp nhận đề nghị, năm thanh tra và kỳ xét nội bộ ở cuối chặng. Đóng cửa sổ rồi chọn lại cùng chế độ để tiếp tục. Sửa quyết định cuối chương sẽ mở phần chơi tương ứng từ đầu.
+- **Diễn biến trong kỳ** kể 6 hoặc 12 mẩu chuyện tháng. Khi bật giảm chuyển động, game mở danh sách của kỳ hiện tại. Sang kỳ mới, các kết quả trước đó không còn trong giao diện.
+- Sau khi nghỉ hưu, xem điểm tổng hợp trên **8 trục hành vi** hoặc đối chiếu với **5 hướng nghề**. Vòng tròn nhỏ nằm ngay trên từng đỉnh của đa giác xanh và hiển thị giá trị. Đơn vị % nằm trong chú giải. Nhãn chỉ ghi tên trục. Dải vàng đánh dấu vùng linh hoạt 40–60%.
+- **Sau cánh cửa** thử rút gọn qua **Tổng kết → Thử bản rút gọn** hoặc mở riêng qua **Thử chức vụ**. Mỗi chặng 5 năm có năm tiếp nhận đề nghị, năm thanh tra và kỳ xét nội bộ ở cuối chặng. Đóng cửa sổ rồi chọn lại cùng chế độ để tiếp tục.
 - **Làm công ty, làm chủ, học nghề và freelance** có tình huống mở đầu riêng với hai lựa chọn và hai hệ quả mỗi nghề. Chọn nghề khác để so sánh. Đây là bốn bản thử độc lập, chưa có ván dài.
 - **Thành phần** cho đổi độ rộng nút, thử nhãn tiếng Việt, phím chữ, trạng thái, chỉ số, các loại giấy, điểm, sao, đồng hồ và hộp thoại. Các hình sao và đồng hồ là mẫu giao diện. Game không chấm sao độ phù hợp nghề hay giới hạn thời gian trả lời.
 - **Tài nguyên** lọc theo nhóm, mở hình để xem kích thước, thông số co giãn và tải WebP.
@@ -77,15 +78,17 @@ Bản PNG đi kèm bản phân phối có `artwork/atlas.json`. Gốc tọa đ�
 - [chronicle.js](chronicle.js) đối chiếu chỉ số theo giai đoạn và dựng lại các tháng từ dữ liệu từng lượt. [insights.js](insights.js) và [insights.css](insights.css) hiển thị kết quả, quan hệ, quyết định bổ nhiệm và lịch kể chuyện. Ván cũ không phải lưu thêm dữ liệu tháng.
 - [office.js](office.js) lưu quan hệ, lời mời, trần sức khỏe, điểm hồ sơ, đề cử và đơn kiến nghị. [office-ui.js](office-ui.js) hiển thị bữa gặp và chi tiết điểm. Bản lưu trước 0.5 giữ cách tính cũ đến hết phần đã chốt. Lời mời mới bắt đầu từ lượt chưa chơi.
 - [content.js](content.js) chứa nội dung từng cảnh. [game.js](game.js) xử lý lịch, thời gian, thu chi, quan hệ, xét chức, dự phòng và chuỗi bổ nhiệm. [preview.js](preview.js) ghép màn hình và xử lý thao tác.
-- [power.js](power.js) giữ luật đề nghị, chứng cứ, thu hồi và xét chức rút gọn. [power-ui.js](power-ui.js) và [power.css](power.css) hiển thị các liên hệ, nhật ký và sổ tiền. Ván thử độc lập và ván nối từ chương 1 có trạng thái riêng.
+- [power.js](power.js) giữ luật đề nghị, chứng cứ, thu hồi và xét chức rút gọn. [power-ui.js](power-ui.js) và [power.css](power.css) hiển thị các liên hệ và sổ tiền. Ván thử độc lập và ván nối từ chương 1 có trạng thái riêng.
 
-- [saga.js](saga.js) chốt lịch, khóa hướng, xét chức, điều chuyển, thu hồi và kết đời. [episodes.js](episodes.js) chứa các cảnh 9–58. [missions.js](missions.js) chứa bốn việc dài hạn. [saga-ui.js](saga-ui.js) và [saga.css](saga.css) hiển thị ván dài, sổ tiền, nhật ký và bản lưu.
+- [saga.js](saga.js) chốt lịch, khóa hướng, xét chức, điều chuyển, thu hồi và kết đời. [episodes.js](episodes.js) chứa các cảnh 9–58. [missions.js](missions.js) chứa bốn việc dài hạn. [saga-ui.js](saga-ui.js) và [saga.css](saga.css) hiển thị ván dài, sổ tiền và kết quả tổng hợp.
 
 ## Phong cách làm việc · dành cho người thiết kế
 
 [choices.js](choices.js) nhóm các nút theo hành động. Mã lưu cũ vẫn giữ nguyên. Khi cùng gọi chị Oanh trước, việc nhận hay trả lại tiền chỉ là một bước trong quyết định. Các phương án có cách xử lý khác nhau như cùng chị Vân đính chính, báo đúng đầu mối hoặc chất vấn trước phòng vẫn tách riêng vì người chịu trách nhiệm và phạm vi công khai khác nhau.
 
-Chỉ màn nghỉ hưu ở tuổi 60 mới gọi [style-view.js](style-view.js). [career-style.js](career-style.js) kiểm tra đủ 432 tháng và đủ 58 lượt theo thứ tự, sau đó đọc các hành vi người chơi đã chọn. Không có kết quả giữa chừng, khi nghỉ sớm, ở chế độ thử chức vụ hay trong bốn đoạn mở đầu khác. Bản lưu chỉ giữ lựa chọn để tính lại khi cần.
+Chỉ màn nghỉ hưu ở tuổi 60 mới gọi [style-view.js](style-view.js). [career-style.js](career-style.js) kiểm tra đủ 432 tháng và đủ 58 lượt theo thứ tự, sau đó đọc các hành vi người chơi đã chọn. Không có kết quả giữa chừng, khi nghỉ sớm, ở chế độ thử chức vụ hay trong bốn đoạn mở đầu khác. Bản lưu trên trình duyệt vẫn chứa các mã cần để khôi phục tiến trình. Giao diện không cung cấp nhật ký, đường dẫn về lượt cũ hay khả năng mở từng điểm để truy ngược quyết định. Bộ phân tích chỉ trả về số liệu tổng hợp và nhận xét.
+
+Mỗi vòng số dùng cùng tọa độ với đỉnh tương ứng của đa giác. Điểm 0 ở tâm, 50 ở giữa trục và 100 ở viền lưới. Đường kính vòng số thu nhỏ khi các đỉnh gần nhau. Các trục có điểm 0 dùng chung một vòng tại tâm. Nếu thiếu dữ liệu, chỉ các điểm đã biết được vẽ và chú giải ghi những trục còn thiếu.
 
 [work-style.js](work-style.js) là bộ tính dùng chung. Cách chia trục tham khảo năm khía cạnh của [HEXACO](https://hexaco.org/scaledescriptions) gồm Fairness, Prudence, Social Boldness, Flexibility và Creativity. Ba trục bổ sung mô tả các đánh đổi riêng trong công việc. Cả tám đều dùng quy ước thiết kế game. Điểm mô tả cách chơi trong ván, chưa được chuẩn hóa hay kiểm định như một trắc nghiệm tâm lý.
 
@@ -100,7 +103,7 @@ Chỉ màn nghỉ hưu ở tuổi 60 mới gọi [style-view.js](style-view.js).
 | Động lực thành tựu | Biết đủ | Đặt đích cao hơn | Lượt 32, giữ một bàn hướng dẫn hoặc đi thi nghiệp vụ cấp tỉnh |
 | Tính tự chủ | Ưa chỉ dẫn | Tự quyết cách làm | Lượt 49, theo giáo án được giao hoặc tự soạn bài kèm Yến |
 
-Mỗi nghề gọi `WorkStyle.analyse(entries)` khi hoàn tất, với một bản ghi `{id, at, label, signals}` cho mỗi quyết định tự chọn. Ví dụ, thợ học việc đề xuất thử cách đo mới và tự kiểm tra có thể mang `signals: {explore: 1, check: 1}`. Tên trục trong mã lần lượt là `fair`, `check`, `lead`, `agree`, `explore`, `stakes`, `drive`, `autonomy`. Nếu hành vi không cho thấy xu hướng nào, dùng `{}`. Không suy ra tính cách từ chức vụ, mức lương, chỉ số cuối kỳ hay các mục bị ép chọn.
+Mỗi nghề gọi `WorkStyle.analyse(entries)` khi hoàn tất, với một bản ghi `{id, signals}` cho mỗi quyết định tự chọn. Ví dụ, thợ học việc đề xuất thử cách đo mới và tự kiểm tra có thể mang `signals: {explore: 1, check: 1}`. Tên trục trong mã lần lượt là `fair`, `check`, `lead`, `agree`, `explore`, `stakes`, `drive`, `autonomy`. Nếu hành vi không cho thấy xu hướng nào, dùng `{}`. Không suy ra tính cách từ chức vụ, mức lương, chỉ số cuối kỳ hay các mục bị ép chọn.
 
 Trên từng trục, lấy số lần chọn bên phải chia cho số lần có tín hiệu, nhân 100 rồi làm tròn. Dưới 3 lần thì chưa đủ dữ liệu. Từ 0–39% nghiêng trái, 40–60% linh hoạt, 61–100% nghiêng phải. Mỗi lựa chọn chỉ được tính một lần trên một trục. Lời nhận xét chung ưu tiên trục lệch xa 50% nhất, nếu bằng nhau thì chọn trục có nhiều dữ liệu hơn.
 

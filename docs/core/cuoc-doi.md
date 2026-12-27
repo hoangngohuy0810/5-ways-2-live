@@ -53,11 +53,7 @@ Ví dụ, rời đi sau lượt 4 sẽ giữ 24 tháng kinh nghiệm. Không nh�
 
 ## Tự nhìn lại
 
-Kết chương là một lần kiểm tra giữa đường. Khi nghỉ việc hoặc nghỉ hưu, dùng toàn bộ nhật ký. Viết một đoạn ngắn cho mỗi ưu tiên, trích ít nhất một việc đã làm và một hệ quả có thật trong ván. Nếu người chơi nghỉ trước khi có đủ dữ liệu, ghi “Chưa có dịp kiểm chứng”.
-
-> Tôi chọn thu nhập và sự công nhận. Mình đã có tên trên quyết định, nhưng số tiền bỏ ra bằng ba năm chênh lệch giữa lương và chi phí sống. Nếu phải làm lại, mình có dám chờ một kỳ khác?
-
-Đặt thêm câu hỏi “Mình thích công việc này đến đâu nếu người ký quyết định thay đổi?”. Cho phép sửa câu trả lời cho tương lai và giữ lại hai ưu tiên gốc để đối chiếu. Không chấm phần trăm phù hợp nghề, không kết luận tính cách từ một cảnh.
+Kết chương cho thấy trạng thái hiện tại. Khi nghỉ hưu, hai ưu tiên đầu đời đi cùng kết quả tổng hợp về tài chính, sức khỏe, gia đình hoặc công việc. Cảnh cuối phản ánh hệ quả trong đời nhân vật. Giao diện không dẫn lại từng quyết định, số lượt hay lời thoại cũ.
 
 <a id="phong-cach"></a>
 ## Nhìn lại cách làm việc khi nghỉ hưu
@@ -70,6 +66,6 @@ Mỗi trục kể một chuyện qua những việc người chơi đã tự ch�
 - **Động lực thành tựu.** Khi đã làm tốt phần việc quen tay, bạn có muốn thi nghiệp vụ ở cấp cao hơn? Con đường chuyên môn cũng có những đích khó.
 - **Tính tự chủ.** Bạn muốn có giáo án sẵn hay tự soạn một buổi học cho người kế nhiệm? Ngay cả người đang hỗ trợ phía sau vẫn có thể rất tự chủ.
 
-Tỷ lệ ở mỗi dòng cho biết số lần chọn phía phải trong các lượt liên quan. Cần ít nhất ba lượt. Từ 40% đến 60% là linh hoạt giữa hai phía. Hai đầu trục đều có đánh đổi. Mỗi dòng mở được danh sách quyết định làm căn cứ. Không cộng tám trục thành một điểm tổng.
+Số trong mỗi vòng tròn nằm đúng trên đỉnh đa giác, biểu thị tỷ lệ phần trăm các lượt nghiêng về phía thứ hai của trục. Điểm 50 nằm cách tâm nửa chiều dài trục. Ví dụ, trục Khám phá đi từ dùng cách quen đến thử cách mới. Điểm gần tâm cho thấy người chơi thường dùng cách quen. Điểm gần viền cho thấy họ thường thử cách mới. Dải vàng 40–60% thể hiện sự linh hoạt. Cần ít nhất ba lựa chọn liên quan để tính điểm. Tám trục không cộng thành một điểm tổng.
 
 Người chơi có thể đối chiếu với bốn yêu cầu cụ thể ở mỗi cảnh mở đầu của năm nghề. Khi mở từng nghề sẽ thấy điều nào hợp, chỗ nào có thể vướng và một câu hỏi để tự cân nhắc. Kết quả mô tả cách chơi trong ván vừa kết thúc. Hệ thống chưa được kiểm định như một trắc nghiệm tâm lý hay dự báo thành công nghề nghiệp.

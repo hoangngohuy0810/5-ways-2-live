@@ -30,29 +30,29 @@ const WorkStyle=(()=>{
   ];
   const minimum=3;
   function analyse(entries){
-    const rows=axes.map(axis=>({...axis,examples:[]}));
+    const rows=axes.map(axis=>({...axis,n:0,rightCount:0}));
     const seen=new Set();
-    for(const {id,at,label,signals} of entries){
+    for(const {id,signals} of entries){
       if(!id||seen.has(id))throw Error('Mỗi quyết định phải có mã riêng');
       seen.add(id);
       for(const [key,side] of Object.entries(signals)){
         const row=rows.find(r=>r.key===key);
         if(!row||![1,-1].includes(side))throw Error('Tín hiệu không hợp lệ '+key);
-        row.examples.push({at,label,side});
+        row.n++;
+        if(side>0)row.rightCount++;
       }
     }
     for(const row of rows){
-      const n=row.examples.length;
-      const right=row.examples.filter(e=>e.side>0).length;
+      const {n,rightCount:right}=row;
       const score=n<minimum?null:Math.round(100*right/n);
       const direction=score===null?null:score<40?-1:score>60?1:0;
       const result=direction===null?'Chưa đủ dữ liệu':direction<0?row.left:direction>0?row.right:'Linh hoạt hai phía';
-      Object.assign(row,{n,rightCount:right,leftCount:n-right,score,direction,result});
+      Object.assign(row,{leftCount:n-right,score,direction,result});
     }
     // Prefer the strongest repeated tendency. Use more evidence to break ties.
     const focus=rows.filter(r=>r.direction).sort((a,b)=>Math.abs(b.score-50)-Math.abs(a.score-50)||b.n-a.n)[0];
     const takeaway=focus?(focus.direction>0?focus.high:focus.low):
-      rows.some(r=>r.score!==null)?'Bạn đã dùng cả hai cách ở những tình huống khác nhau. Mở từng dòng để xem khi nào bạn đổi cách làm.':
+      rows.some(r=>r.score!==null)?'Bạn linh hoạt giữa hai cách làm khi hoàn cảnh thay đổi.':
       'Cần ít nhất ba quyết định liên quan trên cùng một trục để nhận xét.';
     return {count:entries.length,rows,takeaway,focus:focus?.key};
   }

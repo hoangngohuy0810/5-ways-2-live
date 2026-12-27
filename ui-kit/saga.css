@@ -28,8 +28,8 @@
 .view-life .card-actions .btn:disabled {filter:grayscale(.75);opacity:.7}
 .life-ticket,.life-goal {padding:11px 12px;margin-top:12px;border:1px dashed #79522e;border-radius:6px;font-size:.92em;background:#fff9e395}
 .life-ticket p,.life-goal p {margin-top:7px}
-.life-goal summary {cursor:pointer;color:#095642;font-weight:800}
-.life-finish .dispatch {margin:10px 0 16px;font-weight:700}
+.life-goal b {color:#095642;font-weight:800}
+.view-life .hud div.stat {cursor:default}
 @container (width < 940px){
   .view-life .stat b {font-size:1.03em}
   .life-strip {margin:17px 2% 0;font-size:.87em;padding:9px 13px}

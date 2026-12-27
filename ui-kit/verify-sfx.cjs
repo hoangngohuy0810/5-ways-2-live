@@ -34,7 +34,7 @@ sound.play('apply');
 assert.deepEqual(taps.map(t=>t.time),[0,0,0,.082,.202]);
 sound.play('confirm');
 assert.equal(taps.at(-1).buffer,taps.at(-2).buffer);
-sound.play('life-log');
+sound.play('notes');
 assert.notEqual(taps.at(-1).buffer,taps.at(-2).buffer);
 events.input({target:{id:'key-level',value:'27'}});
 events.input({target:{id:'key-enabled',checked:false}});

@@ -119,7 +119,7 @@ Chạy `node ui-kit/verify.cjs`. Phần đường dài chạy 512 ván theo dãy
 
 Chạy `node ui-kit/verify.cjs` từ thư mục gốc. Kiểm tra đủ 432 tháng liên tiếp, 27 lựa chọn đầu, phép đối chiếu chỉ số qua từng bước, lịch đổi ban, tác động riêng của hai cách uống và khả năng dựng lại đúng cùng diễn biến từ bản lưu. Mỗi ván trong 512 ván mẫu còn được kiểm tra số tháng, nội dung và tổng tiền thực nhận từng kỳ.
 
-Khi thử trên trình duyệt, đổi từ uống rượu sang uống trà rồi chọn lại rượu. Kết quả đầu và cuối phải giống nhau. Mở bảng quan hệ từ lịch, quay lại và kiểm tra hai ô đã chọn. Ở lượt 8, xem quyết định bổ nhiệm trong tình huống thắng lẫn khi rút tên. Sau khi nghỉ hưu, tải lại trang và kiểm tra nhật ký có đủ 58 lượt.
+Khi thử trên trình duyệt, đổi từ uống rượu sang uống trà rồi chọn lại rượu. Kết quả đầu và cuối phải giống nhau. Mở bảng quan hệ từ lịch, quay lại và kiểm tra hai ô đã chọn. Ở lượt 8, xem quyết định bổ nhiệm trong tình huống thắng lẫn khi rút tên. Khi nghỉ hưu, kiểm tra vị trí các vòng số so với từng đỉnh của đa giác và năm gợi ý nghề. Tải lại trang và kiểm tra kết quả giữ nguyên. Sổ tay, màn nghỉ hưu và ván thử không được có đường dẫn tới lựa chọn cũ.
 
 ## Việc cần quan sát khi có người chơi thật
 

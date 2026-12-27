@@ -111,7 +111,7 @@ for(const {report:r} of rows){
     assert.equal(e.year,Math.floor(month++/12)+1);
     assert(e.text&&e.why&&!/undefined|NaN/.test(e.text+e.why));
   }
-  if(r.echo)assert(events.some(e=>e.why==='Từ lượt '+r.echo[0]&&r.echo[0]<r.t));
+  if(r.echo)assert(events.some(e=>e.why==='Dư âm trong kỳ'&&e.text===r.echo[1]&&r.echo[0]<r.t));
   const total={...r.start};
   for(const [,a,b] of Chronicle.phases(r))for(const d of Chronicle.diff(a,b)){
     assert(Chronicle.title(d.key)&&!Chronicle.title(d.key).includes('undefined'));

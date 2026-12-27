@@ -94,20 +94,19 @@ const CareerStyle=(()=>{
     if(t===50&&id==='role')return {inside:'check',outside:'lead',apart:'-lead'}[answers[38]];
     return late[t]?.[id];
   }
-  function atRetirement(first,game,scenes){
+  function atRetirement(first,game){
     const {turn,time,log}=game;
     if(turn!==59||time!==432||first.length!==8||log.length!==50||
       first.some((r,i)=>r.turn!==i+1)||log.some((r,i)=>r.t!==i+9))return null;
     const entries=[],answers={};
-    const add=(id,at,label,code)=>entries.push({id,at,label,signals:signals(code)});
+    const add=(id,code)=>entries.push({id,signals:signals(code)});
     for(const row of first){
       const {turn,choice}=row;
-      const [label,hint]=scenes[turn-1].options[choice];
-      add(turn,'Lượt '+turn,label+' · '+hint,early[turn-1][choice]);
+      add(turn,early[turn-1][choice]);
     }
     for(const row of log){
       answers[row.t]=row.id;
-      if(!row.forced)add(row.t,'Lượt '+row.t,row.label,annotate(row,answers));
+      if(!row.forced)add(row.t,annotate(row,answers));
     }
     return model.analyse(entries);
   }

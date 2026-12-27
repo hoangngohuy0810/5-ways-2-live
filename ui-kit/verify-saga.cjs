@@ -5,7 +5,6 @@ const Saga=require('./saga.js');
 const Career=require('./career-style.js');
 const Choices=require('./choices.js');
 const axes=require('./work-style.js').axes;
-const chapter=require('node:vm').runInNewContext(require('node:fs').readFileSync(require.resolve('./content.js'),'utf8')+';chapter');
 const sides=new Map(axes.map(a=>[a.key,new Set()]));
 const Service=require('./game.js');
 const images=new Set(require('./manifest.json').items.map(i=>i.id));
@@ -149,7 +148,7 @@ for(let trial=0;trial<512;trial++){
   assert.equal(x.time,432);
   assert.equal(x.log.length,50);
   assert.equal(JSON.stringify(start(source)),initial);
-  const profile=Career.atRetirement(Saga.replay(pack(source),[1,5],[]).history,x,chapter);
+  const profile=Career.atRetirement(Saga.replay(pack(source),[1,5],[]).history,x);
   assert.equal(profile.rows.length,8);
   for(const row of profile.rows){
     assert.notEqual(row.direction,null);
@@ -158,7 +157,7 @@ for(let trial=0;trial<512;trial++){
     sides.get(row.key).add(row.direction);
   }
   const outcome=Saga.retirement(x);
-  assert(outcome.title&&outcome.story&&outcome.goals.every(g=>g.memory));
+  assert(outcome.title&&outcome.story&&outcome.goals.every(g=>g.label&&g.text&&!('memory' in g)));
   endings.add(outcome.key);
 }
 for(const seen of sides.values())assert.deepEqual(seen,new Set([-1,0,1]));

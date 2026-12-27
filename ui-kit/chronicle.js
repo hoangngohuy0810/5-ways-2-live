@@ -223,7 +223,7 @@ const Chronicle=(()=>{
     }
     if(meal)table();else ties();
     if(meal&&group)ties();
-    else if(r.echo)put('Từ lượt '+r.echo[0],r.echo[1]);
+    else if(r.echo)put('Dư âm trong kỳ',r.echo[1]);
     else if(r.path&&t%3===1)track();
     else if(span===12)put('Ngoại giao '+a.talk+'/15',a.talk>=10?
       pick('Bạn chưa kịp giới thiệu, người xếp chỗ đã nhớ bạn ngồi bàn nào.','Cả phòng nhờ bạn gọi cuộc điện thoại mà không ai muốn nhận là của mình.'):
@@ -253,7 +253,7 @@ const Chronicle=(()=>{
         'Ở dãy C, người ta truyền tay nhau mẫu đơn đã điền sẵn. Chỉ để trống ngày hẹn lần sau.',
         'Một người cầm giấy hẹn hỏi bảo vệ xem hôm nay quầy có làm việc đúng giờ ghi ở cổng không.'));
     }
-    if(r.echo&&meal&&group)put('Từ lượt '+r.echo[0],r.echo[1]);
+    if(r.echo&&meal&&group)put('Dư âm trong kỳ',r.echo[1]);
     else if(half)put('Liên hệ trong phòng',t<=8?
       (a.k>=1?'Khang gọi thẳng cho bạn thay vì nhắn vào nhóm. Chuyện cần nhờ vẫn là phần việc của cậu.':'Khang chuyển lời qua thư ký. Cùng một phòng, tờ giấy phải đi qua ba bàn.'):
       boss+' nhận bản tổng hợp. '+(a.chair>0?'Tên bạn được đọc trước khi cuộc họp chuyển mục.':'Thư ký chỉ đọc tên đơn vị, phần người làm để trong phụ lục.'));

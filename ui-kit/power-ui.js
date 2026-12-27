@@ -41,10 +41,9 @@ function powerPerson(id,s,compact=false){
   const deputy=id==='duc'&&s.rank===4;
   const role=deputy?'Phó giám đốc đơn vị bạn':initial;
   const extra=id==='oanh'?(s.career?5:0)+s.termStart:deputy?5:0;
-  const last=s.log.findLast(r=>r.actor===id||r.other===id);
   return `<div class="network-card">${art(id,'portrait')}<div><b>${name} · ${age+extra} tuổi</b>
     <small>${role} · ${years+extra} năm</small>
-    ${compact?'':`<p>${last?.message||bio}</p>`}</div></div>`;
+    ${compact?'':`<p>${bio}</p>`}</div></div>`;
 }
 function powerBooks(s){
   const receipts=s.received-s.inherited.received,expenses=s.spent-s.inherited.spent;
@@ -67,9 +66,7 @@ function powerBooks(s){
         const p=person(id);
         return `<div class="network-card">${art(id,'portrait')}<div><b>${p.name} · ${p.age} tuổi</b><small>${p.role} · ${p.tenure}</small></div></div>`;
       }).join('')}</details>`:''}
-    ${s.log.length?`<details><summary>Nhật ký quyết định · ${s.log.length}</summary>
-      ${s.log.slice().reverse().map(r=>`<div class="power-note"><b>Năm ${r.year} · ${r.label}</b>
-        <p>${r.actor?cast[r.actor][0]+' · ':''}${Service.ranks[r.rank]}${r.amount?' · '+(r.amount>0?'+':'')+fmt(r.amount)+' triệu':''}</p><p>${r.message}</p></div>`).join('')}</details>`:''}`;
+    `;
 }
 function annualLine(s){
   const total=Service.pay[s.rank]+s.annual;

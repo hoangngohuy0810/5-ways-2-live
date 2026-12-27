@@ -311,7 +311,7 @@ const Saga=(()=>{
       '36 năm nhận lương. Quỹ dự phòng còn '+s.sheet.reserve+' triệu. Có '+s.discipline+' lần bị kết luận sai phạm.',
       'Lương cả đời '+s.wage+' triệu, tiền ngoài luồng còn giữ '+(s.received-s.returned)+' triệu. Đã chi xin ưu ái '+s.spent+' triệu.',
       'Bậc cao nhất là '+ranks[s.peak]+'. Có '+s.rotations+' lần điều chuyển ngang khi hết hạn.',
-      'Bạn nghỉ với '+s.sheet.g+' thành tích. '+(a[17]==='her'?'Bạn đã ghi tên chị Phương vào danh sách.':'Bạn từng tự đứng tên một lô việc của nhóm.'),
+      'Thành tích '+s.sheet.g+'/100 · Nghiệp vụ '+s.sheet.n+'/100.',
       'Còn '+s.risk+' điểm rủi ro, đã nộp lại '+s.returned+' triệu.'+(s.due?' Nghĩa vụ còn lại '+s.due+' triệu.':''),
       'Bạn xếp '+s.sheet.d+' kỳ lo việc nhà. '+(s.family>=2?'Chị gái biết có thể tìm bạn khi cần.':'Nhiều lần chị gái phải thu xếp một mình.')
     ];
@@ -322,10 +322,9 @@ const Saga=(()=>{
       net.flattery?'Bạn vừa khen món cá. Không ai ghi chép. Hôm nay người ta chỉ hỏi bạn có muốn ăn thêm cơm không.':
       net.rounds?'Cả bàn chờ bạn nâng ly. Bạn gọi trà. Lần đầu tiên không ai hỏi lý do.':
       'Bạn dọn chiếc cốc vẫn để ở quầy. Dưới đáy cốc, một vòng trà in vừa khít ô ký tên.';
-    const moments=[14,42,40,17,54,44];
     return {title,story,souvenir,post:mission(s).ending,key:s.path+branch,
       desk:'Trên bàn là '+object+', '+page+' và '+gift+'. '+promise,
-      goals:s.goals.map(i=>({label:priorities[i],text:notes[i],memory:s.log.find(row=>row.t===moments[i])}))};
+      goals:s.goals.map(i=>({label:priorities[i],text:notes[i]}))};
   }
   // Store only input, replay against the rules. No saved prose or balances are trusted.
   function replay(first,goals,moves,archiveThrough=0){
